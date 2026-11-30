@@ -13,21 +13,20 @@
 
 ## 🌍 Currículos — 3 idiomas
 
-| Idioma | Página web | Fonte (PDF) | PDF |
-|---|---|---|---|
+| Idioma                   | Página web                                                           | Fonte (PDF)                                                        | PDF                                                            |
+| ------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------- |
 | 🇧🇷 **Português (Brasil)** | [web/eduardo-pereira-garcia-br.md](web/eduardo-pereira-garcia-br.md) | [cv/eduardo-pereira-garcia-br.md](cv/eduardo-pereira-garcia-br.md) | [eduardo-pereira-garcia-br.pdf](eduardo-pereira-garcia-br.pdf) |
-| 🇺🇸 **English (US)** | [web/eduardo-pereira-garcia-en.md](web/eduardo-pereira-garcia-en.md) | [cv/eduardo-pereira-garcia-en.md](cv/eduardo-pereira-garcia-en.md) | [eduardo-pereira-garcia-en.pdf](eduardo-pereira-garcia-en.pdf) |
-| 🇪🇸 **Español (España)** | [web/eduardo-pereira-garcia-es.md](web/eduardo-pereira-garcia-es.md) | [cv/eduardo-pereira-garcia-es.md](cv/eduardo-pereira-garcia-es.md) | [eduardo-pereira-garcia-es.pdf](eduardo-pereira-garcia-es.pdf) |
+| 🇺🇸 **English (US)**       | [web/eduardo-pereira-garcia-en.md](web/eduardo-pereira-garcia-en.md) | [cv/eduardo-pereira-garcia-en.md](cv/eduardo-pereira-garcia-en.md) | [eduardo-pereira-garcia-en.pdf](eduardo-pereira-garcia-en.pdf) |
+| 🇪🇸 **Español (España)**   | [web/eduardo-pereira-garcia-es.md](web/eduardo-pereira-garcia-es.md) | [cv/eduardo-pereira-garcia-es.md](cv/eduardo-pereira-garcia-es.md) | [eduardo-pereira-garcia-es.pdf](eduardo-pereira-garcia-es.pdf) |
 
 Cada currículo inclui um **apêndice com a matriz de skills** (~180 competências) com níveis
 representados por retângulos verdes, no estilo do perfil EPAM onehub:
 
-| Nível | Indicador |
-|---|---|
-| 1 — Iniciante | ![Iniciante](assets/level-1.png) |
-| 2 — Intermediário | ![Intermediário](assets/level-2.png) |
-| 3 — Avançado | ![Avançado](assets/level-3.png) |
-| 4 — Especialista | ![Especialista](assets/level-4.png) |
+**Níveis**
+
+|          1 — Iniciante           |          2 — Intermediário           |          3 — Avançado           |          4 — Especialista           |
+| :------------------------------: | :----------------------------------: | :-----------------------------: | :---------------------------------: |
+| ![Iniciante](assets/level-1.png) | ![Intermediário](assets/level-2.png) | ![Avançado](assets/level-3.png) | ![Especialista](assets/level-4.png) |
 
 ## 📁 Estrutura do repositório
 
