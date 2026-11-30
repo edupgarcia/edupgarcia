@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>eduardo-pereira-garcia-br.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> or <div class="page"></div> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="eduardo-pereira-garcia--currículo">Eduardo Pereira Garcia — Currículo</h1>
+<p><strong>Site Reliability Engineer (SRE)</strong></p>
+<p>edupgarcia@proton.me · +34 602 00 86 15
+Calle Pilar Lorengar, 16, 5C, Málaga, Andaluzia, Espanha
+<a href="https://lnkedin.com/in/eduardopereiragarcia">LinkedIn</a> · <a href="https://github.com/edupgarcia">GitHub</a> · <a href="https://codeberg.org/edupgarcia">Codeberg</a></p>
+<h2 id="objetivo-profissional">Objetivo Profissional</h2>
+<p><strong>Site Reliability Engineer (SRE)</strong></p>
+<h2 id="sobre-mim">Sobre Mim</h2>
+<ul>
+<li>Mais de <strong>20 anos de experiência em TI</strong> como Software Engineer, Data Analyst, <strong>Site Reliability Engineer</strong> e Application Support em diferentes empresas e indústrias</li>
+<li>Apaixonado por garantir que aplicações funcionem perfeitamente e tenham desempenho ótimo, com <strong>manutenção proativa e monitoramento</strong></li>
+<li>Práticas SRE no dia a dia: <strong>observabilidade, resposta a incidentes, postmortems, automação para redução de toil e SLI/SLO</strong></li>
+<li>Atualmente SRE/Application Support na <strong>EPAM Systems</strong> (Málaga, Espanha)</li>
+<li>Experiência docente: ~4 anos como educador</li>
+<li>Experiência internacional: sistemas de folha de pagamento (EUA) e migração ERP (Canadá)</li>
+</ul>
+<h2 id="competências-principais">Competências Principais</h2>
+<h3 id="sre--observabilidade">SRE &amp; Observabilidade</h3>
+<ul>
+<li><strong>Práticas SRE</strong>: SLI/SLO, postmortems e drills, gestão de incidentes, observabilidade e troubleshooting em sistemas distribuídos</li>
+<li><strong>Monitoramento</strong>: Dynatrace, Grafana, Kibana, InfluxDB, Solarwinds DPA, OpsGenie, Splunk/AppDynamics</li>
+<li><strong>Metodologias</strong>: ITIL Foundation, Kanban, Agile, SRE Culture (Google), Lean Six Sigma White Belt</li>
+</ul>
+<h3 id="containers--cloud">Containers &amp; Cloud</h3>
+<ul>
+<li><strong>Containers</strong>: Docker, Kubernetes, Rancher, OpenShift, Linux Containers</li>
+<li><strong>Cloud</strong>: Google Cloud Platform, AWS, Azure, Cloudflare (Workers, R2, D1, KV)</li>
+</ul>
+<h3 id="cicd--automação">CI/CD &amp; Automação</h3>
+<ul>
+<li><strong>Pipelines</strong>: GitLab CI, TFS/Azure DevOps, Control-M</li>
+<li><strong>Scripting</strong>: Python, Bash, PowerShell, NodeJS, Go/Golang, Dart/Flutter</li>
+</ul>
+<h3 id="linguagens-de-programação">Linguagens de Programação</h3>
+<ul>
+<li>Python, Go/Golang, Dart/Flutter, JavaScript/TypeScript, NodeJS, C#, VBA, SQL, DuckDB</li>
+</ul>
+<h3 id="bancos-de-dados">Bancos de Dados</h3>
+<ul>
+<li>SQL Server, PostgreSQL, MySQL, SQLite, Redis, MongoDB, InfluxDB</li>
+</ul>
+<h3 id="sistemas-operacionais">Sistemas Operacionais</h3>
+<ul>
+<li>Linux, Windows, Mac OS X</li>
+</ul>
+<h3 id="idiomas">Idiomas</h3>
+<ul>
+<li><strong>Português</strong>: Nativo</li>
+<li><strong>Inglês</strong>: Avançado (IELTS B2+)</li>
+<li><strong>Espanhol</strong>: Fluente (residente na Espanha)</li>
+</ul>
+<div class="page-break"></div>
+<h2 id="experiência-profissional">Experiência Profissional</h2>
+<h3 id="epam-systems--analista-sênior-sre">EPAM Systems — Analista Sênior SRE</h3>
+<p><em>Dez 2023 – Presente · Málaga, Andaluzia, Espanha</em></p>
+<p><strong>SRE Senior Application Support Analyst (Híbrido)</strong> · Abr 2024 – Presente</p>
+<ul>
+<li>Garanto a disponibilidade de produção de aplicações customizadas e soluções de terceiros para cliente do setor financeiro</li>
+<li>Crio otimizações através de scripts e melhoria de processos para garantir que aplicações funcionem perfeitamente e tenham desempenho ótimo</li>
+<li>Forneço manutenção proativa e monitoramento; consulto equipes de desenvolvimento sobre implantação adequada</li>
+<li>Respondo rapidamente a falhas de software e sistemas não responsivos, com gestão de incidentes via OpsGenie</li>
+<li>Desenvolvi automação em Python para backup e migração de jobs <strong>Control-M (XML → JSON)</strong>, end-of-life do formato XML em dez/2026</li>
+<li>Implantei plataforma <strong>NextCloud no GCP</strong> com práticas DevOps em todo o ciclo de vida do projeto</li>
+<li>Upskilling em cloud com IA: <strong>Cloudflare</strong> (Workers, containers, R2, D1, KV), <strong>AWS, GCP, Azure</strong>; desenvolvimento de aplicação server-side rendered com <strong>Node.js + React</strong> assistido por OpenCode AI</li>
+<li><strong>Tecnologias-Chave</strong>: Solarwinds DPA, Docker, Kibana, Grafana, Python, PowerShell, GCP, OpsGenie, Control-M, RabbitMQ, SQL Server, Microsoft Copilot</li>
+</ul>
+<p><strong>SRE Senior Application Support Analyst (Remoto)</strong> · Dez 2023 – Mar 2024 · Jaguariúna, São Paulo, Brasil</p>
+<ul>
+<li>Garanti que aplicações funcionassem perfeitamente e tivessem desempenho ótimo</li>
+<li>Forneci manutenção proativa e monitoramento</li>
+<li>Consultei equipes de desenvolvimento sobre implantação de aplicações</li>
+<li><strong>Tecnologias-Chave</strong>: Solarwinds, Docker, Kibana, Python, GCP, Grafana</li>
+</ul>
+<h3 id="valemobi--engenharia-de-confiabilidade-de-sites">Valemobi — Engenharia de Confiabilidade de Sites</h3>
+<p><em>Jul 2021 – Dez 2023 · São Paulo, São Paulo, Brasil</em></p>
+<p><strong>Especialista em Engenharia de Confiabilidade de Sites (SRE)</strong> · Set 2022 – Dez 2023</p>
+<ul>
+<li>Suporte a atividades SRE, Desenvolvimento e DevOps com foco na Experiência do Cliente (corretoras e bancos: Bradesco, Itaú, XP, Guide, Órama)</li>
+<li>Scripting em Python para armazenamento de dados TimeSeries em InfluxDB e Postgres</li>
+<li>Gerenciamento de pipelines CI/CD com GitLab e TFS</li>
+<li>Implementação e melhoria de Processos de Negócio</li>
+<li>Criação de aplicações web/mobile com Go (Golang) Fiber e Flutter</li>
+<li>Suporte a aplicações Angular (JavaScript) Front-End e Kotlin (Java) Back-End</li>
+<li><strong>Tecnologias-Chave</strong>: Rancher, OpenShift, Kubernetes, Docker, InfluxDB, PostgreSQL, ActiveMQ</li>
+</ul>
+<p><strong>Engenheiro Sênior de Software de Confiabilidade de Sites</strong> · Jul 2021 – Set 2022</p>
+<ul>
+<li>Suporte a atividades SRE e DevOps com foco na Experiência do Cliente</li>
+<li>Scripting de Monitoramento em Python e captura de dados TimeSeries para InfluxDB e Postgres</li>
+<li>Implementação e melhoria de Processos de Negócio</li>
+<li>Criação web/mobile com Python FastAPI e Flutter</li>
+<li><strong>Tecnologias-Chave</strong>: Python FastAPI, Flutter, Redis, Rancher, Kubernetes, Docker</li>
+</ul>
+<h3 id="consultor-de-ti-posições-paralelas">Consultor de TI (Posições Paralelas)</h3>
+<p><strong>IT Microsystems</strong> — IT Consultant · Mar 2019 – Fev 2022 · Grande São Paulo</p>
+<ul>
+<li>ETL de dados, automação de processos, criação de aplicações Web e Mobile</li>
+<li>Automação de Relatórios para Microsoft Excel e Project</li>
+<li>Análise de Dados, Administração de Nuvem Linux e MySQL DBA</li>
+<li><strong>Tecnologias-Chave</strong>: Google Scripting, VBA, Python, JavaScript, Redis, Digital Ocean</li>
+</ul>
+<p><strong>GescorpGO</strong> — IT Consulting, Cloud Management, Analytics, DBA · Mar 2019 – Jun 2021 · São Paulo</p>
+<ul>
+<li>Automação de Relatórios para Microsoft Excel e Project</li>
+<li>Análise de Dados, Administração de Nuvem Linux e MySQL DBA</li>
+<li>Desenvolvimento de aplicações de coleta de dados e analytics em tempo real</li>
+<li><strong>Tecnologias-Chave</strong>: NodeJS, Shell scripting, Python, Lua, VBA, React Native, Amazon S3</li>
+</ul>
+<h3 id="ab-inbev--engenharia-de-software-e-dados">AB InBev — Engenharia de Software e Dados</h3>
+<p><em>Dez 2007 – Out 2018 · Campinas, São Paulo, Brasil</em></p>
+<p><strong>Analista Sênior de Dados</strong> · Out 2015 – Out 2018</p>
+<ul>
+<li>Construí banco de dados com ~2.300 percentuais de volume de bebidas alcoólicas (ABV) suportando mais de 500 milhões de hectolitros/ano de vendas de cerveja</li>
+<li><strong>Tecnologias-Chave</strong>: Excel, VBA, Power Query, Power BI, Programação R</li>
+</ul>
+<p><strong>Engenheiro Sênior de Software</strong> · Dez 2013 – Set 2015</p>
+<ul>
+<li>Implementação do Modelo de Pagamento Variável para mais de 50 distribuidores</li>
+<li>Reduzi o tempo de aquisição de 90 para 15 dias e o processamento de folha de pagamento de 4 para 1 dia</li>
+<li><strong>Tecnologias-Chave</strong>: C#, ASP.NET MVC, SQL Server, Visual Basic</li>
+</ul>
+<p><strong>Engenheiro de Software Pleno</strong> · Jan 2010 – Nov 2013</p>
+<ul>
+<li>Construí workflows de Ordens de Compra usando Microsoft SharePoint</li>
+<li>Gerenciei ~1.000 solicitações PRs-POs com orçamento mensal de mais de US$ 1.000.000,00</li>
+<li><strong>Tecnologias-Chave</strong>: SharePoint, VBA, Visual Basic, Excel</li>
+</ul>
+<p><strong>Engenheiro de Software Júnior</strong> · Dez 2007 – Dez 2009</p>
+<ul>
+<li>Automação de processos para Contas a Pagar, Contas a Receber, Análise Logística e Folha de Pagamento</li>
+<li><strong>Tecnologias-Chave</strong>: Oracle Reports, SAP Products, VBA, Visual Basic</li>
+</ul>
+<h3 id="posições-de-ensino">Posições de Ensino</h3>
+<p><strong>Professor de MBA</strong> — Policamp · Out 2012 · Grande Campinas</p>
+<ul>
+<li>Aulas de Gestão de Recursos Humanos para curso MBA em Gestão de Projetos (~20 alunos)</li>
+</ul>
+<p><strong>Professor de Curso Técnico Profissionalizante</strong> — IBRAFEM · Fev 2005 – Dez 2008 · Piracicaba, SP</p>
+<ul>
+<li>Aulas de programação de computadores para 20-30 alunos</li>
+<li>Ensino de Lógica de Programação em Linguagens Pascal/Object Pascal</li>
+<li>Desenvolvimento de Software com Delphi e Firebird</li>
+</ul>
+<h3 id="início-de-carreira">Início de Carreira</h3>
+<p><strong>Engenheiro de Software 1</strong> — Proxima Software and Services · Jul 2003 – Jan 2006 · Piracicaba, SP</p>
+<ul>
+<li>Integração de banco de dados Oracle 8i entre aplicação PRX Delphi e SAPIENS</li>
+<li>Desenvolvimento do módulo de Entomologia para software PRX</li>
+<li>Desenvolvimento de software de coleta de informações de Colheita usando Basic</li>
+<li>Foco em indústrias de cana-de-açúcar e etanol</li>
+<li><strong>Tecnologias-Chave</strong>: Oracle 8i, Borland Delphi, Basic</li>
+</ul>
+<p><strong>Engenheiro Júnior de Software 1</strong> — SJMO Assessoria · Jan 2003 – Jul 2003 · Piracicaba, SP</p>
+<ul>
+<li>Desenvolvimento da 1ª versão do Phocus SysRH para Pesquisa Salarial</li>
+<li>Configuração da aplicação na infraestrutura do cliente</li>
+<li><strong>Tecnologias-Chave</strong>: Visual Basic 6, Microsoft Access</li>
+</ul>
+<p><strong>Auxiliar de Entrada de Dados</strong> — The Goodyear Tire &amp; Rubber Company · Jul 2002 – Dez 2002 · Região de Campinas</p>
+<ul>
+<li>Tradução de estoque de peças de manutenção do português para inglês e automação</li>
+<li><strong>Tecnologias-Chave</strong>: Scripting AS/400</li>
+</ul>
+<p><strong>Estagiário de Tecnologia da Informação</strong> — Banespa S.A. · Dez 1998 – Dez 2000 · Araçatuba, SP</p>
+<ul>
+<li>Configuração de software de Internet Banking</li>
+<li>Manipulação de cheques de Capital de Giro</li>
+<li>Elaboração de contratos de seguro</li>
+<li><strong>Tecnologias-Chave</strong>: Banespa Home bank, Excel, VBA</li>
+</ul>
+<h2 id="educação">Educação</h2>
+<p><strong>INPG Business School</strong> — Pós-graduação em Gestão de Projetos de TI · Fev 2008 – Abr 2009 · Nota: 10/10
+(diploma)</p>
+<ul>
+<li>Introdução ao ITIL e PMI PMBOK</li>
+<li>Trabalho Final sobre Gestão de Controle de Versões (Nota máxima alcançada)</li>
+<li>Foco em Acordos de Nível de Serviço (SLA) e Desenvolvimento de Software</li>
+</ul>
+<p><strong>FISMA — Faculdades Integradas Stella Maris de Andradina</strong> — Tecnologia da Informação · Jan 1998 – Dez 2000 · Nota: 9/10
+(2º grau técnico · 3º grau tecnólogo)</p>
+<ul>
+<li>Desenvolvimento de software, gestão de TI e liderança de equipes</li>
+<li>Criei/apresentei software para gerenciar empresa de produtos de tratamento de água (zero bugs)</li>
+<li>Foco em Desenvolvimento de Software e sistemas Windows</li>
+</ul>
+<h2 id="certificações-e-licenças">Certificações e Licenças</h2>
+<h3 id="certificações-principais">Certificações Principais</h3>
+<ul>
+<li>Salesforce Certified AI Associate — Salesforce · Jan 2025 · ID: 5721375</li>
+<li>ITIL Foundation Certification in IT Service Management — AXELOS Global Best Practice · Out 2016 · ID: 5811679.20584384</li>
+</ul>
+<h3 id="google-cloud-platform-2025">Google Cloud Platform (2025)</h3>
+<ul>
+<li>Build a Website on Google Cloud — Skill Badge — Set 2025</li>
+<li>Getting Started with Google Kubernetes Engine — Set 2025</li>
+<li>Kubernetes in Google Cloud — Set 2025</li>
+<li>Managing Security in Google Cloud — Set 2025</li>
+<li>Build a Secure Google Cloud Network — Ago 2025</li>
+<li>Cloud Engineering — Jul 2025</li>
+<li>Essential Google Cloud Infrastructure: Core Services — Jul 2025</li>
+<li>Google Cloud Fundamentals: Core Infrastructure — Jul 2025</li>
+<li>Networking in Google Cloud: Fundamentals — Jul 2025</li>
+<li>Essential Google Cloud Infrastructure: Foundation — Jun 2025</li>
+<li>Google Cloud Essentials — Abr 2025</li>
+<li>Baseline: Infrastructure — Jul 2025</li>
+<li>Import Data to a Firestore Database · Analyzing Billing Data with BigQuery</li>
+</ul>
+<h3 id="sre-cloud--devops">SRE, Cloud &amp; DevOps</h3>
+<ul>
+<li>Developing a Google SRE Culture — Google Cloud Skills Boost</li>
+<li>Docker Foundations Professional Certificate — Docker</li>
+<li>Learning Docker 2025 · Learning Docker Compose</li>
+<li>Backup and Recovery with Veeam</li>
+<li>Elasticsearch Essential Training — LinkedIn Learning</li>
+<li>IT Service Management Foundations: Problem Management</li>
+<li>AZ-900 Azure Fundamentals — concluído</li>
+<li>CloudX Foundation for Techs</li>
+</ul>
+<h3 id="desenvolvimento--ciência-de-dados">Desenvolvimento &amp; Ciência de Dados</h3>
+<ul>
+<li>Learning Google Flutter for Mobile Developers — LinkedIn</li>
+<li>MongoDB Basics — MongoDB · ID: f08f755d-79bf-4a14-9386-75c16bb1</li>
+<li>R Programmer Track — DataCamp · ID: 56462</li>
+<li>Intro to Python for Data Science — DataCamp · ID: 2114093</li>
+</ul>
+<h3 id="ia--microsoft-copilot">IA &amp; Microsoft Copilot</h3>
+<ul>
+<li>ITIL® Foundation 4 First Look — LinkedIn</li>
+<li><a href="https://www.linkedin.com/learning">Copilot in Teams: AI-Powered Collaboration</a> · <a href="https://www.linkedin.com/learning">Streamlining Your Work with Microsoft Copilot</a> — LinkedIn Learning · Abr 2024</li>
+<li>Salesforce AI Associate — Guia e Score incluídos</li>
+<li>2025 Compliance Trainings</li>
+</ul>
+<h3 id="git--controle-de-versão">Git &amp; Controle de Versão</h3>
+<ul>
+<li>Command Line Essentials: Git Bash for Windows · Git Started with GitHub · Learning Git · Mastering Git — StackSkills · Nov 2019</li>
+</ul>
+<h3 id="segurança--testes-de-penetração">Segurança &amp; Testes de Penetração</h3>
+<ul>
+<li>Learn Burp Suite for Advanced Web Penetration Testing — StackSkills · Nov 2020</li>
+</ul>
+<h3 id="marketing-digital">Marketing Digital</h3>
+<ul>
+<li>Diploma in Digital Marketing — CPD Training (UK) Ltd · Mar 2016</li>
+</ul>
+<h3 id="certificação-de-idioma">Certificação de Idioma</h3>
+<ul>
+<li>IELTS General Training — Cambridge English · Jul 2019 (expirado Jul 2021) · ID: 19BR000308PERE047G</li>
+</ul>
+<h3 id="cursos--treinamentos-adicionais">Cursos &amp; Treinamentos Adicionais</h3>
+<ul>
+<li>AmBev University: MAPP — AmBev Project Planning Methodology (Out 2012) · White Belt (Fev 2012)</li>
+<li>Microsoft Virtual Academy: Adding Style with CSS (Jan 2016) · C# Programming Jump Start (Mai 2014) · HTML5 &amp; CSS3 Fundamentals (Jan 2016) · JavaScript Fundamentals (Ago 2016) · Software Development Fundamentals (Mai 2014)</li>
+</ul>
+<h2 id="projetos-chave">Projetos-Chave</h2>
+<h3 id="automação-control-m-xml--json">Automação Control-M XML → JSON</h3>
+<p><em>Mar 2026 – Set 2026 · EPAM Systems</em></p>
+<ul>
+<li>Desenvolvi automação em Python para backup de jobs Control-M com transição perfeita de XML para JSON (end-of-life do XML em dez/2026)</li>
+<li>Criação e migração automática de jobs, otimizando eficiência do fluxo de trabalho e minimizando intervenção manual</li>
+<li>Testes e validação minuciosos dos backups JSON para compatibilidade e confiabilidade entre sistemas corporativos</li>
+<li><strong>Tecnologias</strong>: Python, Control-M, JSON/XML</li>
+</ul>
+<h3 id="nextcloud-no-google-cloud-platform">NextCloud no Google Cloud Platform</h3>
+<p><em>Nov 2025 – Fev 2026 · EPAM Systems</em></p>
+<ul>
+<li>Implementei plataforma NextCloud com práticas GCP DevOps em todo o ciclo de vida do projeto</li>
+<li>Gerenciei implantação, configuração e otimização end-to-end para atender requisitos organizacionais</li>
+<li>Monitoramento de desempenho do sistema e alta disponibilidade do ambiente em nuvem</li>
+<li><strong>Tecnologias</strong>: GCP, DevOps, NextCloud</li>
+</ul>
+<h3 id="aplicação-cloudflare-com-nodejs--react-ia-assistida">Aplicação Cloudflare com Node.js + React (IA-assistida)</h3>
+<p><em>Out 2026 – Presente · EPAM Systems</em></p>
+<ul>
+<li>Desenvolvi aplicação server-side rendered com Node.js (back-end) e React (front-end), assistida por OpenCode AI</li>
+<li>Deploy na Cloudflare com autenticação, Workers, containers, R2, D1 e KV</li>
+<li>Upskilling em cloud: Cloudflare, AWS, GCP e Azure com apoio de IA</li>
+<li><strong>Tecnologias</strong>: Node.js, React, Cloudflare (Workers, R2, D1, KV), OpenCode AI</li>
+</ul>
+<h3 id="mapeamento-de-abv-e-construção-de-resultados">Mapeamento de ABV e Construção de Resultados</h3>
+<p><em>Ago 2017 – Out 2018 · AB InBev</em></p>
+<ul>
+<li>Construí banco de dados de percentuais ABV (Alcohol By Volume) coletados</li>
+<li>Referência cruzada com Volume de Vendas de Cerveja usando Excel Power Query</li>
+<li>Suporte a mais de 500 milhões de hectolitros/ano de vendas de cerveja</li>
+<li><strong>Tecnologias</strong>: Excel Power Query, VBA, Power BI, Programação R</li>
+</ul>
+<h3 id="solaris-kaizen">Solaris (Kaizen)</h3>
+<p><em>Abr 2017 – Out 2017 · AB InBev</em></p>
+<ul>
+<li>Projeto de reestruturação de área usando metodologia Kaizen</li>
+<li>Melhorei Tempo e Qualidade de entregáveis</li>
+<li>Implementei Mapeamento de Processos, Balanceamento de Carga de Trabalho e Automação</li>
+</ul>
+<h3 id="sistema-de-pagamento-variável">Sistema de Pagamento Variável</h3>
+<p><em>Abr 2013 – Dez 2016 · AB InBev</em></p>
+<ul>
+<li>Padronização de Pagamento Variável para mais de 50 distribuidores</li>
+<li>Diferentes regras para comissões sobre produção e horas de trabalho</li>
+<li>Reduzi tempo de aquisição de 90 para 15 dias; processamento de folha de pagamento de 4 para 1 dia</li>
+<li><strong>Tecnologias</strong>: C#, ASP.NET MVC, SQL Server</li>
+</ul>
+<h3 id="sistema-de-rastreamento-sla">Sistema de Rastreamento SLA</h3>
+<p><em>Jan 2009 – Dez 2009 · AB InBev</em></p>
+<ul>
+<li>Ferramenta abrangente suportando todo o processo SLA</li>
+<li>Criação de novo SLA, aprovações, proprietários, clientes, entregas e feedback do cliente</li>
+<li><strong>Tecnologias</strong>: SharePoint, VBA, SQL Server</li>
+</ul>
+<h3 id="rastreamento-de-pagamento-de-faturas">Rastreamento de Pagamento de Faturas</h3>
+<p><em>Jan 2008 – Set 2010 · AB InBev</em></p>
+<ul>
+<li>Gerenciei todos os pagamentos de faturas com qualquer tipo de problema</li>
+<li>Rastreamento de informações entre Solicitantes e solicitações BSC</li>
+<li>Gestão de orçamento de mais de US$ 1.000.000,00 mensais</li>
+</ul>
+<h2 id="prêmios-e-reconhecimentos">Prêmios e Reconhecimentos</h2>
+<h3 id="prêmio-you-rock-2015--global-ibs-delivery--operations--jun-2015">Prêmio You Rock 2015 — Global IBS Delivery &amp; Operations · Jun 2015</h3>
+<ul>
+<li>Categoria: Operações de Serviço</li>
+<li>Reconhecimento: Identificação rápida de problemas do SQL Server e restauração de código para máquina virtual</li>
+<li>Certificado</li>
+</ul>
+<h3 id="prêmio-you-rock-2014--global-ibs-delivery--operations--mar-2014">Prêmio You Rock 2014 — Global IBS Delivery &amp; Operations · Mar 2014</h3>
+<ul>
+<li>Categoria: Resultados</li>
+<li>Reconhecimento: Esforço extra na otimização de pacote SSIS</li>
+<li>Certificado</li>
+</ul>
+<h3 id="ninguém-faz-igual-you-rock--centro-de-serviços-compartilhados--jul-2012">Ninguém Faz Igual (You Rock) — Centro de Serviços Compartilhados · Jul 2012</h3>
+<ul>
+<li>Desenvolvimento da Ferramenta de Conversão MSG to RTF</li>
+<li>Ferramenta para converter arquivos do Outlook para Formato de Texto Enriquecido sob solicitação de segurança de TI</li>
+</ul>
+<h3 id="simplifica-simplify--centro-de-serviços-compartilhados--mar-2009">Simplifica (Simplify) — Centro de Serviços Compartilhados · Mar 2009</h3>
+<ul>
+<li>Ideia inovadora: Hold Application</li>
+<li>Ferramenta para ajudar o processo de pagamento de faturas</li>
+<li>Certificado</li>
+</ul>
+<h3 id="excelência-no-serviço-militar--exército-brasileiro--dez-1999">Excelência no Serviço Militar — Exército Brasileiro · Dez 1999</h3>
+<ul>
+<li>Certificado por excelência em comportamento, comunicações e tecnologia</li>
+<li>Conquista de nível regular de tiro</li>
+</ul>
+<h3 id="10-anos-de-trabalho-e-parceria--ab-inbev--abr-2018">10 Anos de Trabalho e Parceria — AB InBev · Abr 2018</h3>
+<ul>
+<li>Certificado</li>
+</ul>
+<h2 id="idiomas-falados">Idiomas Falados</h2>
+<ul>
+<li><strong>Português</strong>: Nativo</li>
+<li><strong>Inglês</strong>: Avançado (Certificado IELTS)</li>
+<li><strong>Espanhol</strong>: Fluente (residente na Espanha)</li>
+</ul>
+<h2 id="voluntariado">Voluntariado</h2>
+<h3 id="engenheiro-de-software-sem-fins-lucrativos">Engenheiro de Software sem Fins Lucrativos</h3>
+<p><strong>GEPE — Albergue Alvorecer do Labor</strong> · Jan 2019 – Presente <em>(em andamento)</em></p>
+<ul>
+<li>Criando aplicações para apoiar operações do Albergue</li>
+<li>Setor de Serviços Sociais</li>
+</ul>
+<h3 id="instrutor-de-workshop--e-kids-hackathon">Instrutor de Workshop — e-KIDS Hackathon</h3>
+<p><strong>EPAM Systems (ESG Education Stream)</strong> · Set 2026</p>
+<ul>
+<li>Desenvolvi programa local de workshop alinhado aos objetivos do hackathon global e-KIDS</li>
+<li>Adaptei diretrizes oficiais ao contexto local, tornando regras e frameworks acessíveis aos participantes</li>
+<li>Organizei e conduzi duas sessões de três horas para crianças, introduzindo codificação, trabalho em equipe e resolução criativa de problemas</li>
+<li>Preparei tecnologia e materiais do evento; solucionei problemas técnicos durante os workshops</li>
+</ul>
+<div class="page-break"></div>
+<h2 id="apêndice-matriz-de-skills">Apêndice: Matriz de Skills</h2>
+<p><strong>Legenda de níveis:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Nível</th>
+<th>Indicador</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 — Iniciante</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>2 — Intermediário</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>3 — Avançado</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>4 — Especialista</td>
+<td><img src="../Skills/level-4.png" alt="Especialista"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="engineering-practices--cloud">Engineering Practices — Cloud</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Site Reliability Engineering</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Application Support</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Automation Using Scripting and Programming Languages</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Monitoring Implementation and Maintenance</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Operating with Service Frameworks</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>OS Administration</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Log Management and Analysis</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Observability and troubleshooting in distributed systems</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Troubleshooting and tracing in distributed systems</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Postmortem and drill procedures</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Service Level Indicators and Objectives (SLI/SLO)</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>IT Service Management (ITSM)</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Cloud Operations</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Containerization</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Database Configuration and Maintenance</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Google Technical Support</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Network Administration</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Operating with SDLC Management Frameworks</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Source Code Management</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>SQL Scripting</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Web and Application Servers Configuration and Maintenance</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>CDN and WAF Configuration and Maintenance</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Cloud Fundamentals</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Cloud Computing basics</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Cloud Computing Best Practices</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Configuration Management Implementation</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Container Orchestration management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>DevOps</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>GenAI for Systems Engineering Productivity</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Infrastructure as Code development and maintenance</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Security Architecture</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="engineering-practices--outras">Engineering Practices — outras</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Advanced Systems Engineering</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>ETL/ELT Solutions</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Troubleshooting</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Software Engineering Practices</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Other Tech</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>.NET Web Development</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Ruby Web Development</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Gen AI Assisted Development</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Data Integration</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Data Administration</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Support.Users</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Knowledge Base Management</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Identity and Access Management Operations</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>AI/Generative AI</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>CI/CD</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Engineering Excellence</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Gen AI Application Development</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Generative AI Fundamentals</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Prompt Engineering</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="technologies--computer-languages">Technologies — Computer Languages</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Visual Basic for Applications</td>
+<td><img src="../Skills/level-4.png" alt="Especialista"></td>
+</tr>
+<tr>
+<td>Python</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Pascal</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Bash</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>C#</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Dart</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Go Language</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>HTML</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>JavaScript</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Lua</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>PowerShell</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Rust</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>TypeScript</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Clojure</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="technologies--data">Technologies — Data</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SQL</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>SQL Databases</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Microsoft Excel</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Grafana</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>DuckDB</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>SQLite</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>RDBMS Tools</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Firebird</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>InfluxDB</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Kibana</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Microsoft SQL Server</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>MongoDB</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>MySQL</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>NoSQL Databases</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Oracle Database Platform</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Oracle RDBMS</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>PostgreSQL</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>R Data Science Ecosystem</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>RabbitMQ</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Redis</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="technologies--platforms">Technologies — Platforms</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Docker</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Google Cloud Platform</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Enterprise Resource Planning Systems (ERPs)</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Amazon Web Services</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Dynatrace</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Kubernetes</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Microsoft Azure</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Microsoft SharePoint Server</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Red Hat OpenShift</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Salesforce</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="technologies--solutions">Technologies — Solutions</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microsoft Office</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>OpsGenie</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Teamwork.com</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Atlassian Jira</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>BitBucket</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Control-M</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Git</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Linux Containers</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Splunk AppDynamics</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Anthropic Claude (API/Code/Cowork)</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Microsoft Copilot</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Azure DevOps Server</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>GitLab</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>JetBrains TeamCity</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Microsoft Access</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Octopus Deploy</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Postman</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Rancher</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>NodeJS</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="technologies--ides--infrastructure--os--standards--security">Technologies — IDEs / Infrastructure / OS / Standards / Security</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microsoft Windows</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Programming Technologies</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Cursor</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Application Support Tools</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Linux Security</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>JSON</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Data Privacy</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>GitHub Copilot</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Monitoring tools</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Red Hat Enterprise Linux</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>REST API</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Social Engineering Protection</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Veeam Backup &amp; Recovery</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Vulnerability Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="frameworks">Frameworks</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FastAPI</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Flutter</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Tailwind CSS</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Cloud Well-Architected Frameworks</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="academic-disciplines--applied-sciences">Academic Disciplines — Applied Sciences</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hands-on Development</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Software Development</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Object-oriented Programming</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>REST</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>AI Ethics</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Common security knowledge</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Full-Stack Development</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="ai">AI</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI Security</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Responsible AI</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="leadership--soft-skills">Leadership &amp; Soft Skills</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Developing Others</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Being a Team Player</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Managing Teamwork</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Ownership</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Training Delivery</td>
+<td><img src="../Skills/level-3.png" alt="Avançado"></td>
+</tr>
+<tr>
+<td>Leadership</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Organizational culture ambassador</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Organizational Savviness</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Communication</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Building dialogue</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Client Relationship Management</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Consultancy</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Delivery Excellence</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Diversity, Equity, and Inclusion</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Financial Awareness</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Business Acumen</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Market orientation</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Continuous learning</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Data Analysis</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Adaptability</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Problem-solving</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Self-Management</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Meeting Facilitation</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Driving Change and Innovation</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Mentoring</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="managerial">Managerial</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agile</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Change management</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Kanban</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Root Cause Analysis</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Project Management</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Onboarding and Adaptation</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Information Technology Infrastructure Library</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Service Management</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Quality Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>People Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Product Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>ITIL Intermediate Service Design</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>ITIL Intermediate Service Strategy</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Engineering Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="business-functions--consulting--engagement">Business Functions / Consulting / Engagement</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Human Resource</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Training and Development</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Customer Service [Supply Chain]</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Customer Service &amp; Support</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Customer Service &amp; Support Strategy</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Custom Software &amp; Application Development</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Support &amp; Maintenance Program</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Business or Operating Model Transformation</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Digital Transformation Program</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Digital Marketing</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+<tr>
+<td>Security &amp; Risk Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="industries">Industries</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Nível</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Software &amp; Hi-Tech</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Education</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Non-profit</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Digital Banking</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Financial Services</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>FinTech</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Investment Banking</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Agriculture</td>
+<td><img src="../Skills/level-2.png" alt="Intermediário"></td>
+</tr>
+<tr>
+<td>Asset Management</td>
+<td><img src="../Skills/level-1.png" alt="Iniciante"></td>
+</tr>
+</tbody>
+</table>
+
+</body>
+</html>
