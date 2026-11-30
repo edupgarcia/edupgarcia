@@ -2,9 +2,12 @@
 Certificados/
 Skills/
 assets/
+_old/
 Eduardo Garcia - Senior Application Support Analyst.docx
 
-# Intermediários da exportação Markdown PDF (yzane) — regeneráveis a partir de cv/*.md
+# Intermediários e duplicatas da exportação Markdown PDF (yzane)
+# PDFs finais ficam apenas na raiz do repositório
 cv/*.html
 cv/*.png
 cv/*.jpeg
+cv/*.pdf
