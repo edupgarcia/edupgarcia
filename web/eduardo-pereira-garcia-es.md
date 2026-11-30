@@ -31,7 +31,7 @@
 
 [![email: edupgarcia@proton.me](https://img.shields.io/badge/email-edupgarcia%40proton.me-6D4AFF?logo=protonmail&logoColor=white)](mailto:edupgarcia@proton.me) [![phone: +34 602 00 86 15](https://img.shields.io/badge/phone-%2B34%20602%2000%2086%2015-00A05A)](tel:+34602008615) [![Dirección: Málaga, Andalucía, España](https://img.shields.io/badge/-M%C3%A1laga%2C%20Andaluc%C3%ADa%2C%20Espa%C3%B1a-4285F4?logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Calle+Pilar+Lorengar,+16,+5C,+Málaga)
 
-[![LinkedIn: in/eduardopereiragarcia](https://img.shields.io/badge/LinkedIn-in%2Feduardopereiragarcia-0A66C2?logo=linkedin&logoColor=white)](https://lnkedin.com/in/eduardopereiragarcia) [![GitHub: edupgarcia](https://img.shields.io/badge/GitHub-edupgarcia-181717?logo=github&logoColor=white)](https://github.com/edupgarcia) [![Codeberg: edupgarcia](https://img.shields.io/badge/Codeberg-edupgarcia-218D54?logo=codeberg&logoColor=white)](https://codeberg.org/edupgarcia)
+[![LinkedIn: in/eduardopereiragarcia](https://img.shields.io/badge/LinkedIn-in%2Feduardopereiragarcia-0A66C2?logo=linkedin&logoColor=white)](https://lnkedin.com/in/eduardopereiragarcia) [![GitHub: edupgarcia](https://img.shields.io/badge/GitHub-edupgarcia-181717?logo=github&logoColor=white)](https://github.com/edupgarcia/edupgarcia) [![Codeberg: edupgarcia](https://img.shields.io/badge/Codeberg-edupgarcia-218D54?logo=codeberg&logoColor=white)](https://codeberg.org/edupgarcia/edupgarcia)
 
 ## Objetivo Profesional
 

@@ -11,3 +11,6 @@ cv/*.html
 cv/*.png
 cv/*.jpeg
 cv/*.pdf
+
+# Dependências locais do scripts/md2pdf (npm install)
+scripts/md2pdf/node_modules/

@@ -1,0 +1,10 @@
+{
+  "name": "md2pdf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Converte os currículos .md em PDF (pipeline Chromium, igual ao yzane)",
+  "dependencies": {
+    "marked": "^15.0.0",
+    "puppeteer-core": "^23.0.0"
+  }
+}

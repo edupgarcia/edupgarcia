@@ -43,17 +43,32 @@ representados por checkmarks:
 
 ## 🖨️ Como gerar os PDFs
 
-Os PDFs são gerados a partir dos arquivos em `cv/` usando a extensão
-[**Markdown PDF** (yzane)](https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf)
-do VS Code:
+### Opção 1 — Script de linha de comando (recomendado)
+
+```bash
+./scripts/md2pdf.sh         # converte cv/  -> eduardo-pereira-garcia-{br,en,es}.pdf (raiz)
+./scripts/md2pdf.sh web     # converte web/ -> eduardo-pereira-garcia-{br,en,es}-web.pdf
+./scripts/md2pdf.sh all     # os 6
+```
+
+Requisitos (Fedora WSL — já configurados):
+
+```bash
+sudo dnf install chromium google-noto-emoji-color-fonts
+cd scripts/md2pdf && npm install   # primeira vez apenas
+```
+
+O script usa **Chromium headless** (mesmo motor do yzane), embute as badges
+shields.io e os emojis ✅/⬜ (Noto Color Emoji), aplica quebras de página
+via `<div class="page-break"></div>` e não imprime cabeçalho/rodapé automáticos.
+
+### Opção 2 — Extensão VS Code (yzane)
 
 1. Abra `cv/eduardo-pereira-garcia-br.md` (ou `en`/`es`) no VS Code
 2. Botão direito → **Markdown PDF: Export (pdf)** — ou `Ctrl+Shift+P` → `Markdown PDF: Export (pdf)`
 3. Salve o PDF na **raiz** do repositório com o nome `eduardo-pereira-garcia-{br,en,es}.pdf`
 
-> Os arquivos em `cv/` usam `<div class="page-break"></div>` para quebras de página
-> (após as competências e antes do apêndice). Os indicadores de nível usam emojis
-> (✅/⬜), portanto não dependem de arquivos externos.
+> Os indicadores de nível usam emojis (✅/⬜), portanto não dependem de arquivos externos.
 
 ## 🧭 Guia de skills SRE + AI
 
