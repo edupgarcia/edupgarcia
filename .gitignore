@@ -1,7 +1,8 @@
 # Pastas e arquivos mantidos apenas localmente (não versionados)
 Certificados/
 Skills/
-./Eduardo Garcia - Senior Application Support Analyst.docx
+assets/
+Eduardo Garcia - Senior Application Support Analyst.docx
 
 # Intermediários da exportação Markdown PDF (yzane) — regeneráveis a partir de cv/*.md
 cv/*.html

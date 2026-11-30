@@ -3,7 +3,9 @@
 **Site Reliability Engineer (SRE)**
 
 edupgarcia@proton.me · +34 602 00 86 15
+
 Calle Pilar Lorengar, 16, 5C, Málaga, Andaluzia, Espanha
+
 [LinkedIn](https://lnkedin.com/in/eduardopereiragarcia) · [GitHub](https://github.com/edupgarcia) · [Codeberg](https://codeberg.org/edupgarcia)
 
 ## Objetivo Profissional
@@ -371,278 +373,278 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andaluzia, Espanha
 
 | Nível | Indicador |
 |---|---|
-| 1 — Iniciante | ![Iniciante](../assets/level-1.png) |
-| 2 — Intermediário | ![Intermediário](../assets/level-2.png) |
-| 3 — Avançado | ![Avançado](../assets/level-3.png) |
-| 4 — Especialista | ![Especialista](../assets/level-4.png) |
+| 1 — Iniciante | ✅⬜⬜⬜ |
+| 2 — Intermediário | ✅✅⬜⬜ |
+| 3 — Avançado | ✅✅✅⬜ |
+| 4 — Especialista | ✅✅✅✅ |
 
 ### Engineering Practices — Cloud
 
 | Skill | Nível |
 |---|---|
-| Site Reliability Engineering | ![Avançado](../assets/level-3.png) |
-| Application Support | ![Avançado](../assets/level-3.png) |
-| Automation Using Scripting and Programming Languages | ![Avançado](../assets/level-3.png) |
-| Monitoring Implementation and Maintenance | ![Avançado](../assets/level-3.png) |
-| Operating with Service Frameworks | ![Avançado](../assets/level-3.png) |
-| OS Administration | ![Avançado](../assets/level-3.png) |
-| Log Management and Analysis | ![Intermediário](../assets/level-2.png) |
-| Observability and troubleshooting in distributed systems | ![Intermediário](../assets/level-2.png) |
-| Troubleshooting and tracing in distributed systems | ![Intermediário](../assets/level-2.png) |
-| Postmortem and drill procedures | ![Intermediário](../assets/level-2.png) |
-| Service Level Indicators and Objectives (SLI/SLO) | ![Intermediário](../assets/level-2.png) |
-| IT Service Management (ITSM) | ![Intermediário](../assets/level-2.png) |
-| Cloud Operations | ![Intermediário](../assets/level-2.png) |
-| Containerization | ![Intermediário](../assets/level-2.png) |
-| Database Configuration and Maintenance | ![Intermediário](../assets/level-2.png) |
-| Google Technical Support | ![Intermediário](../assets/level-2.png) |
-| Network Administration | ![Intermediário](../assets/level-2.png) |
-| Operating with SDLC Management Frameworks | ![Intermediário](../assets/level-2.png) |
-| Source Code Management | ![Intermediário](../assets/level-2.png) |
-| SQL Scripting | ![Intermediário](../assets/level-2.png) |
-| Web and Application Servers Configuration and Maintenance | ![Intermediário](../assets/level-2.png) |
-| CDN and WAF Configuration and Maintenance | ![Intermediário](../assets/level-2.png) |
-| Cloud Fundamentals | ![Intermediário](../assets/level-2.png) |
-| Cloud Computing basics | ![Iniciante](../assets/level-1.png) |
-| Cloud Computing Best Practices | ![Iniciante](../assets/level-1.png) |
-| Configuration Management Implementation | ![Iniciante](../assets/level-1.png) |
-| Container Orchestration management | ![Iniciante](../assets/level-1.png) |
-| DevOps | ![Iniciante](../assets/level-1.png) |
-| GenAI for Systems Engineering Productivity | ![Iniciante](../assets/level-1.png) |
-| Infrastructure as Code development and maintenance | ![Iniciante](../assets/level-1.png) |
-| Security Architecture | ![Iniciante](../assets/level-1.png) |
+| Site Reliability Engineering | ✅✅✅⬜ |
+| Application Support | ✅✅✅⬜ |
+| Automation Using Scripting and Programming Languages | ✅✅✅⬜ |
+| Monitoring Implementation and Maintenance | ✅✅✅⬜ |
+| Operating with Service Frameworks | ✅✅✅⬜ |
+| OS Administration | ✅✅✅⬜ |
+| Log Management and Analysis | ✅✅⬜⬜ |
+| Observability and troubleshooting in distributed systems | ✅✅⬜⬜ |
+| Troubleshooting and tracing in distributed systems | ✅✅⬜⬜ |
+| Postmortem and drill procedures | ✅✅⬜⬜ |
+| Service Level Indicators and Objectives (SLI/SLO) | ✅✅⬜⬜ |
+| IT Service Management (ITSM) | ✅✅⬜⬜ |
+| Cloud Operations | ✅✅⬜⬜ |
+| Containerization | ✅✅⬜⬜ |
+| Database Configuration and Maintenance | ✅✅⬜⬜ |
+| Google Technical Support | ✅✅⬜⬜ |
+| Network Administration | ✅✅⬜⬜ |
+| Operating with SDLC Management Frameworks | ✅✅⬜⬜ |
+| Source Code Management | ✅✅⬜⬜ |
+| SQL Scripting | ✅✅⬜⬜ |
+| Web and Application Servers Configuration and Maintenance | ✅✅⬜⬜ |
+| CDN and WAF Configuration and Maintenance | ✅✅⬜⬜ |
+| Cloud Fundamentals | ✅✅⬜⬜ |
+| Cloud Computing basics | ✅⬜⬜⬜ |
+| Cloud Computing Best Practices | ✅⬜⬜⬜ |
+| Configuration Management Implementation | ✅⬜⬜⬜ |
+| Container Orchestration management | ✅⬜⬜⬜ |
+| DevOps | ✅⬜⬜⬜ |
+| GenAI for Systems Engineering Productivity | ✅⬜⬜⬜ |
+| Infrastructure as Code development and maintenance | ✅⬜⬜⬜ |
+| Security Architecture | ✅⬜⬜⬜ |
 
 ### Engineering Practices — outras
 
 | Skill | Nível |
 |---|---|
-| Advanced Systems Engineering | ![Avançado](../assets/level-3.png) |
-| ETL/ELT Solutions | ![Avançado](../assets/level-3.png) |
-| Troubleshooting | ![Intermediário](../assets/level-2.png) |
-| Software Engineering Practices | ![Intermediário](../assets/level-2.png) |
-| Other Tech | ![Intermediário](../assets/level-2.png) |
-| .NET Web Development | ![Intermediário](../assets/level-2.png) |
-| Ruby Web Development | ![Intermediário](../assets/level-2.png) |
-| Gen AI Assisted Development | ![Intermediário](../assets/level-2.png) |
-| Data Integration | ![Intermediário](../assets/level-2.png) |
-| Data Administration | ![Intermediário](../assets/level-2.png) |
-| Support.Users | ![Intermediário](../assets/level-2.png) |
-| Knowledge Base Management | ![Intermediário](../assets/level-2.png) |
-| Identity and Access Management Operations | ![Intermediário](../assets/level-2.png) |
-| AI/Generative AI | ![Iniciante](../assets/level-1.png) |
-| CI/CD | ![Iniciante](../assets/level-1.png) |
-| Engineering Excellence | ![Iniciante](../assets/level-1.png) |
-| Gen AI Application Development | ![Iniciante](../assets/level-1.png) |
-| Generative AI Fundamentals | ![Iniciante](../assets/level-1.png) |
-| Prompt Engineering | ![Iniciante](../assets/level-1.png) |
+| Advanced Systems Engineering | ✅✅✅⬜ |
+| ETL/ELT Solutions | ✅✅✅⬜ |
+| Troubleshooting | ✅✅⬜⬜ |
+| Software Engineering Practices | ✅✅⬜⬜ |
+| Other Tech | ✅✅⬜⬜ |
+| .NET Web Development | ✅✅⬜⬜ |
+| Ruby Web Development | ✅✅⬜⬜ |
+| Gen AI Assisted Development | ✅✅⬜⬜ |
+| Data Integration | ✅✅⬜⬜ |
+| Data Administration | ✅✅⬜⬜ |
+| Support.Users | ✅✅⬜⬜ |
+| Knowledge Base Management | ✅✅⬜⬜ |
+| Identity and Access Management Operations | ✅✅⬜⬜ |
+| AI/Generative AI | ✅⬜⬜⬜ |
+| CI/CD | ✅⬜⬜⬜ |
+| Engineering Excellence | ✅⬜⬜⬜ |
+| Gen AI Application Development | ✅⬜⬜⬜ |
+| Generative AI Fundamentals | ✅⬜⬜⬜ |
+| Prompt Engineering | ✅⬜⬜⬜ |
 
 ### Technologies — Computer Languages
 
 | Skill | Nível |
 |---|---|
-| Visual Basic for Applications | ![Especialista](../assets/level-4.png) |
-| Python | ![Avançado](../assets/level-3.png) |
-| Pascal | ![Avançado](../assets/level-3.png) |
-| Bash | ![Intermediário](../assets/level-2.png) |
-| C# | ![Intermediário](../assets/level-2.png) |
-| Dart | ![Intermediário](../assets/level-2.png) |
-| Go Language | ![Iniciante](../assets/level-1.png) |
-| HTML | ![Iniciante](../assets/level-1.png) |
-| JavaScript | ![Iniciante](../assets/level-1.png) |
-| Lua | ![Iniciante](../assets/level-1.png) |
-| PowerShell | ![Iniciante](../assets/level-1.png) |
-| Rust | ![Iniciante](../assets/level-1.png) |
-| TypeScript | ![Iniciante](../assets/level-1.png) |
-| Clojure | ![Iniciante](../assets/level-1.png) |
+| Visual Basic for Applications | ✅✅✅✅ |
+| Python | ✅✅✅⬜ |
+| Pascal | ✅✅✅⬜ |
+| Bash | ✅✅⬜⬜ |
+| C# | ✅✅⬜⬜ |
+| Dart | ✅✅⬜⬜ |
+| Go Language | ✅⬜⬜⬜ |
+| HTML | ✅⬜⬜⬜ |
+| JavaScript | ✅⬜⬜⬜ |
+| Lua | ✅⬜⬜⬜ |
+| PowerShell | ✅⬜⬜⬜ |
+| Rust | ✅⬜⬜⬜ |
+| TypeScript | ✅⬜⬜⬜ |
+| Clojure | ✅⬜⬜⬜ |
 
 ### Technologies — Data
 
 | Skill | Nível |
 |---|---|
-| SQL | ![Avançado](../assets/level-3.png) |
-| SQL Databases | ![Avançado](../assets/level-3.png) |
-| Microsoft Excel | ![Avançado](../assets/level-3.png) |
-| Grafana | ![Intermediário](../assets/level-2.png) |
-| DuckDB | ![Intermediário](../assets/level-2.png) |
-| SQLite | ![Intermediário](../assets/level-2.png) |
-| RDBMS Tools | ![Intermediário](../assets/level-2.png) |
-| Firebird | ![Iniciante](../assets/level-1.png) |
-| InfluxDB | ![Iniciante](../assets/level-1.png) |
-| Kibana | ![Iniciante](../assets/level-1.png) |
-| Microsoft SQL Server | ![Iniciante](../assets/level-1.png) |
-| MongoDB | ![Iniciante](../assets/level-1.png) |
-| MySQL | ![Iniciante](../assets/level-1.png) |
-| NoSQL Databases | ![Iniciante](../assets/level-1.png) |
-| Oracle Database Platform | ![Iniciante](../assets/level-1.png) |
-| Oracle RDBMS | ![Iniciante](../assets/level-1.png) |
-| PostgreSQL | ![Iniciante](../assets/level-1.png) |
-| R Data Science Ecosystem | ![Iniciante](../assets/level-1.png) |
-| RabbitMQ | ![Iniciante](../assets/level-1.png) |
-| Redis | ![Iniciante](../assets/level-1.png) |
+| SQL | ✅✅✅⬜ |
+| SQL Databases | ✅✅✅⬜ |
+| Microsoft Excel | ✅✅✅⬜ |
+| Grafana | ✅✅⬜⬜ |
+| DuckDB | ✅✅⬜⬜ |
+| SQLite | ✅✅⬜⬜ |
+| RDBMS Tools | ✅✅⬜⬜ |
+| Firebird | ✅⬜⬜⬜ |
+| InfluxDB | ✅⬜⬜⬜ |
+| Kibana | ✅⬜⬜⬜ |
+| Microsoft SQL Server | ✅⬜⬜⬜ |
+| MongoDB | ✅⬜⬜⬜ |
+| MySQL | ✅⬜⬜⬜ |
+| NoSQL Databases | ✅⬜⬜⬜ |
+| Oracle Database Platform | ✅⬜⬜⬜ |
+| Oracle RDBMS | ✅⬜⬜⬜ |
+| PostgreSQL | ✅⬜⬜⬜ |
+| R Data Science Ecosystem | ✅⬜⬜⬜ |
+| RabbitMQ | ✅⬜⬜⬜ |
+| Redis | ✅⬜⬜⬜ |
 
 ### Technologies — Platforms
 
 | Skill | Nível |
 |---|---|
-| Docker | ![Intermediário](../assets/level-2.png) |
-| Google Cloud Platform | ![Intermediário](../assets/level-2.png) |
-| Enterprise Resource Planning Systems (ERPs) | ![Intermediário](../assets/level-2.png) |
-| Amazon Web Services | ![Iniciante](../assets/level-1.png) |
-| Dynatrace | ![Iniciante](../assets/level-1.png) |
-| Kubernetes | ![Iniciante](../assets/level-1.png) |
-| Microsoft Azure | ![Iniciante](../assets/level-1.png) |
-| Microsoft SharePoint Server | ![Iniciante](../assets/level-1.png) |
-| Red Hat OpenShift | ![Iniciante](../assets/level-1.png) |
-| Salesforce | ![Iniciante](../assets/level-1.png) |
+| Docker | ✅✅⬜⬜ |
+| Google Cloud Platform | ✅✅⬜⬜ |
+| Enterprise Resource Planning Systems (ERPs) | ✅✅⬜⬜ |
+| Amazon Web Services | ✅⬜⬜⬜ |
+| Dynatrace | ✅⬜⬜⬜ |
+| Kubernetes | ✅⬜⬜⬜ |
+| Microsoft Azure | ✅⬜⬜⬜ |
+| Microsoft SharePoint Server | ✅⬜⬜⬜ |
+| Red Hat OpenShift | ✅⬜⬜⬜ |
+| Salesforce | ✅⬜⬜⬜ |
 
 ### Technologies — Solutions
 
 | Skill | Nível |
 |---|---|
-| Microsoft Office | ![Avançado](../assets/level-3.png) |
-| OpsGenie | ![Avançado](../assets/level-3.png) |
-| Teamwork.com | ![Avançado](../assets/level-3.png) |
-| Atlassian Jira | ![Intermediário](../assets/level-2.png) |
-| BitBucket | ![Intermediário](../assets/level-2.png) |
-| Control-M | ![Intermediário](../assets/level-2.png) |
-| Git | ![Intermediário](../assets/level-2.png) |
-| Linux Containers | ![Intermediário](../assets/level-2.png) |
-| Splunk AppDynamics | ![Intermediário](../assets/level-2.png) |
-| Anthropic Claude (API/Code/Cowork) | ![Iniciante](../assets/level-1.png) |
-| Microsoft Copilot | ![Iniciante](../assets/level-1.png) |
-| Azure DevOps Server | ![Iniciante](../assets/level-1.png) |
-| GitLab | ![Iniciante](../assets/level-1.png) |
-| JetBrains TeamCity | ![Iniciante](../assets/level-1.png) |
-| Microsoft Access | ![Iniciante](../assets/level-1.png) |
-| Octopus Deploy | ![Iniciante](../assets/level-1.png) |
-| Postman | ![Iniciante](../assets/level-1.png) |
-| Rancher | ![Iniciante](../assets/level-1.png) |
-| NodeJS | ![Iniciante](../assets/level-1.png) |
+| Microsoft Office | ✅✅✅⬜ |
+| OpsGenie | ✅✅✅⬜ |
+| Teamwork.com | ✅✅✅⬜ |
+| Atlassian Jira | ✅✅⬜⬜ |
+| BitBucket | ✅✅⬜⬜ |
+| Control-M | ✅✅⬜⬜ |
+| Git | ✅✅⬜⬜ |
+| Linux Containers | ✅✅⬜⬜ |
+| Splunk AppDynamics | ✅✅⬜⬜ |
+| Anthropic Claude (API/Code/Cowork) | ✅⬜⬜⬜ |
+| Microsoft Copilot | ✅⬜⬜⬜ |
+| Azure DevOps Server | ✅⬜⬜⬜ |
+| GitLab | ✅⬜⬜⬜ |
+| JetBrains TeamCity | ✅⬜⬜⬜ |
+| Microsoft Access | ✅⬜⬜⬜ |
+| Octopus Deploy | ✅⬜⬜⬜ |
+| Postman | ✅⬜⬜⬜ |
+| Rancher | ✅⬜⬜⬜ |
+| NodeJS | ✅⬜⬜⬜ |
 
 ### Technologies — IDEs / Infrastructure / OS / Standards / Security
 
 | Skill | Nível |
 |---|---|
-| Microsoft Windows | ![Avançado](../assets/level-3.png) |
-| Programming Technologies | ![Avançado](../assets/level-3.png) |
-| Cursor | ![Intermediário](../assets/level-2.png) |
-| Application Support Tools | ![Intermediário](../assets/level-2.png) |
-| Linux | ![Intermediário](../assets/level-2.png) |
-| Linux Security | ![Intermediário](../assets/level-2.png) |
-| JSON | ![Intermediário](../assets/level-2.png) |
-| Data Privacy | ![Intermediário](../assets/level-2.png) |
-| GitHub Copilot | ![Iniciante](../assets/level-1.png) |
-| Monitoring tools | ![Iniciante](../assets/level-1.png) |
-| Red Hat Enterprise Linux | ![Iniciante](../assets/level-1.png) |
-| REST API | ![Iniciante](../assets/level-1.png) |
-| Social Engineering Protection | ![Iniciante](../assets/level-1.png) |
-| Veeam Backup & Recovery | ![Iniciante](../assets/level-1.png) |
-| Vulnerability Management | ![Iniciante](../assets/level-1.png) |
+| Microsoft Windows | ✅✅✅⬜ |
+| Programming Technologies | ✅✅✅⬜ |
+| Cursor | ✅✅⬜⬜ |
+| Application Support Tools | ✅✅⬜⬜ |
+| Linux | ✅✅⬜⬜ |
+| Linux Security | ✅✅⬜⬜ |
+| JSON | ✅✅⬜⬜ |
+| Data Privacy | ✅✅⬜⬜ |
+| GitHub Copilot | ✅⬜⬜⬜ |
+| Monitoring tools | ✅⬜⬜⬜ |
+| Red Hat Enterprise Linux | ✅⬜⬜⬜ |
+| REST API | ✅⬜⬜⬜ |
+| Social Engineering Protection | ✅⬜⬜⬜ |
+| Veeam Backup & Recovery | ✅⬜⬜⬜ |
+| Vulnerability Management | ✅⬜⬜⬜ |
 
 ### Frameworks
 
 | Skill | Nível |
 |---|---|
-| FastAPI | ![Iniciante](../assets/level-1.png) |
-| Flutter | ![Iniciante](../assets/level-1.png) |
-| Tailwind CSS | ![Iniciante](../assets/level-1.png) |
-| Cloud Well-Architected Frameworks | ![Iniciante](../assets/level-1.png) |
+| FastAPI | ✅⬜⬜⬜ |
+| Flutter | ✅⬜⬜⬜ |
+| Tailwind CSS | ✅⬜⬜⬜ |
+| Cloud Well-Architected Frameworks | ✅⬜⬜⬜ |
 
 ### Academic Disciplines — Applied Sciences
 
 | Skill | Nível |
 |---|---|
-| Hands-on Development | ![Avançado](../assets/level-3.png) |
-| Software Development | ![Avançado](../assets/level-3.png) |
-| Object-oriented Programming | ![Intermediário](../assets/level-2.png) |
-| REST | ![Intermediário](../assets/level-2.png) |
-| AI Ethics | ![Iniciante](../assets/level-1.png) |
-| Common security knowledge | ![Iniciante](../assets/level-1.png) |
-| Full-Stack Development | ![Iniciante](../assets/level-1.png) |
+| Hands-on Development | ✅✅✅⬜ |
+| Software Development | ✅✅✅⬜ |
+| Object-oriented Programming | ✅✅⬜⬜ |
+| REST | ✅✅⬜⬜ |
+| AI Ethics | ✅⬜⬜⬜ |
+| Common security knowledge | ✅⬜⬜⬜ |
+| Full-Stack Development | ✅⬜⬜⬜ |
 
 ### AI
 
 | Skill | Nível |
 |---|---|
-| AI Security | ![Iniciante](../assets/level-1.png) |
-| Responsible AI | ![Iniciante](../assets/level-1.png) |
+| AI Security | ✅⬜⬜⬜ |
+| Responsible AI | ✅⬜⬜⬜ |
 
 ### Leadership & Soft Skills
 
 | Skill | Nível |
 |---|---|
-| Developing Others | ![Avançado](../assets/level-3.png) |
-| Being a Team Player | ![Avançado](../assets/level-3.png) |
-| Managing Teamwork | ![Avançado](../assets/level-3.png) |
-| Ownership | ![Avançado](../assets/level-3.png) |
-| Training Delivery | ![Avançado](../assets/level-3.png) |
-| Leadership | ![Intermediário](../assets/level-2.png) |
-| Organizational culture ambassador | ![Intermediário](../assets/level-2.png) |
-| Organizational Savviness | ![Intermediário](../assets/level-2.png) |
-| Communication | ![Intermediário](../assets/level-2.png) |
-| Building dialogue | ![Intermediário](../assets/level-2.png) |
-| Client Relationship Management | ![Intermediário](../assets/level-2.png) |
-| Consultancy | ![Intermediário](../assets/level-2.png) |
-| Delivery Excellence | ![Intermediário](../assets/level-2.png) |
-| Diversity, Equity, and Inclusion | ![Intermediário](../assets/level-2.png) |
-| Financial Awareness | ![Intermediário](../assets/level-2.png) |
-| Business Acumen | ![Intermediário](../assets/level-2.png) |
-| Market orientation | ![Intermediário](../assets/level-2.png) |
-| Continuous learning | ![Intermediário](../assets/level-2.png) |
-| Data Analysis | ![Intermediário](../assets/level-2.png) |
-| Adaptability | ![Intermediário](../assets/level-2.png) |
-| Problem-solving | ![Intermediário](../assets/level-2.png) |
-| Self-Management | ![Intermediário](../assets/level-2.png) |
-| Meeting Facilitation | ![Iniciante](../assets/level-1.png) |
-| Driving Change and Innovation | ![Iniciante](../assets/level-1.png) |
-| Mentoring | ![Iniciante](../assets/level-1.png) |
+| Developing Others | ✅✅✅⬜ |
+| Being a Team Player | ✅✅✅⬜ |
+| Managing Teamwork | ✅✅✅⬜ |
+| Ownership | ✅✅✅⬜ |
+| Training Delivery | ✅✅✅⬜ |
+| Leadership | ✅✅⬜⬜ |
+| Organizational culture ambassador | ✅✅⬜⬜ |
+| Organizational Savviness | ✅✅⬜⬜ |
+| Communication | ✅✅⬜⬜ |
+| Building dialogue | ✅✅⬜⬜ |
+| Client Relationship Management | ✅✅⬜⬜ |
+| Consultancy | ✅✅⬜⬜ |
+| Delivery Excellence | ✅✅⬜⬜ |
+| Diversity, Equity, and Inclusion | ✅✅⬜⬜ |
+| Financial Awareness | ✅✅⬜⬜ |
+| Business Acumen | ✅✅⬜⬜ |
+| Market orientation | ✅✅⬜⬜ |
+| Continuous learning | ✅✅⬜⬜ |
+| Data Analysis | ✅✅⬜⬜ |
+| Adaptability | ✅✅⬜⬜ |
+| Problem-solving | ✅✅⬜⬜ |
+| Self-Management | ✅✅⬜⬜ |
+| Meeting Facilitation | ✅⬜⬜⬜ |
+| Driving Change and Innovation | ✅⬜⬜⬜ |
+| Mentoring | ✅⬜⬜⬜ |
 
 ### Managerial
 
 | Skill | Nível |
 |---|---|
-| Agile | ![Intermediário](../assets/level-2.png) |
-| Change management | ![Intermediário](../assets/level-2.png) |
-| Kanban | ![Intermediário](../assets/level-2.png) |
-| Root Cause Analysis | ![Intermediário](../assets/level-2.png) |
-| Project Management | ![Intermediário](../assets/level-2.png) |
-| Onboarding and Adaptation | ![Intermediário](../assets/level-2.png) |
-| Information Technology Infrastructure Library | ![Intermediário](../assets/level-2.png) |
-| Service Management | ![Intermediário](../assets/level-2.png) |
-| Quality Management | ![Iniciante](../assets/level-1.png) |
-| People Management | ![Iniciante](../assets/level-1.png) |
-| Product Management | ![Iniciante](../assets/level-1.png) |
-| ITIL Intermediate Service Design | ![Iniciante](../assets/level-1.png) |
-| ITIL Intermediate Service Strategy | ![Iniciante](../assets/level-1.png) |
-| Engineering Management | ![Iniciante](../assets/level-1.png) |
-| Management | ![Iniciante](../assets/level-1.png) |
+| Agile | ✅✅⬜⬜ |
+| Change management | ✅✅⬜⬜ |
+| Kanban | ✅✅⬜⬜ |
+| Root Cause Analysis | ✅✅⬜⬜ |
+| Project Management | ✅✅⬜⬜ |
+| Onboarding and Adaptation | ✅✅⬜⬜ |
+| Information Technology Infrastructure Library | ✅✅⬜⬜ |
+| Service Management | ✅✅⬜⬜ |
+| Quality Management | ✅⬜⬜⬜ |
+| People Management | ✅⬜⬜⬜ |
+| Product Management | ✅⬜⬜⬜ |
+| ITIL Intermediate Service Design | ✅⬜⬜⬜ |
+| ITIL Intermediate Service Strategy | ✅⬜⬜⬜ |
+| Engineering Management | ✅⬜⬜⬜ |
+| Management | ✅⬜⬜⬜ |
 
 ### Business Functions / Consulting / Engagement
 
 | Skill | Nível |
 |---|---|
-| Human Resource | ![Intermediário](../assets/level-2.png) |
-| Training and Development | ![Intermediário](../assets/level-2.png) |
-| Customer Service [Supply Chain] | ![Intermediário](../assets/level-2.png) |
-| Customer Service & Support | ![Intermediário](../assets/level-2.png) |
-| Customer Service & Support Strategy | ![Intermediário](../assets/level-2.png) |
-| Custom Software & Application Development | ![Intermediário](../assets/level-2.png) |
-| Support & Maintenance Program | ![Intermediário](../assets/level-2.png) |
-| Business or Operating Model Transformation | ![Intermediário](../assets/level-2.png) |
-| Digital Transformation Program | ![Intermediário](../assets/level-2.png) |
-| Digital Marketing | ![Iniciante](../assets/level-1.png) |
-| Security & Risk Management | ![Iniciante](../assets/level-1.png) |
+| Human Resource | ✅✅⬜⬜ |
+| Training and Development | ✅✅⬜⬜ |
+| Customer Service [Supply Chain] | ✅✅⬜⬜ |
+| Customer Service & Support | ✅✅⬜⬜ |
+| Customer Service & Support Strategy | ✅✅⬜⬜ |
+| Custom Software & Application Development | ✅✅⬜⬜ |
+| Support & Maintenance Program | ✅✅⬜⬜ |
+| Business or Operating Model Transformation | ✅✅⬜⬜ |
+| Digital Transformation Program | ✅✅⬜⬜ |
+| Digital Marketing | ✅⬜⬜⬜ |
+| Security & Risk Management | ✅⬜⬜⬜ |
 
 ### Industries
 
 | Skill | Nível |
 |---|---|
-| Software & Hi-Tech | ![Intermediário](../assets/level-2.png) |
-| Education | ![Intermediário](../assets/level-2.png) |
-| Non-profit | ![Intermediário](../assets/level-2.png) |
-| Digital Banking | ![Intermediário](../assets/level-2.png) |
-| Financial Services | ![Intermediário](../assets/level-2.png) |
-| FinTech | ![Intermediário](../assets/level-2.png) |
-| Investment Banking | ![Intermediário](../assets/level-2.png) |
-| Agriculture | ![Intermediário](../assets/level-2.png) |
-| Asset Management | ![Iniciante](../assets/level-1.png) |
+| Software & Hi-Tech | ✅✅⬜⬜ |
+| Education | ✅✅⬜⬜ |
+| Non-profit | ✅✅⬜⬜ |
+| Digital Banking | ✅✅⬜⬜ |
+| Financial Services | ✅✅⬜⬜ |
+| FinTech | ✅✅⬜⬜ |
+| Investment Banking | ✅✅⬜⬜ |
+| Agriculture | ✅✅⬜⬜ |
+| Asset Management | ✅⬜⬜⬜ |

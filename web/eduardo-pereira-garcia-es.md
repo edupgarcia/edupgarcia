@@ -393,47 +393,47 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Nivel | Indicador |
 |---|---|
-| 1 — Novato | ![Novato](../assets/level-1.png) |
-| 2 — Intermedio | ![Intermedio](../assets/level-2.png) |
-| 3 — Avanzado | ![Avanzado](../assets/level-3.png) |
-| 4 — Experto | ![Experto](../assets/level-4.png) |
+| 1 — Novato | ✅⬜⬜⬜ |
+| 2 — Intermedio | ✅✅⬜⬜ |
+| 3 — Avanzado | ✅✅✅⬜ |
+| 4 — Experto | ✅✅✅✅ |
 
 <details>
 <summary>Engineering Practices — Cloud</summary>
 
 | Skill | Nivel |
 |---|---|
-| Site Reliability Engineering | ![Avanzado](../assets/level-3.png) |
-| Application Support | ![Avanzado](../assets/level-3.png) |
-| Automation Using Scripting and Programming Languages | ![Avanzado](../assets/level-3.png) |
-| Monitoring Implementation and Maintenance | ![Avanzado](../assets/level-3.png) |
-| Operating with Service Frameworks | ![Avanzado](../assets/level-3.png) |
-| OS Administration | ![Avanzado](../assets/level-3.png) |
-| Log Management and Analysis | ![Intermedio](../assets/level-2.png) |
-| Observability and troubleshooting in distributed systems | ![Intermedio](../assets/level-2.png) |
-| Troubleshooting and tracing in distributed systems | ![Intermedio](../assets/level-2.png) |
-| Postmortem and drill procedures | ![Intermedio](../assets/level-2.png) |
-| Service Level Indicators and Objectives (SLI/SLO) | ![Intermedio](../assets/level-2.png) |
-| IT Service Management (ITSM) | ![Intermedio](../assets/level-2.png) |
-| Cloud Operations | ![Intermedio](../assets/level-2.png) |
-| Containerization | ![Intermedio](../assets/level-2.png) |
-| Database Configuration and Maintenance | ![Intermedio](../assets/level-2.png) |
-| Google Technical Support | ![Intermedio](../assets/level-2.png) |
-| Network Administration | ![Intermedio](../assets/level-2.png) |
-| Operating with SDLC Management Frameworks | ![Intermedio](../assets/level-2.png) |
-| Source Code Management | ![Intermedio](../assets/level-2.png) |
-| SQL Scripting | ![Intermedio](../assets/level-2.png) |
-| Web and Application Servers Configuration and Maintenance | ![Intermedio](../assets/level-2.png) |
-| CDN and WAF Configuration and Maintenance | ![Intermedio](../assets/level-2.png) |
-| Cloud Fundamentals | ![Intermedio](../assets/level-2.png) |
-| Cloud Computing basics | ![Novato](../assets/level-1.png) |
-| Cloud Computing Best Practices | ![Novato](../assets/level-1.png) |
-| Configuration Management Implementation | ![Novato](../assets/level-1.png) |
-| Container Orchestration management | ![Novato](../assets/level-1.png) |
-| DevOps | ![Novato](../assets/level-1.png) |
-| GenAI for Systems Engineering Productivity | ![Novato](../assets/level-1.png) |
-| Infrastructure as Code development and maintenance | ![Novato](../assets/level-1.png) |
-| Security Architecture | ![Novato](../assets/level-1.png) |
+| Site Reliability Engineering | ✅✅✅⬜ |
+| Application Support | ✅✅✅⬜ |
+| Automation Using Scripting and Programming Languages | ✅✅✅⬜ |
+| Monitoring Implementation and Maintenance | ✅✅✅⬜ |
+| Operating with Service Frameworks | ✅✅✅⬜ |
+| OS Administration | ✅✅✅⬜ |
+| Log Management and Analysis | ✅✅⬜⬜ |
+| Observability and troubleshooting in distributed systems | ✅✅⬜⬜ |
+| Troubleshooting and tracing in distributed systems | ✅✅⬜⬜ |
+| Postmortem and drill procedures | ✅✅⬜⬜ |
+| Service Level Indicators and Objectives (SLI/SLO) | ✅✅⬜⬜ |
+| IT Service Management (ITSM) | ✅✅⬜⬜ |
+| Cloud Operations | ✅✅⬜⬜ |
+| Containerization | ✅✅⬜⬜ |
+| Database Configuration and Maintenance | ✅✅⬜⬜ |
+| Google Technical Support | ✅✅⬜⬜ |
+| Network Administration | ✅✅⬜⬜ |
+| Operating with SDLC Management Frameworks | ✅✅⬜⬜ |
+| Source Code Management | ✅✅⬜⬜ |
+| SQL Scripting | ✅✅⬜⬜ |
+| Web and Application Servers Configuration and Maintenance | ✅✅⬜⬜ |
+| CDN and WAF Configuration and Maintenance | ✅✅⬜⬜ |
+| Cloud Fundamentals | ✅✅⬜⬜ |
+| Cloud Computing basics | ✅⬜⬜⬜ |
+| Cloud Computing Best Practices | ✅⬜⬜⬜ |
+| Configuration Management Implementation | ✅⬜⬜⬜ |
+| Container Orchestration management | ✅⬜⬜⬜ |
+| DevOps | ✅⬜⬜⬜ |
+| GenAI for Systems Engineering Productivity | ✅⬜⬜⬜ |
+| Infrastructure as Code development and maintenance | ✅⬜⬜⬜ |
+| Security Architecture | ✅⬜⬜⬜ |
 
 </details>
 
@@ -442,25 +442,25 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Advanced Systems Engineering | ![Avanzado](../assets/level-3.png) |
-| ETL/ELT Solutions | ![Avanzado](../assets/level-3.png) |
-| Troubleshooting | ![Intermedio](../assets/level-2.png) |
-| Software Engineering Practices | ![Intermedio](../assets/level-2.png) |
-| Other Tech | ![Intermedio](../assets/level-2.png) |
-| .NET Web Development | ![Intermedio](../assets/level-2.png) |
-| Ruby Web Development | ![Intermedio](../assets/level-2.png) |
-| Gen AI Assisted Development | ![Intermedio](../assets/level-2.png) |
-| Data Integration | ![Intermedio](../assets/level-2.png) |
-| Data Administration | ![Intermedio](../assets/level-2.png) |
-| Support.Users | ![Intermedio](../assets/level-2.png) |
-| Knowledge Base Management | ![Intermedio](../assets/level-2.png) |
-| Identity and Access Management Operations | ![Intermedio](../assets/level-2.png) |
-| AI/Generative AI | ![Novato](../assets/level-1.png) |
-| CI/CD | ![Novato](../assets/level-1.png) |
-| Engineering Excellence | ![Novato](../assets/level-1.png) |
-| Gen AI Application Development | ![Novato](../assets/level-1.png) |
-| Generative AI Fundamentals | ![Novato](../assets/level-1.png) |
-| Prompt Engineering | ![Novato](../assets/level-1.png) |
+| Advanced Systems Engineering | ✅✅✅⬜ |
+| ETL/ELT Solutions | ✅✅✅⬜ |
+| Troubleshooting | ✅✅⬜⬜ |
+| Software Engineering Practices | ✅✅⬜⬜ |
+| Other Tech | ✅✅⬜⬜ |
+| .NET Web Development | ✅✅⬜⬜ |
+| Ruby Web Development | ✅✅⬜⬜ |
+| Gen AI Assisted Development | ✅✅⬜⬜ |
+| Data Integration | ✅✅⬜⬜ |
+| Data Administration | ✅✅⬜⬜ |
+| Support.Users | ✅✅⬜⬜ |
+| Knowledge Base Management | ✅✅⬜⬜ |
+| Identity and Access Management Operations | ✅✅⬜⬜ |
+| AI/Generative AI | ✅⬜⬜⬜ |
+| CI/CD | ✅⬜⬜⬜ |
+| Engineering Excellence | ✅⬜⬜⬜ |
+| Gen AI Application Development | ✅⬜⬜⬜ |
+| Generative AI Fundamentals | ✅⬜⬜⬜ |
+| Prompt Engineering | ✅⬜⬜⬜ |
 
 </details>
 
@@ -469,20 +469,20 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Visual Basic for Applications | ![Experto](../assets/level-4.png) |
-| Python | ![Avanzado](../assets/level-3.png) |
-| Pascal | ![Avanzado](../assets/level-3.png) |
-| Bash | ![Intermedio](../assets/level-2.png) |
-| C# | ![Intermedio](../assets/level-2.png) |
-| Dart | ![Intermedio](../assets/level-2.png) |
-| Go Language | ![Novato](../assets/level-1.png) |
-| HTML | ![Novato](../assets/level-1.png) |
-| JavaScript | ![Novato](../assets/level-1.png) |
-| Lua | ![Novato](../assets/level-1.png) |
-| PowerShell | ![Novato](../assets/level-1.png) |
-| Rust | ![Novato](../assets/level-1.png) |
-| TypeScript | ![Novato](../assets/level-1.png) |
-| Clojure | ![Novato](../assets/level-1.png) |
+| Visual Basic for Applications | ✅✅✅✅ |
+| Python | ✅✅✅⬜ |
+| Pascal | ✅✅✅⬜ |
+| Bash | ✅✅⬜⬜ |
+| C# | ✅✅⬜⬜ |
+| Dart | ✅✅⬜⬜ |
+| Go Language | ✅⬜⬜⬜ |
+| HTML | ✅⬜⬜⬜ |
+| JavaScript | ✅⬜⬜⬜ |
+| Lua | ✅⬜⬜⬜ |
+| PowerShell | ✅⬜⬜⬜ |
+| Rust | ✅⬜⬜⬜ |
+| TypeScript | ✅⬜⬜⬜ |
+| Clojure | ✅⬜⬜⬜ |
 
 </details>
 
@@ -491,26 +491,26 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| SQL | ![Avanzado](../assets/level-3.png) |
-| SQL Databases | ![Avanzado](../assets/level-3.png) |
-| Microsoft Excel | ![Avanzado](../assets/level-3.png) |
-| Grafana | ![Intermedio](../assets/level-2.png) |
-| DuckDB | ![Intermedio](../assets/level-2.png) |
-| SQLite | ![Intermedio](../assets/level-2.png) |
-| RDBMS Tools | ![Intermedio](../assets/level-2.png) |
-| Firebird | ![Novato](../assets/level-1.png) |
-| InfluxDB | ![Novato](../assets/level-1.png) |
-| Kibana | ![Novato](../assets/level-1.png) |
-| Microsoft SQL Server | ![Novato](../assets/level-1.png) |
-| MongoDB | ![Novato](../assets/level-1.png) |
-| MySQL | ![Novato](../assets/level-1.png) |
-| NoSQL Databases | ![Novato](../assets/level-1.png) |
-| Oracle Database Platform | ![Novato](../assets/level-1.png) |
-| Oracle RDBMS | ![Novato](../assets/level-1.png) |
-| PostgreSQL | ![Novato](../assets/level-1.png) |
-| R Data Science Ecosystem | ![Novato](../assets/level-1.png) |
-| RabbitMQ | ![Novato](../assets/level-1.png) |
-| Redis | ![Novato](../assets/level-1.png) |
+| SQL | ✅✅✅⬜ |
+| SQL Databases | ✅✅✅⬜ |
+| Microsoft Excel | ✅✅✅⬜ |
+| Grafana | ✅✅⬜⬜ |
+| DuckDB | ✅✅⬜⬜ |
+| SQLite | ✅✅⬜⬜ |
+| RDBMS Tools | ✅✅⬜⬜ |
+| Firebird | ✅⬜⬜⬜ |
+| InfluxDB | ✅⬜⬜⬜ |
+| Kibana | ✅⬜⬜⬜ |
+| Microsoft SQL Server | ✅⬜⬜⬜ |
+| MongoDB | ✅⬜⬜⬜ |
+| MySQL | ✅⬜⬜⬜ |
+| NoSQL Databases | ✅⬜⬜⬜ |
+| Oracle Database Platform | ✅⬜⬜⬜ |
+| Oracle RDBMS | ✅⬜⬜⬜ |
+| PostgreSQL | ✅⬜⬜⬜ |
+| R Data Science Ecosystem | ✅⬜⬜⬜ |
+| RabbitMQ | ✅⬜⬜⬜ |
+| Redis | ✅⬜⬜⬜ |
 
 </details>
 
@@ -519,16 +519,16 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Docker | ![Intermedio](../assets/level-2.png) |
-| Google Cloud Platform | ![Intermedio](../assets/level-2.png) |
-| Enterprise Resource Planning Systems (ERPs) | ![Intermedio](../assets/level-2.png) |
-| Amazon Web Services | ![Novato](../assets/level-1.png) |
-| Dynatrace | ![Novato](../assets/level-1.png) |
-| Kubernetes | ![Novato](../assets/level-1.png) |
-| Microsoft Azure | ![Novato](../assets/level-1.png) |
-| Microsoft SharePoint Server | ![Novato](../assets/level-1.png) |
-| Red Hat OpenShift | ![Novato](../assets/level-1.png) |
-| Salesforce | ![Novato](../assets/level-1.png) |
+| Docker | ✅✅⬜⬜ |
+| Google Cloud Platform | ✅✅⬜⬜ |
+| Enterprise Resource Planning Systems (ERPs) | ✅✅⬜⬜ |
+| Amazon Web Services | ✅⬜⬜⬜ |
+| Dynatrace | ✅⬜⬜⬜ |
+| Kubernetes | ✅⬜⬜⬜ |
+| Microsoft Azure | ✅⬜⬜⬜ |
+| Microsoft SharePoint Server | ✅⬜⬜⬜ |
+| Red Hat OpenShift | ✅⬜⬜⬜ |
+| Salesforce | ✅⬜⬜⬜ |
 
 </details>
 
@@ -537,25 +537,25 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Microsoft Office | ![Avanzado](../assets/level-3.png) |
-| OpsGenie | ![Avanzado](../assets/level-3.png) |
-| Teamwork.com | ![Avanzado](../assets/level-3.png) |
-| Atlassian Jira | ![Intermedio](../assets/level-2.png) |
-| BitBucket | ![Intermedio](../assets/level-2.png) |
-| Control-M | ![Intermedio](../assets/level-2.png) |
-| Git | ![Intermedio](../assets/level-2.png) |
-| Linux Containers | ![Intermedio](../assets/level-2.png) |
-| Splunk AppDynamics | ![Intermedio](../assets/level-2.png) |
-| Anthropic Claude (API/Code/Cowork) | ![Novato](../assets/level-1.png) |
-| Microsoft Copilot | ![Novato](../assets/level-1.png) |
-| Azure DevOps Server | ![Novato](../assets/level-1.png) |
-| GitLab | ![Novato](../assets/level-1.png) |
-| JetBrains TeamCity | ![Novato](../assets/level-1.png) |
-| Microsoft Access | ![Novato](../assets/level-1.png) |
-| Octopus Deploy | ![Novato](../assets/level-1.png) |
-| Postman | ![Novato](../assets/level-1.png) |
-| Rancher | ![Novato](../assets/level-1.png) |
-| NodeJS | ![Novato](../assets/level-1.png) |
+| Microsoft Office | ✅✅✅⬜ |
+| OpsGenie | ✅✅✅⬜ |
+| Teamwork.com | ✅✅✅⬜ |
+| Atlassian Jira | ✅✅⬜⬜ |
+| BitBucket | ✅✅⬜⬜ |
+| Control-M | ✅✅⬜⬜ |
+| Git | ✅✅⬜⬜ |
+| Linux Containers | ✅✅⬜⬜ |
+| Splunk AppDynamics | ✅✅⬜⬜ |
+| Anthropic Claude (API/Code/Cowork) | ✅⬜⬜⬜ |
+| Microsoft Copilot | ✅⬜⬜⬜ |
+| Azure DevOps Server | ✅⬜⬜⬜ |
+| GitLab | ✅⬜⬜⬜ |
+| JetBrains TeamCity | ✅⬜⬜⬜ |
+| Microsoft Access | ✅⬜⬜⬜ |
+| Octopus Deploy | ✅⬜⬜⬜ |
+| Postman | ✅⬜⬜⬜ |
+| Rancher | ✅⬜⬜⬜ |
+| NodeJS | ✅⬜⬜⬜ |
 
 </details>
 
@@ -564,21 +564,21 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Microsoft Windows | ![Avanzado](../assets/level-3.png) |
-| Programming Technologies | ![Avanzado](../assets/level-3.png) |
-| Cursor | ![Intermedio](../assets/level-2.png) |
-| Application Support Tools | ![Intermedio](../assets/level-2.png) |
-| Linux | ![Intermedio](../assets/level-2.png) |
-| Linux Security | ![Intermedio](../assets/level-2.png) |
-| JSON | ![Intermedio](../assets/level-2.png) |
-| Data Privacy | ![Intermedio](../assets/level-2.png) |
-| GitHub Copilot | ![Novato](../assets/level-1.png) |
-| Monitoring tools | ![Novato](../assets/level-1.png) |
-| Red Hat Enterprise Linux | ![Novato](../assets/level-1.png) |
-| REST API | ![Novato](../assets/level-1.png) |
-| Social Engineering Protection | ![Novato](../assets/level-1.png) |
-| Veeam Backup & Recovery | ![Novato](../assets/level-1.png) |
-| Vulnerability Management | ![Novato](../assets/level-1.png) |
+| Microsoft Windows | ✅✅✅⬜ |
+| Programming Technologies | ✅✅✅⬜ |
+| Cursor | ✅✅⬜⬜ |
+| Application Support Tools | ✅✅⬜⬜ |
+| Linux | ✅✅⬜⬜ |
+| Linux Security | ✅✅⬜⬜ |
+| JSON | ✅✅⬜⬜ |
+| Data Privacy | ✅✅⬜⬜ |
+| GitHub Copilot | ✅⬜⬜⬜ |
+| Monitoring tools | ✅⬜⬜⬜ |
+| Red Hat Enterprise Linux | ✅⬜⬜⬜ |
+| REST API | ✅⬜⬜⬜ |
+| Social Engineering Protection | ✅⬜⬜⬜ |
+| Veeam Backup & Recovery | ✅⬜⬜⬜ |
+| Vulnerability Management | ✅⬜⬜⬜ |
 
 </details>
 
@@ -587,10 +587,10 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| FastAPI | ![Novato](../assets/level-1.png) |
-| Flutter | ![Novato](../assets/level-1.png) |
-| Tailwind CSS | ![Novato](../assets/level-1.png) |
-| Cloud Well-Architected Frameworks | ![Novato](../assets/level-1.png) |
+| FastAPI | ✅⬜⬜⬜ |
+| Flutter | ✅⬜⬜⬜ |
+| Tailwind CSS | ✅⬜⬜⬜ |
+| Cloud Well-Architected Frameworks | ✅⬜⬜⬜ |
 
 </details>
 
@@ -599,13 +599,13 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Hands-on Development | ![Avanzado](../assets/level-3.png) |
-| Software Development | ![Avanzado](../assets/level-3.png) |
-| Object-oriented Programming | ![Intermedio](../assets/level-2.png) |
-| REST | ![Intermedio](../assets/level-2.png) |
-| AI Ethics | ![Novato](../assets/level-1.png) |
-| Common security knowledge | ![Novato](../assets/level-1.png) |
-| Full-Stack Development | ![Novato](../assets/level-1.png) |
+| Hands-on Development | ✅✅✅⬜ |
+| Software Development | ✅✅✅⬜ |
+| Object-oriented Programming | ✅✅⬜⬜ |
+| REST | ✅✅⬜⬜ |
+| AI Ethics | ✅⬜⬜⬜ |
+| Common security knowledge | ✅⬜⬜⬜ |
+| Full-Stack Development | ✅⬜⬜⬜ |
 
 </details>
 
@@ -614,8 +614,8 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| AI Security | ![Novato](../assets/level-1.png) |
-| Responsible AI | ![Novato](../assets/level-1.png) |
+| AI Security | ✅⬜⬜⬜ |
+| Responsible AI | ✅⬜⬜⬜ |
 
 </details>
 
@@ -624,31 +624,31 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Developing Others | ![Avanzado](../assets/level-3.png) |
-| Being a Team Player | ![Avanzado](../assets/level-3.png) |
-| Managing Teamwork | ![Avanzado](../assets/level-3.png) |
-| Ownership | ![Avanzado](../assets/level-3.png) |
-| Training Delivery | ![Avanzado](../assets/level-3.png) |
-| Leadership | ![Intermedio](../assets/level-2.png) |
-| Organizational culture ambassador | ![Intermedio](../assets/level-2.png) |
-| Organizational Savviness | ![Intermedio](../assets/level-2.png) |
-| Communication | ![Intermedio](../assets/level-2.png) |
-| Building dialogue | ![Intermedio](../assets/level-2.png) |
-| Client Relationship Management | ![Intermedio](../assets/level-2.png) |
-| Consultancy | ![Intermedio](../assets/level-2.png) |
-| Delivery Excellence | ![Intermedio](../assets/level-2.png) |
-| Diversity, Equity, and Inclusion | ![Intermedio](../assets/level-2.png) |
-| Financial Awareness | ![Intermedio](../assets/level-2.png) |
-| Business Acumen | ![Intermedio](../assets/level-2.png) |
-| Market orientation | ![Intermedio](../assets/level-2.png) |
-| Continuous learning | ![Intermedio](../assets/level-2.png) |
-| Data Analysis | ![Intermedio](../assets/level-2.png) |
-| Adaptability | ![Intermedio](../assets/level-2.png) |
-| Problem-solving | ![Intermedio](../assets/level-2.png) |
-| Self-Management | ![Intermedio](../assets/level-2.png) |
-| Meeting Facilitation | ![Novato](../assets/level-1.png) |
-| Driving Change and Innovation | ![Novato](../assets/level-1.png) |
-| Mentoring | ![Novato](../assets/level-1.png) |
+| Developing Others | ✅✅✅⬜ |
+| Being a Team Player | ✅✅✅⬜ |
+| Managing Teamwork | ✅✅✅⬜ |
+| Ownership | ✅✅✅⬜ |
+| Training Delivery | ✅✅✅⬜ |
+| Leadership | ✅✅⬜⬜ |
+| Organizational culture ambassador | ✅✅⬜⬜ |
+| Organizational Savviness | ✅✅⬜⬜ |
+| Communication | ✅✅⬜⬜ |
+| Building dialogue | ✅✅⬜⬜ |
+| Client Relationship Management | ✅✅⬜⬜ |
+| Consultancy | ✅✅⬜⬜ |
+| Delivery Excellence | ✅✅⬜⬜ |
+| Diversity, Equity, and Inclusion | ✅✅⬜⬜ |
+| Financial Awareness | ✅✅⬜⬜ |
+| Business Acumen | ✅✅⬜⬜ |
+| Market orientation | ✅✅⬜⬜ |
+| Continuous learning | ✅✅⬜⬜ |
+| Data Analysis | ✅✅⬜⬜ |
+| Adaptability | ✅✅⬜⬜ |
+| Problem-solving | ✅✅⬜⬜ |
+| Self-Management | ✅✅⬜⬜ |
+| Meeting Facilitation | ✅⬜⬜⬜ |
+| Driving Change and Innovation | ✅⬜⬜⬜ |
+| Mentoring | ✅⬜⬜⬜ |
 
 </details>
 
@@ -657,21 +657,21 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Agile | ![Intermedio](../assets/level-2.png) |
-| Change management | ![Intermedio](../assets/level-2.png) |
-| Kanban | ![Intermedio](../assets/level-2.png) |
-| Root Cause Analysis | ![Intermedio](../assets/level-2.png) |
-| Project Management | ![Intermedio](../assets/level-2.png) |
-| Onboarding and Adaptation | ![Intermedio](../assets/level-2.png) |
-| Information Technology Infrastructure Library | ![Intermedio](../assets/level-2.png) |
-| Service Management | ![Intermedio](../assets/level-2.png) |
-| Quality Management | ![Novato](../assets/level-1.png) |
-| People Management | ![Novato](../assets/level-1.png) |
-| Product Management | ![Novato](../assets/level-1.png) |
-| ITIL Intermediate Service Design | ![Novato](../assets/level-1.png) |
-| ITIL Intermediate Service Strategy | ![Novato](../assets/level-1.png) |
-| Engineering Management | ![Novato](../assets/level-1.png) |
-| Management | ![Novato](../assets/level-1.png) |
+| Agile | ✅✅⬜⬜ |
+| Change management | ✅✅⬜⬜ |
+| Kanban | ✅✅⬜⬜ |
+| Root Cause Analysis | ✅✅⬜⬜ |
+| Project Management | ✅✅⬜⬜ |
+| Onboarding and Adaptation | ✅✅⬜⬜ |
+| Information Technology Infrastructure Library | ✅✅⬜⬜ |
+| Service Management | ✅✅⬜⬜ |
+| Quality Management | ✅⬜⬜⬜ |
+| People Management | ✅⬜⬜⬜ |
+| Product Management | ✅⬜⬜⬜ |
+| ITIL Intermediate Service Design | ✅⬜⬜⬜ |
+| ITIL Intermediate Service Strategy | ✅⬜⬜⬜ |
+| Engineering Management | ✅⬜⬜⬜ |
+| Management | ✅⬜⬜⬜ |
 
 </details>
 
@@ -680,17 +680,17 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Human Resource | ![Intermedio](../assets/level-2.png) |
-| Training and Development | ![Intermedio](../assets/level-2.png) |
-| Customer Service [Supply Chain] | ![Intermedio](../assets/level-2.png) |
-| Customer Service & Support | ![Intermedio](../assets/level-2.png) |
-| Customer Service & Support Strategy | ![Intermedio](../assets/level-2.png) |
-| Custom Software & Application Development | ![Intermedio](../assets/level-2.png) |
-| Support & Maintenance Program | ![Intermedio](../assets/level-2.png) |
-| Business or Operating Model Transformation | ![Intermedio](../assets/level-2.png) |
-| Digital Transformation Program | ![Intermedio](../assets/level-2.png) |
-| Digital Marketing | ![Novato](../assets/level-1.png) |
-| Security & Risk Management | ![Novato](../assets/level-1.png) |
+| Human Resource | ✅✅⬜⬜ |
+| Training and Development | ✅✅⬜⬜ |
+| Customer Service [Supply Chain] | ✅✅⬜⬜ |
+| Customer Service & Support | ✅✅⬜⬜ |
+| Customer Service & Support Strategy | ✅✅⬜⬜ |
+| Custom Software & Application Development | ✅✅⬜⬜ |
+| Support & Maintenance Program | ✅✅⬜⬜ |
+| Business or Operating Model Transformation | ✅✅⬜⬜ |
+| Digital Transformation Program | ✅✅⬜⬜ |
+| Digital Marketing | ✅⬜⬜⬜ |
+| Security & Risk Management | ✅⬜⬜⬜ |
 
 </details>
 
@@ -699,14 +699,14 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 | Skill | Nivel |
 |---|---|
-| Software & Hi-Tech | ![Intermedio](../assets/level-2.png) |
-| Education | ![Intermedio](../assets/level-2.png) |
-| Non-profit | ![Intermedio](../assets/level-2.png) |
-| Digital Banking | ![Intermedio](../assets/level-2.png) |
-| Financial Services | ![Intermedio](../assets/level-2.png) |
-| FinTech | ![Intermedio](../assets/level-2.png) |
-| Investment Banking | ![Intermedio](../assets/level-2.png) |
-| Agriculture | ![Intermedio](../assets/level-2.png) |
-| Asset Management | ![Novato](../assets/level-1.png) |
+| Software & Hi-Tech | ✅✅⬜⬜ |
+| Education | ✅✅⬜⬜ |
+| Non-profit | ✅✅⬜⬜ |
+| Digital Banking | ✅✅⬜⬜ |
+| Financial Services | ✅✅⬜⬜ |
+| FinTech | ✅✅⬜⬜ |
+| Investment Banking | ✅✅⬜⬜ |
+| Agriculture | ✅✅⬜⬜ |
+| Asset Management | ✅⬜⬜⬜ |
 
 </details>

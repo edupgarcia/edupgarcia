@@ -20,20 +20,19 @@
 | 🇪🇸 **Español (España)**   | [web/eduardo-pereira-garcia-es.md](web/eduardo-pereira-garcia-es.md) | [cv/eduardo-pereira-garcia-es.md](cv/eduardo-pereira-garcia-es.md) | [eduardo-pereira-garcia-es.pdf](eduardo-pereira-garcia-es.pdf) |
 
 Cada currículo inclui um **apêndice com a matriz de skills** (~180 competências) com níveis
-representados por retângulos verdes, no estilo do perfil EPAM onehub:
+representados por checkmarks:
 
 **Níveis**
 
 |          1 — Iniciante           |          2 — Intermediário           |          3 — Avançado           |          4 — Especialista           |
 | :------------------------------: | :----------------------------------: | :-----------------------------: | :---------------------------------: |
-| ![Iniciante](assets/level-1.png) | ![Intermediário](assets/level-2.png) | ![Avançado](assets/level-3.png) | ![Especialista](assets/level-4.png) |
+| ✅⬜⬜⬜ | ✅✅⬜⬜ | ✅✅✅⬜ | ✅✅✅✅ |
 
 ## 📁 Estrutura do repositório
 
 ```
 ├── web/          # 🌐 Currículos otimizados para navegação (Codeberg/GitHub)
 ├── cv/           # 🖨️ Currículos otimizados para impressão/PDF (fonte dos PDFs)
-├── assets/       # Indicadores de nível (level-1..4.png), estilo onehub
 ├── sre-ai-skills.md  # 🧭 Guia de skills SRE + AI
 ├── LICENSE       # AGPL-3.0
 └── README.md
@@ -53,8 +52,8 @@ do VS Code:
 3. Salve o PDF na **raiz** do repositório com o nome `eduardo-pereira-garcia-{br,en,es}.pdf`
 
 > Os arquivos em `cv/` usam `<div class="page-break"></div>` para quebras de página
-> (após as competências e antes do apêndice). As imagens de nível são resolvidas
-> automaticamente a partir de `assets/`.
+> (após as competências e antes do apêndice). Os indicadores de nível usam emojis
+> (✅/⬜), portanto não dependem de arquivos externos.
 
 ## 🧭 Guia de skills SRE + AI
 
