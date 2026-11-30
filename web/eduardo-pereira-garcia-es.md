@@ -1,11 +1,5 @@
 # Eduardo Pereira Garcia — Currículum Vitae
 
-**Site Reliability Engineer (SRE)**
-
-edupgarcia@proton.me · +34 602 00 86 15
-Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
-[LinkedIn](https://lnkedin.com/in/eduardopereiragarcia) · [GitHub](https://github.com/edupgarcia) · [Codeberg](https://codeberg.org/edupgarcia)
-
 <div align="center">
 
 **🇪🇸 Español (España)** · [🇧🇷 Português (Brasil)](eduardo-pereira-garcia-br.md) · [🇺🇸 English (US)](eduardo-pereira-garcia-en.md)
@@ -18,6 +12,7 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 ## Índice
 
+- [Site Reliability Engineer (SRE)](#site-reliability-engineer-sre)
 - [Objetivo Profesional](#objetivo-profesional)
 - [Acerca de Mí](#acerca-de-mí)
 - [Competencias Principales](#competencias-principales)
@@ -31,6 +26,14 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - [Apéndice: Matriz de Skills](#apéndice-matriz-de-skills)
 
 ---
+
+## Site Reliability Engineer (SRE)
+
+<edupgarcia@proton.me> · +34 602 00 86 15
+
+Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
+
+[LinkedIn](https://lnkedin.com/in/eduardopereiragarcia) · [GitHub](https://github.com/edupgarcia) · [Codeberg](https://codeberg.org/edupgarcia)
 
 ## Objetivo Profesional
 
@@ -48,28 +51,35 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 ## Competencias Principales
 
 ### SRE y Observabilidad
+
 - **Prácticas SRE**: SLI/SLO, postmortems y drills, gestión de incidentes, observabilidad y troubleshooting en sistemas distribuidos
 - **Monitoreo**: Dynatrace, Grafana, Kibana, InfluxDB, Solarwinds DPA, OpsGenie, Splunk/AppDynamics
 - **Metodologías**: ITIL Foundation, Kanban, Agile, SRE Culture (Google), Lean Six Sigma White Belt
 
 ### Contenedores y Cloud
+
 - **Contenedores**: Docker, Kubernetes, Rancher, OpenShift, Linux Containers
 - **Cloud**: Google Cloud Platform, AWS, Azure, Cloudflare (Workers, R2, D1, KV)
 
 ### CI/CD y Automatización
+
 - **Pipelines**: GitLab CI, TFS/Azure DevOps, Control-M
 - **Scripting**: Python, Bash, PowerShell, NodeJS, Go/Golang, Dart/Flutter
 
 ### Lenguajes de Programación
+
 - Python, Go/Golang, Dart/Flutter, JavaScript/TypeScript, NodeJS, C#, VBA, SQL, DuckDB
 
 ### Bases de Datos
+
 - SQL Server, PostgreSQL, MySQL, SQLite, Redis, MongoDB, InfluxDB
 
 ### Sistemas Operativos
+
 - Linux, Windows, Mac OS X
 
 ### Idiomas
+
 - **Portugués**: Nativo
 - **Inglés**: Avanzado (IELTS B2+)
 - **Español**: Fluido (residiendo en España)
@@ -77,7 +87,8 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 ## Experiencia Profesional
 
 ### EPAM Systems — Analista Senior SRE
-*Dic 2023 – Presente · Málaga, Andalucía, España*
+
+#### Dic 2023 – Presente · Málaga, Andalucía, España
 
 **Analista Senior SRE de Soporte de Aplicaciones (Híbrido)** · Abr 2024 – Presente
 
@@ -98,7 +109,8 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - **Tecnologías Clave**: Solarwinds, Docker, Kibana, Python, GCP, Grafana
 
 ### Valemobi — Ingeniería de Confiabilidad de Sitios
-*Jul 2021 – Dic 2023 · São Paulo, São Paulo, Brasil*
+
+#### Jul 2021 – Dic 2023 · São Paulo, São Paulo, Brasil
 
 **Especialista en Ingeniería de Confiabilidad de Sitios (SRE)** · Sep 2022 – Dic 2023
 
@@ -135,7 +147,8 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - **Tecnologías Clave**: NodeJS, Shell scripting, Python, Lua, VBA, React Native, Amazon S3
 
 ### AB InBev — Ingeniería de Software y Datos
-*Dic 2007 – Oct 2018 · Campinas, São Paulo, Brasil*
+
+#### Dic 2007 – Oct 2018 · Campinas, São Paulo, Brasil
 
 **Analista Senior de Datos** · Oct 2015 – Oct 2018
 
@@ -181,7 +194,7 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - Foco en industrias de caña de azúcar y etanol
 - **Tecnologías Clave**: Oracle 8i, Borland Delphi, Basic
 
-**Ingeniero Junior de Software 1** — Sjmo Assessoria · Ene 2003 – Jul 2003 · Piracicaba, SP
+**Ingeniero Junior de Software 1** — SJMO Assessoria · Ene 2003 – Jul 2003 · Piracicaba, SP
 
 - Desarrollo de la 1ª versión de Phocus SysRH para Investigación Salarial
 - Configuración de la aplicación en la infraestructura del cliente
@@ -218,10 +231,12 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 ## Certificaciones y Licencias
 
 ### Certificaciones Principales
+
 - Salesforce Certified AI Associate — Salesforce · Ene 2025 · ID: 5721375
 - ITIL Foundation Certification in IT Service Management — AXELOS Global Best Practice · Oct 2016 · ID: 5811679.20584384
 
 ### Google Cloud Platform (2025)
+
 - Build a Website on Google Cloud — Skill Badge — Sep 2025
 - Getting Started with Google Kubernetes Engine — Sep 2025
 - Kubernetes in Google Cloud — Sep 2025
@@ -237,6 +252,7 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - Import Data to a Firestore Database · Analyzing Billing Data with BigQuery
 
 ### SRE, Cloud y DevOps
+
 - Developing a Google SRE Culture — Google Cloud Skills Boost
 - Docker Foundations Professional Certificate — Docker
 - Learning Docker 2025 · Learning Docker Compose
@@ -247,37 +263,45 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - CloudX Foundation for Techs
 
 ### Desarrollo y Ciencia de Datos
+
 - Learning Google Flutter for Mobile Developers — LinkedIn
 - MongoDB Basics — MongoDB · ID: f08f755d-79bf-4a14-9386-75c16bb1
 - R Programmer Track — DataCamp · ID: 56462
 - Intro to Python for Data Science — DataCamp · ID: 2114093
 
 ### IA y Microsoft Copilot
+
 - ITIL® Foundation 4 First Look — LinkedIn
 - [Copilot in Teams: AI-Powered Collaboration](https://www.linkedin.com/learning) · [Streamlining Your Work with Microsoft Copilot](https://www.linkedin.com/learning) — LinkedIn Learning · Abr 2024
 - Salesforce AI Associate — Guía y Score incluidos
 - 2025 Compliance Trainings
 
 ### Git y Control de Versiones
+
 - Command Line Essentials: Git Bash for Windows · Git Started with GitHub · Learning Git · Mastering Git — StackSkills · Nov 2019
 
 ### Seguridad y Pentesting
+
 - Learn Burp Suite for Advanced Web Penetration Testing — StackSkills · Nov 2020
 
 ### Marketing Digital
+
 - Diploma in Digital Marketing — CPD Training (UK) Ltd · Mar 2016
 
 ### Certificación de Idioma
+
 - IELTS General Training — Cambridge English · Jul 2019 (Expirado Jul 2021) · ID: 19BR000308PERE047G
 
 ### Cursos y Formación Adicional
+
 - AmBev University: MAPP — AmBev Project Planning Methodology (Oct 2012) · White Belt (Feb 2012)
 - Microsoft Virtual Academy: Adding Style with CSS (Ene 2016) · C# Programming Jump Start (May 2014) · HTML5 & CSS3 Fundamentals (Ene 2016) · JavaScript Fundamentals (Ago 2016) · Software Development Fundamentals (May 2014)
 
 ## Proyectos Clave
 
 ### Automatización Control-M XML → JSON
-*Mar 2026 – Sep 2026 · EPAM Systems*
+
+#### Mar 2026 – Sep 2026 · EPAM Systems
 
 - Desarrollé automatización en Python para respaldo de jobs Control-M con transición perfecta de XML a JSON (fin de soporte de XML en dic/2026)
 - Creación y migración automática de jobs, optimizando la eficiencia del flujo de trabajo y minimizando intervención manual
@@ -285,7 +309,8 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - **Tecnologías**: Python, Control-M, JSON/XML
 
 ### NextCloud en Google Cloud Platform
-*Nov 2025 – Feb 2026 · EPAM Systems*
+
+#### Nov 2025 – Feb 2026 · EPAM Systems
 
 - Implementé plataforma NextCloud con prácticas GCP DevOps durante todo el ciclo de vida del proyecto
 - Gestión de despliegue, configuración y optimización end-to-end para cumplir requisitos organizacionales
@@ -293,7 +318,8 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - **Tecnologías**: GCP, DevOps, NextCloud
 
 ### Aplicación Cloudflare con Node.js + React (asistida por IA)
-*Oct 2026 – Presente · EPAM Systems*
+
+#### Oct 2026 – Presente · EPAM Systems
 
 - Desarrollé aplicación server-side rendered con Node.js (back-end) y React (front-end), asistida por OpenCode AI
 - Despliegue en Cloudflare con autenticación, Workers, contenedores, R2, D1 y KV
@@ -301,7 +327,8 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - **Tecnologías**: Node.js, React, Cloudflare (Workers, R2, D1, KV), OpenCode AI
 
 ### Mapeo de ABV y Construcción de Resultados
-*Ago 2017 – Oct 2018 · AB InBev*
+
+#### Ago 2017 – Oct 2018 · AB InBev
 
 - Construí base de datos de porcentajes ABV (Alcohol By Volume) recolectados
 - Referencia cruzada con el Volumen de Ventas de Cerveza usando Excel Power Query
@@ -309,14 +336,16 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - **Tecnologías**: Excel Power Query, VBA, Power BI, Programación R
 
 ### Solaris (Kaizen)
-*Abr 2017 – Oct 2017 · AB InBev*
+
+#### Abr 2017 – Oct 2017 · AB InBev
 
 - Proyecto de reestructuración de área usando metodología Kaizen
 - Mejoré Tiempo y Calidad de entregables
 - Implementé Mapeo de Procesos, Balanceo de Carga de Trabajo y Automatización
 
 ### Sistema de Pago Variable
-*Abr 2013 – Dic 2016 · AB InBev*
+
+#### Abr 2013 – Dic 2016 · AB InBev
 
 - Estandarización de Pago Variable para más de 50 distribuidores
 - Diferentes reglas para comisiones sobre producción y horas de trabajo
@@ -324,14 +353,16 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 - **Tecnologías**: C#, ASP.NET MVC, SQL Server
 
 ### Sistema de Rastreo SLA
-*Ene 2009 – Dic 2009 · AB InBev*
+
+#### Ene 2009 – Dic 2009 · AB InBev
 
 - Herramienta integral que soporta todo el proceso SLA
 - Creación de nuevo SLA, aprobaciones, propietarios, clientes, entregas y feedback del cliente
 - **Tecnologías**: SharePoint, VBA, SQL Server
 
 ### Rastreo de Pago de Facturas
-*Ene 2008 – Sep 2010 · AB InBev*
+
+#### Ene 2008 – Sep 2010 · AB InBev
 
 - Gestioné todos los pagos de facturas con cualquier tipo de problema
 - Rastreo de información entre Solicitantes y solicitudes BSC
@@ -340,29 +371,35 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 ## Premios y Reconocimientos
 
 ### Premio You Rock 2015 — Global IBS Delivery & Operations · Jun 2015
+
 - Categoría: Operaciones de Servicio
 - Reconocimiento: Rápida identificación de problemas de SQL Server y restauración de código para máquina virtual
 - Certificado
 
 ### Premio You Rock 2014 — Global IBS Delivery & Operations · Mar 2014
+
 - Categoría: Resultados
 - Reconocimiento: Esfuerzo extra en la optimización de paquete SSIS
 - Certificado
 
 ### Ninguém Faz Igual (You Rock) — Centro de Servicios Compartidos · Jul 2012
+
 - Desarrollo de la Herramienta de Conversión MSG to RTF
 - Herramienta para convertir archivos de Outlook a Formato de Texto Enriquecido bajo solicitud de seguridad de TI
 
 ### Simplifica (Simplify) — Centro de Servicios Compartidos · Mar 2009
+
 - Idea innovadora: Hold Application
 - Herramienta para ayudar el proceso de pago de facturas
 - Certificado
 
 ### Excelencia en el Servicio Militar — Ejército Brasileño · Dic 1999
+
 - Certificado por excelencia en comportamiento, comunicaciones y tecnología
 - Logro de nivel regular de tiro
 
 ### 10 Años de Trabajo y Colaboración — AB InBev · Abr 2018
+
 - Certificado
 
 ## Idiomas Hablados
@@ -374,12 +411,14 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 ## Voluntariado
 
 ### Ingeniero de Software sin Fines Lucrativos
+
 **GEPE — Albergue Alvorecer do Labor** · Ene 2019 – Presente *(en curso)*
 
 - Creando aplicaciones para apoyar las operaciones del Albergue
 - Sector de Servicios Sociales
 
 ### Instructor de Taller — e-KIDS Hackathon
+
 **EPAM Systems (ESG Education Stream)** · Sep 2026
 
 - Desarrollé un programa local de taller estructurado alineado con los objetivos del hackathon global e-KIDS
@@ -391,322 +430,322 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
 **Leyenda de niveles:**
 
-| Nivel | Indicador |
-|---|---|
-| 1 — Novato | ✅⬜⬜⬜ |
-| 2 — Intermedio | ✅✅⬜⬜ |
-| 3 — Avanzado | ✅✅✅⬜ |
-| 4 — Experto | ✅✅✅✅ |
+| Nivel          | Indicador |
+| -------------- | --------- |
+| 1 — Novato     | ✅⬜⬜⬜      |
+| 2 — Intermedio | ✅✅⬜⬜      |
+| 3 — Avanzado   | ✅✅✅⬜      |
+| 4 — Experto    | ✅✅✅✅      |
 
 <details>
 <summary>Engineering Practices — Cloud</summary>
 
-| Skill | Nivel |
-|---|---|
-| Site Reliability Engineering | ✅✅✅⬜ |
-| Application Support | ✅✅✅⬜ |
-| Automation Using Scripting and Programming Languages | ✅✅✅⬜ |
-| Monitoring Implementation and Maintenance | ✅✅✅⬜ |
-| Operating with Service Frameworks | ✅✅✅⬜ |
-| OS Administration | ✅✅✅⬜ |
-| Log Management and Analysis | ✅✅⬜⬜ |
-| Observability and troubleshooting in distributed systems | ✅✅⬜⬜ |
-| Troubleshooting and tracing in distributed systems | ✅✅⬜⬜ |
-| Postmortem and drill procedures | ✅✅⬜⬜ |
-| Service Level Indicators and Objectives (SLI/SLO) | ✅✅⬜⬜ |
-| IT Service Management (ITSM) | ✅✅⬜⬜ |
-| Cloud Operations | ✅✅⬜⬜ |
-| Containerization | ✅✅⬜⬜ |
-| Database Configuration and Maintenance | ✅✅⬜⬜ |
-| Google Technical Support | ✅✅⬜⬜ |
-| Network Administration | ✅✅⬜⬜ |
-| Operating with SDLC Management Frameworks | ✅✅⬜⬜ |
-| Source Code Management | ✅✅⬜⬜ |
-| SQL Scripting | ✅✅⬜⬜ |
-| Web and Application Servers Configuration and Maintenance | ✅✅⬜⬜ |
-| CDN and WAF Configuration and Maintenance | ✅✅⬜⬜ |
-| Cloud Fundamentals | ✅✅⬜⬜ |
-| Cloud Computing basics | ✅⬜⬜⬜ |
-| Cloud Computing Best Practices | ✅⬜⬜⬜ |
-| Configuration Management Implementation | ✅⬜⬜⬜ |
-| Container Orchestration management | ✅⬜⬜⬜ |
-| DevOps | ✅⬜⬜⬜ |
-| GenAI for Systems Engineering Productivity | ✅⬜⬜⬜ |
-| Infrastructure as Code development and maintenance | ✅⬜⬜⬜ |
-| Security Architecture | ✅⬜⬜⬜ |
+| Skill                                                     | Nivel |
+| --------------------------------------------------------- | ----- |
+| Site Reliability Engineering                              | ✅✅✅⬜  |
+| Application Support                                       | ✅✅✅⬜  |
+| Automation Using Scripting and Programming Languages      | ✅✅✅⬜  |
+| Monitoring Implementation and Maintenance                 | ✅✅✅⬜  |
+| Operating with Service Frameworks                         | ✅✅✅⬜  |
+| OS Administration                                         | ✅✅✅⬜  |
+| Log Management and Analysis                               | ✅✅⬜⬜  |
+| Observability and troubleshooting in distributed systems  | ✅✅⬜⬜  |
+| Troubleshooting and tracing in distributed systems        | ✅✅⬜⬜  |
+| Postmortem and drill procedures                           | ✅✅⬜⬜  |
+| Service Level Indicators and Objectives (SLI/SLO)         | ✅✅⬜⬜  |
+| IT Service Management (ITSM)                              | ✅✅⬜⬜  |
+| Cloud Operations                                          | ✅✅⬜⬜  |
+| Containerization                                          | ✅✅⬜⬜  |
+| Database Configuration and Maintenance                    | ✅✅⬜⬜  |
+| Google Technical Support                                  | ✅✅⬜⬜  |
+| Network Administration                                    | ✅✅⬜⬜  |
+| Operating with SDLC Management Frameworks                 | ✅✅⬜⬜  |
+| Source Code Management                                    | ✅✅⬜⬜  |
+| SQL Scripting                                             | ✅✅⬜⬜  |
+| Web and Application Servers Configuration and Maintenance | ✅✅⬜⬜  |
+| CDN and WAF Configuration and Maintenance                 | ✅✅⬜⬜  |
+| Cloud Fundamentals                                        | ✅✅⬜⬜  |
+| Cloud Computing basics                                    | ✅⬜⬜⬜  |
+| Cloud Computing Best Practices                            | ✅⬜⬜⬜  |
+| Configuration Management Implementation                   | ✅⬜⬜⬜  |
+| Container Orchestration management                        | ✅⬜⬜⬜  |
+| DevOps                                                    | ✅⬜⬜⬜  |
+| GenAI for Systems Engineering Productivity                | ✅⬜⬜⬜  |
+| Infrastructure as Code development and maintenance        | ✅⬜⬜⬜  |
+| Security Architecture                                     | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Engineering Practices — otras</summary>
 
-| Skill | Nivel |
-|---|---|
-| Advanced Systems Engineering | ✅✅✅⬜ |
-| ETL/ELT Solutions | ✅✅✅⬜ |
-| Troubleshooting | ✅✅⬜⬜ |
-| Software Engineering Practices | ✅✅⬜⬜ |
-| Other Tech | ✅✅⬜⬜ |
-| .NET Web Development | ✅✅⬜⬜ |
-| Ruby Web Development | ✅✅⬜⬜ |
-| Gen AI Assisted Development | ✅✅⬜⬜ |
-| Data Integration | ✅✅⬜⬜ |
-| Data Administration | ✅✅⬜⬜ |
-| Support.Users | ✅✅⬜⬜ |
-| Knowledge Base Management | ✅✅⬜⬜ |
-| Identity and Access Management Operations | ✅✅⬜⬜ |
-| AI/Generative AI | ✅⬜⬜⬜ |
-| CI/CD | ✅⬜⬜⬜ |
-| Engineering Excellence | ✅⬜⬜⬜ |
-| Gen AI Application Development | ✅⬜⬜⬜ |
-| Generative AI Fundamentals | ✅⬜⬜⬜ |
-| Prompt Engineering | ✅⬜⬜⬜ |
+| Skill                                     | Nivel |
+| ----------------------------------------- | ----- |
+| Advanced Systems Engineering              | ✅✅✅⬜  |
+| ETL/ELT Solutions                         | ✅✅✅⬜  |
+| Troubleshooting                           | ✅✅⬜⬜  |
+| Software Engineering Practices            | ✅✅⬜⬜  |
+| Other Tech                                | ✅✅⬜⬜  |
+| .NET Web Development                      | ✅✅⬜⬜  |
+| Ruby Web Development                      | ✅✅⬜⬜  |
+| Gen AI Assisted Development               | ✅✅⬜⬜  |
+| Data Integration                          | ✅✅⬜⬜  |
+| Data Administration                       | ✅✅⬜⬜  |
+| Support.Users                             | ✅✅⬜⬜  |
+| Knowledge Base Management                 | ✅✅⬜⬜  |
+| Identity and Access Management Operations | ✅✅⬜⬜  |
+| AI/Generative AI                          | ✅⬜⬜⬜  |
+| CI/CD                                     | ✅⬜⬜⬜  |
+| Engineering Excellence                    | ✅⬜⬜⬜  |
+| Gen AI Application Development            | ✅⬜⬜⬜  |
+| Generative AI Fundamentals                | ✅⬜⬜⬜  |
+| Prompt Engineering                        | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Technologies — Computer Languages</summary>
 
-| Skill | Nivel |
-|---|---|
-| Visual Basic for Applications | ✅✅✅✅ |
-| Python | ✅✅✅⬜ |
-| Pascal | ✅✅✅⬜ |
-| Bash | ✅✅⬜⬜ |
-| C# | ✅✅⬜⬜ |
-| Dart | ✅✅⬜⬜ |
-| Go Language | ✅⬜⬜⬜ |
-| HTML | ✅⬜⬜⬜ |
-| JavaScript | ✅⬜⬜⬜ |
-| Lua | ✅⬜⬜⬜ |
-| PowerShell | ✅⬜⬜⬜ |
-| Rust | ✅⬜⬜⬜ |
-| TypeScript | ✅⬜⬜⬜ |
-| Clojure | ✅⬜⬜⬜ |
+| Skill                         | Nivel |
+| ----------------------------- | ----- |
+| Visual Basic for Applications | ✅✅✅✅  |
+| Python                        | ✅✅✅⬜  |
+| Pascal                        | ✅✅✅⬜  |
+| Bash                          | ✅✅⬜⬜  |
+| C#                            | ✅✅⬜⬜  |
+| Dart                          | ✅✅⬜⬜  |
+| Go Language                   | ✅⬜⬜⬜  |
+| HTML                          | ✅⬜⬜⬜  |
+| JavaScript                    | ✅⬜⬜⬜  |
+| Lua                           | ✅⬜⬜⬜  |
+| PowerShell                    | ✅⬜⬜⬜  |
+| Rust                          | ✅⬜⬜⬜  |
+| TypeScript                    | ✅⬜⬜⬜  |
+| Clojure                       | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Technologies — Data</summary>
 
-| Skill | Nivel |
-|---|---|
-| SQL | ✅✅✅⬜ |
-| SQL Databases | ✅✅✅⬜ |
-| Microsoft Excel | ✅✅✅⬜ |
-| Grafana | ✅✅⬜⬜ |
-| DuckDB | ✅✅⬜⬜ |
-| SQLite | ✅✅⬜⬜ |
-| RDBMS Tools | ✅✅⬜⬜ |
-| Firebird | ✅⬜⬜⬜ |
-| InfluxDB | ✅⬜⬜⬜ |
-| Kibana | ✅⬜⬜⬜ |
-| Microsoft SQL Server | ✅⬜⬜⬜ |
-| MongoDB | ✅⬜⬜⬜ |
-| MySQL | ✅⬜⬜⬜ |
-| NoSQL Databases | ✅⬜⬜⬜ |
-| Oracle Database Platform | ✅⬜⬜⬜ |
-| Oracle RDBMS | ✅⬜⬜⬜ |
-| PostgreSQL | ✅⬜⬜⬜ |
-| R Data Science Ecosystem | ✅⬜⬜⬜ |
-| RabbitMQ | ✅⬜⬜⬜ |
-| Redis | ✅⬜⬜⬜ |
+| Skill                    | Nivel |
+| ------------------------ | ----- |
+| SQL                      | ✅✅✅⬜  |
+| SQL Databases            | ✅✅✅⬜  |
+| Microsoft Excel          | ✅✅✅⬜  |
+| Grafana                  | ✅✅⬜⬜  |
+| DuckDB                   | ✅✅⬜⬜  |
+| SQLite                   | ✅✅⬜⬜  |
+| RDBMS Tools              | ✅✅⬜⬜  |
+| Firebird                 | ✅⬜⬜⬜  |
+| InfluxDB                 | ✅⬜⬜⬜  |
+| Kibana                   | ✅⬜⬜⬜  |
+| Microsoft SQL Server     | ✅⬜⬜⬜  |
+| MongoDB                  | ✅⬜⬜⬜  |
+| MySQL                    | ✅⬜⬜⬜  |
+| NoSQL Databases          | ✅⬜⬜⬜  |
+| Oracle Database Platform | ✅⬜⬜⬜  |
+| Oracle RDBMS             | ✅⬜⬜⬜  |
+| PostgreSQL               | ✅⬜⬜⬜  |
+| R Data Science Ecosystem | ✅⬜⬜⬜  |
+| RabbitMQ                 | ✅⬜⬜⬜  |
+| Redis                    | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Technologies — Platforms</summary>
 
-| Skill | Nivel |
-|---|---|
-| Docker | ✅✅⬜⬜ |
-| Google Cloud Platform | ✅✅⬜⬜ |
-| Enterprise Resource Planning Systems (ERPs) | ✅✅⬜⬜ |
-| Amazon Web Services | ✅⬜⬜⬜ |
-| Dynatrace | ✅⬜⬜⬜ |
-| Kubernetes | ✅⬜⬜⬜ |
-| Microsoft Azure | ✅⬜⬜⬜ |
-| Microsoft SharePoint Server | ✅⬜⬜⬜ |
-| Red Hat OpenShift | ✅⬜⬜⬜ |
-| Salesforce | ✅⬜⬜⬜ |
+| Skill                                       | Nivel |
+| ------------------------------------------- | ----- |
+| Docker                                      | ✅✅⬜⬜  |
+| Google Cloud Platform                       | ✅✅⬜⬜  |
+| Enterprise Resource Planning Systems (ERPs) | ✅✅⬜⬜  |
+| Amazon Web Services                         | ✅⬜⬜⬜  |
+| Dynatrace                                   | ✅⬜⬜⬜  |
+| Kubernetes                                  | ✅⬜⬜⬜  |
+| Microsoft Azure                             | ✅⬜⬜⬜  |
+| Microsoft SharePoint Server                 | ✅⬜⬜⬜  |
+| Red Hat OpenShift                           | ✅⬜⬜⬜  |
+| Salesforce                                  | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Technologies — Solutions</summary>
 
-| Skill | Nivel |
-|---|---|
-| Microsoft Office | ✅✅✅⬜ |
-| OpsGenie | ✅✅✅⬜ |
-| Teamwork.com | ✅✅✅⬜ |
-| Atlassian Jira | ✅✅⬜⬜ |
-| BitBucket | ✅✅⬜⬜ |
-| Control-M | ✅✅⬜⬜ |
-| Git | ✅✅⬜⬜ |
-| Linux Containers | ✅✅⬜⬜ |
-| Splunk AppDynamics | ✅✅⬜⬜ |
-| Anthropic Claude (API/Code/Cowork) | ✅⬜⬜⬜ |
-| Microsoft Copilot | ✅⬜⬜⬜ |
-| Azure DevOps Server | ✅⬜⬜⬜ |
-| GitLab | ✅⬜⬜⬜ |
-| JetBrains TeamCity | ✅⬜⬜⬜ |
-| Microsoft Access | ✅⬜⬜⬜ |
-| Octopus Deploy | ✅⬜⬜⬜ |
-| Postman | ✅⬜⬜⬜ |
-| Rancher | ✅⬜⬜⬜ |
-| NodeJS | ✅⬜⬜⬜ |
+| Skill                              | Nivel |
+| ---------------------------------- | ----- |
+| Microsoft Office                   | ✅✅✅⬜  |
+| OpsGenie                           | ✅✅✅⬜  |
+| Teamwork.com                       | ✅✅✅⬜  |
+| Atlassian Jira                     | ✅✅⬜⬜  |
+| BitBucket                          | ✅✅⬜⬜  |
+| Control-M                          | ✅✅⬜⬜  |
+| Git                                | ✅✅⬜⬜  |
+| Linux Containers                   | ✅✅⬜⬜  |
+| Splunk AppDynamics                 | ✅✅⬜⬜  |
+| Anthropic Claude (API/Code/Cowork) | ✅⬜⬜⬜  |
+| Microsoft Copilot                  | ✅⬜⬜⬜  |
+| Azure DevOps Server                | ✅⬜⬜⬜  |
+| GitLab                             | ✅⬜⬜⬜  |
+| JetBrains TeamCity                 | ✅⬜⬜⬜  |
+| Microsoft Access                   | ✅⬜⬜⬜  |
+| Octopus Deploy                     | ✅⬜⬜⬜  |
+| Postman                            | ✅⬜⬜⬜  |
+| Rancher                            | ✅⬜⬜⬜  |
+| NodeJS                             | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Technologies — IDEs / Infrastructure / OS / Standards / Security</summary>
 
-| Skill | Nivel |
-|---|---|
-| Microsoft Windows | ✅✅✅⬜ |
-| Programming Technologies | ✅✅✅⬜ |
-| Cursor | ✅✅⬜⬜ |
-| Application Support Tools | ✅✅⬜⬜ |
-| Linux | ✅✅⬜⬜ |
-| Linux Security | ✅✅⬜⬜ |
-| JSON | ✅✅⬜⬜ |
-| Data Privacy | ✅✅⬜⬜ |
-| GitHub Copilot | ✅⬜⬜⬜ |
-| Monitoring tools | ✅⬜⬜⬜ |
-| Red Hat Enterprise Linux | ✅⬜⬜⬜ |
-| REST API | ✅⬜⬜⬜ |
-| Social Engineering Protection | ✅⬜⬜⬜ |
-| Veeam Backup & Recovery | ✅⬜⬜⬜ |
-| Vulnerability Management | ✅⬜⬜⬜ |
+| Skill                         | Nivel |
+| ----------------------------- | ----- |
+| Microsoft Windows             | ✅✅✅⬜  |
+| Programming Technologies      | ✅✅✅⬜  |
+| Cursor                        | ✅✅⬜⬜  |
+| Application Support Tools     | ✅✅⬜⬜  |
+| Linux                         | ✅✅⬜⬜  |
+| Linux Security                | ✅✅⬜⬜  |
+| JSON                          | ✅✅⬜⬜  |
+| Data Privacy                  | ✅✅⬜⬜  |
+| GitHub Copilot                | ✅⬜⬜⬜  |
+| Monitoring tools              | ✅⬜⬜⬜  |
+| Red Hat Enterprise Linux      | ✅⬜⬜⬜  |
+| REST API                      | ✅⬜⬜⬜  |
+| Social Engineering Protection | ✅⬜⬜⬜  |
+| Veeam Backup & Recovery       | ✅⬜⬜⬜  |
+| Vulnerability Management      | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Frameworks</summary>
 
-| Skill | Nivel |
-|---|---|
-| FastAPI | ✅⬜⬜⬜ |
-| Flutter | ✅⬜⬜⬜ |
-| Tailwind CSS | ✅⬜⬜⬜ |
-| Cloud Well-Architected Frameworks | ✅⬜⬜⬜ |
+| Skill                             | Nivel |
+| --------------------------------- | ----- |
+| FastAPI                           | ✅⬜⬜⬜  |
+| Flutter                           | ✅⬜⬜⬜  |
+| Tailwind CSS                      | ✅⬜⬜⬜  |
+| Cloud Well-Architected Frameworks | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Academic Disciplines — Applied Sciences</summary>
 
-| Skill | Nivel |
-|---|---|
-| Hands-on Development | ✅✅✅⬜ |
-| Software Development | ✅✅✅⬜ |
-| Object-oriented Programming | ✅✅⬜⬜ |
-| REST | ✅✅⬜⬜ |
-| AI Ethics | ✅⬜⬜⬜ |
-| Common security knowledge | ✅⬜⬜⬜ |
-| Full-Stack Development | ✅⬜⬜⬜ |
+| Skill                       | Nivel |
+| --------------------------- | ----- |
+| Hands-on Development        | ✅✅✅⬜  |
+| Software Development        | ✅✅✅⬜  |
+| Object-oriented Programming | ✅✅⬜⬜  |
+| REST                        | ✅✅⬜⬜  |
+| AI Ethics                   | ✅⬜⬜⬜  |
+| Common security knowledge   | ✅⬜⬜⬜  |
+| Full-Stack Development      | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>AI</summary>
 
-| Skill | Nivel |
-|---|---|
-| AI Security | ✅⬜⬜⬜ |
-| Responsible AI | ✅⬜⬜⬜ |
+| Skill          | Nivel |
+| -------------- | ----- |
+| AI Security    | ✅⬜⬜⬜  |
+| Responsible AI | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Leadership & Soft Skills</summary>
 
-| Skill | Nivel |
-|---|---|
-| Developing Others | ✅✅✅⬜ |
-| Being a Team Player | ✅✅✅⬜ |
-| Managing Teamwork | ✅✅✅⬜ |
-| Ownership | ✅✅✅⬜ |
-| Training Delivery | ✅✅✅⬜ |
-| Leadership | ✅✅⬜⬜ |
-| Organizational culture ambassador | ✅✅⬜⬜ |
-| Organizational Savviness | ✅✅⬜⬜ |
-| Communication | ✅✅⬜⬜ |
-| Building dialogue | ✅✅⬜⬜ |
-| Client Relationship Management | ✅✅⬜⬜ |
-| Consultancy | ✅✅⬜⬜ |
-| Delivery Excellence | ✅✅⬜⬜ |
-| Diversity, Equity, and Inclusion | ✅✅⬜⬜ |
-| Financial Awareness | ✅✅⬜⬜ |
-| Business Acumen | ✅✅⬜⬜ |
-| Market orientation | ✅✅⬜⬜ |
-| Continuous learning | ✅✅⬜⬜ |
-| Data Analysis | ✅✅⬜⬜ |
-| Adaptability | ✅✅⬜⬜ |
-| Problem-solving | ✅✅⬜⬜ |
-| Self-Management | ✅✅⬜⬜ |
-| Meeting Facilitation | ✅⬜⬜⬜ |
-| Driving Change and Innovation | ✅⬜⬜⬜ |
-| Mentoring | ✅⬜⬜⬜ |
+| Skill                             | Nivel |
+| --------------------------------- | ----- |
+| Developing Others                 | ✅✅✅⬜  |
+| Being a Team Player               | ✅✅✅⬜  |
+| Managing Teamwork                 | ✅✅✅⬜  |
+| Ownership                         | ✅✅✅⬜  |
+| Training Delivery                 | ✅✅✅⬜  |
+| Leadership                        | ✅✅⬜⬜  |
+| Organizational culture ambassador | ✅✅⬜⬜  |
+| Organizational Savviness          | ✅✅⬜⬜  |
+| Communication                     | ✅✅⬜⬜  |
+| Building dialogue                 | ✅✅⬜⬜  |
+| Client Relationship Management    | ✅✅⬜⬜  |
+| Consultancy                       | ✅✅⬜⬜  |
+| Delivery Excellence               | ✅✅⬜⬜  |
+| Diversity, Equity, and Inclusion  | ✅✅⬜⬜  |
+| Financial Awareness               | ✅✅⬜⬜  |
+| Business Acumen                   | ✅✅⬜⬜  |
+| Market orientation                | ✅✅⬜⬜  |
+| Continuous learning               | ✅✅⬜⬜  |
+| Data Analysis                     | ✅✅⬜⬜  |
+| Adaptability                      | ✅✅⬜⬜  |
+| Problem-solving                   | ✅✅⬜⬜  |
+| Self-Management                   | ✅✅⬜⬜  |
+| Meeting Facilitation              | ✅⬜⬜⬜  |
+| Driving Change and Innovation     | ✅⬜⬜⬜  |
+| Mentoring                         | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Managerial</summary>
 
-| Skill | Nivel |
-|---|---|
-| Agile | ✅✅⬜⬜ |
-| Change management | ✅✅⬜⬜ |
-| Kanban | ✅✅⬜⬜ |
-| Root Cause Analysis | ✅✅⬜⬜ |
-| Project Management | ✅✅⬜⬜ |
-| Onboarding and Adaptation | ✅✅⬜⬜ |
-| Information Technology Infrastructure Library | ✅✅⬜⬜ |
-| Service Management | ✅✅⬜⬜ |
-| Quality Management | ✅⬜⬜⬜ |
-| People Management | ✅⬜⬜⬜ |
-| Product Management | ✅⬜⬜⬜ |
-| ITIL Intermediate Service Design | ✅⬜⬜⬜ |
-| ITIL Intermediate Service Strategy | ✅⬜⬜⬜ |
-| Engineering Management | ✅⬜⬜⬜ |
-| Management | ✅⬜⬜⬜ |
+| Skill                                         | Nivel |
+| --------------------------------------------- | ----- |
+| Agile                                         | ✅✅⬜⬜  |
+| Change management                             | ✅✅⬜⬜  |
+| Kanban                                        | ✅✅⬜⬜  |
+| Root Cause Analysis                           | ✅✅⬜⬜  |
+| Project Management                            | ✅✅⬜⬜  |
+| Onboarding and Adaptation                     | ✅✅⬜⬜  |
+| Information Technology Infrastructure Library | ✅✅⬜⬜  |
+| Service Management                            | ✅✅⬜⬜  |
+| Quality Management                            | ✅⬜⬜⬜  |
+| People Management                             | ✅⬜⬜⬜  |
+| Product Management                            | ✅⬜⬜⬜  |
+| ITIL Intermediate Service Design              | ✅⬜⬜⬜  |
+| ITIL Intermediate Service Strategy            | ✅⬜⬜⬜  |
+| Engineering Management                        | ✅⬜⬜⬜  |
+| Management                                    | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Business Functions / Consulting / Engagement</summary>
 
-| Skill | Nivel |
-|---|---|
-| Human Resource | ✅✅⬜⬜ |
-| Training and Development | ✅✅⬜⬜ |
-| Customer Service [Supply Chain] | ✅✅⬜⬜ |
-| Customer Service & Support | ✅✅⬜⬜ |
-| Customer Service & Support Strategy | ✅✅⬜⬜ |
-| Custom Software & Application Development | ✅✅⬜⬜ |
-| Support & Maintenance Program | ✅✅⬜⬜ |
-| Business or Operating Model Transformation | ✅✅⬜⬜ |
-| Digital Transformation Program | ✅✅⬜⬜ |
-| Digital Marketing | ✅⬜⬜⬜ |
-| Security & Risk Management | ✅⬜⬜⬜ |
+| Skill                                      | Nivel |
+| ------------------------------------------ | ----- |
+| Human Resource                             | ✅✅⬜⬜  |
+| Training and Development                   | ✅✅⬜⬜  |
+| Customer Service [Supply Chain]            | ✅✅⬜⬜  |
+| Customer Service & Support                 | ✅✅⬜⬜  |
+| Customer Service & Support Strategy        | ✅✅⬜⬜  |
+| Custom Software & Application Development  | ✅✅⬜⬜  |
+| Support & Maintenance Program              | ✅✅⬜⬜  |
+| Business or Operating Model Transformation | ✅✅⬜⬜  |
+| Digital Transformation Program             | ✅✅⬜⬜  |
+| Digital Marketing                          | ✅⬜⬜⬜  |
+| Security & Risk Management                 | ✅⬜⬜⬜  |
 
 </details>
 
 <details>
 <summary>Industries</summary>
 
-| Skill | Nivel |
-|---|---|
-| Software & Hi-Tech | ✅✅⬜⬜ |
-| Education | ✅✅⬜⬜ |
-| Non-profit | ✅✅⬜⬜ |
-| Digital Banking | ✅✅⬜⬜ |
-| Financial Services | ✅✅⬜⬜ |
-| FinTech | ✅✅⬜⬜ |
-| Investment Banking | ✅✅⬜⬜ |
-| Agriculture | ✅✅⬜⬜ |
-| Asset Management | ✅⬜⬜⬜ |
+| Skill              | Nivel |
+| ------------------ | ----- |
+| Software & Hi-Tech | ✅✅⬜⬜  |
+| Education          | ✅✅⬜⬜  |
+| Non-profit         | ✅✅⬜⬜  |
+| Digital Banking    | ✅✅⬜⬜  |
+| Financial Services | ✅✅⬜⬜  |
+| FinTech            | ✅✅⬜⬜  |
+| Investment Banking | ✅✅⬜⬜  |
+| Agriculture        | ✅✅⬜⬜  |
+| Asset Management   | ✅⬜⬜⬜  |
 
 </details>
