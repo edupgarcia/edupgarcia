@@ -2,3 +2,8 @@
 Certificados/
 Skills/
 Eduardo Garcia - Senior Application Support Analyst.docx
+
+# Intermediários da exportação Markdown PDF (yzane) — regeneráveis a partir de cv/*.md
+cv/*.html
+cv/*.png
+cv/*.jpeg

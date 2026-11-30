@@ -116,14 +116,14 @@ Os **three pillars** — com foco em *o que importa para o usuário*:
 
 ## 4. Roadmap de estudo (do meu perfil atual)
 
-Níveis da matriz de skills: ![Nível 1](Skills/level-1.png) Iniciante · ![Nível 2](Skills/level-2.png) Intermediário · ![Nível 3](Skills/level-3.png) Avançado · ![Nível 4](Skills/level-4.png) Especialista
+Níveis da matriz de skills: ![Nível 1](assets/level-1.png) Iniciante · ![Nível 2](assets/level-2.png) Intermediário · ![Nível 3](assets/level-3.png) Avançado · ![Nível 4](assets/level-4.png) Especialista
 
 ### Onde estou hoje (destaques)
 
-- Site Reliability Engineering ![Nível 3](Skills/level-3.png) · Application Support ![Nível 3](Skills/level-3.png)
-- Python ![Nível 3](Skills/level-3.png) · SQL ![Nível 3](Skills/level-3.png) · Monitoring Implementation ![Nível 3](Skills/level-3.png)
-- GCP ![Nível 2](Skills/level-2.png) · Docker ![Nível 2](Skills/level-2.png) · Git ![Nível 2](Skills/level-2.png)
-- Kubernetes ![Nível 1](Skills/level-1.png) · IaC ![Nível 1](Skills/level-1.png) · CI/CD ![Nível 1](Skills/level-1.png) · DevOps ![Nível 1](Skills/level-1.png)
+- Site Reliability Engineering ![Nível 3](assets/level-3.png) · Application Support ![Nível 3](assets/level-3.png)
+- Python ![Nível 3](assets/level-3.png) · SQL ![Nível 3](assets/level-3.png) · Monitoring Implementation ![Nível 3](assets/level-3.png)
+- GCP ![Nível 2](assets/level-2.png) · Docker ![Nível 2](assets/level-2.png) · Git ![Nível 2](assets/level-2.png)
+- Kubernetes ![Nível 1](assets/level-1.png) · IaC ![Nível 1](assets/level-1.png) · CI/CD ![Nível 1](assets/level-1.png) · DevOps ![Nível 1](assets/level-1.png)
 
 ### Fase 1 — Consolidar fundamentos (0-3 meses)
 
@@ -134,9 +134,9 @@ Níveis da matriz de skills: ![Nível 1](Skills/level-1.png) Iniciante · ![Nív
 
 ### Fase 2 — Profundidade de plataforma (3-9 meses)
 
-- [ ] **Kubernetes**: subir ![Nível 1→2](Skills/level-2.png) — **CKA** (Certified Kubernetes Administrator)
-- [ ] **IaC**: Terraform na GCP (pipelines reprodutíveis) ![Nível 1→2](Skills/level-2.png)
-- [ ] **CI/CD**: GitLab CI completo com canário e rollback ![Nível 1→2](Skills/level-2.png)
+- [ ] **Kubernetes**: subir ![Nível 1→2](assets/level-2.png) — **CKA** (Certified Kubernetes Administrator)
+- [ ] **IaC**: Terraform na GCP (pipelines reprodutíveis) ![Nível 1→2](assets/level-2.png)
+- [ ] **CI/CD**: GitLab CI completo com canário e rollback ![Nível 1→2](assets/level-2.png)
 - [ ] **Postmortems**: conduzir 2 blameless com itens de ação rastreáveis
 - [ ] **Tracing**: OpenTelemetry num serviço distribuído
 
@@ -170,12 +170,12 @@ Níveis da matriz de skills: ![Nível 1](Skills/level-1.png) Iniciante · ![Nív
 
 | Área | Hoje | Meta |
 |---|---|---|
-| Kubernetes (CKA) | ![Nível 1](Skills/level-1.png) | ![Nível 3](Skills/level-3.png) |
-| Terraform / IaC | ![Nível 1](Skills/level-1.png) | ![Nível 3](Skills/level-3.png) |
-| Prometheus / OpenTelemetry | — | ![Nível 2](Skills/level-2.png) |
-| AWS (SAA/DevOps Pro) | ![Nível 1](Skills/level-1.png) | ![Nível 2](Skills/level-2.png) |
-| Chaos Engineering | — | ![Nível 2](Skills/level-2.png) |
-| AIOps / LLM ops pipelines | ![Nível 1](Skills/level-1.png) | ![Nível 3](Skills/level-3.png) |
+| Kubernetes (CKA) | ![Nível 1](assets/level-1.png) | ![Nível 3](assets/level-3.png) |
+| Terraform / IaC | ![Nível 1](assets/level-1.png) | ![Nível 3](assets/level-3.png) |
+| Prometheus / OpenTelemetry | — | ![Nível 2](assets/level-2.png) |
+| AWS (SAA/DevOps Pro) | ![Nível 1](assets/level-1.png) | ![Nível 2](assets/level-2.png) |
+| Chaos Engineering | — | ![Nível 2](assets/level-2.png) |
+| AIOps / LLM ops pipelines | ![Nível 1](assets/level-1.png) | ![Nível 3](assets/level-3.png) |
 
 ---
 

@@ -371,278 +371,278 @@ Calle Pilar Lorengar, 16, 5C, Málaga, Andalusia, Spain
 
 | Level | Indicator |
 |---|---|
-| 1 — Novice | ![Novice](../Skills/level-1.png) |
-| 2 — Intermediate | ![Intermediate](../Skills/level-2.png) |
-| 3 — Advanced | ![Advanced](../Skills/level-3.png) |
-| 4 — Expert | ![Expert](../Skills/level-4.png) |
+| 1 — Novice | ![Novice](../assets/level-1.png) |
+| 2 — Intermediate | ![Intermediate](../assets/level-2.png) |
+| 3 — Advanced | ![Advanced](../assets/level-3.png) |
+| 4 — Expert | ![Expert](../assets/level-4.png) |
 
 ### Engineering Practices — Cloud
 
 | Skill | Level |
 |---|---|
-| Site Reliability Engineering | ![Advanced](../Skills/level-3.png) |
-| Application Support | ![Advanced](../Skills/level-3.png) |
-| Automation Using Scripting and Programming Languages | ![Advanced](../Skills/level-3.png) |
-| Monitoring Implementation and Maintenance | ![Advanced](../Skills/level-3.png) |
-| Operating with Service Frameworks | ![Advanced](../Skills/level-3.png) |
-| OS Administration | ![Advanced](../Skills/level-3.png) |
-| Log Management and Analysis | ![Intermediate](../Skills/level-2.png) |
-| Observability and troubleshooting in distributed systems | ![Intermediate](../Skills/level-2.png) |
-| Troubleshooting and tracing in distributed systems | ![Intermediate](../Skills/level-2.png) |
-| Postmortem and drill procedures | ![Intermediate](../Skills/level-2.png) |
-| Service Level Indicators and Objectives (SLI/SLO) | ![Intermediate](../Skills/level-2.png) |
-| IT Service Management (ITSM) | ![Intermediate](../Skills/level-2.png) |
-| Cloud Operations | ![Intermediate](../Skills/level-2.png) |
-| Containerization | ![Intermediate](../Skills/level-2.png) |
-| Database Configuration and Maintenance | ![Intermediate](../Skills/level-2.png) |
-| Google Technical Support | ![Intermediate](../Skills/level-2.png) |
-| Network Administration | ![Intermediate](../Skills/level-2.png) |
-| Operating with SDLC Management Frameworks | ![Intermediate](../Skills/level-2.png) |
-| Source Code Management | ![Intermediate](../Skills/level-2.png) |
-| SQL Scripting | ![Intermediate](../Skills/level-2.png) |
-| Web and Application Servers Configuration and Maintenance | ![Intermediate](../Skills/level-2.png) |
-| CDN and WAF Configuration and Maintenance | ![Intermediate](../Skills/level-2.png) |
-| Cloud Fundamentals | ![Intermediate](../Skills/level-2.png) |
-| Cloud Computing basics | ![Novice](../Skills/level-1.png) |
-| Cloud Computing Best Practices | ![Novice](../Skills/level-1.png) |
-| Configuration Management Implementation | ![Novice](../Skills/level-1.png) |
-| Container Orchestration management | ![Novice](../Skills/level-1.png) |
-| DevOps | ![Novice](../Skills/level-1.png) |
-| GenAI for Systems Engineering Productivity | ![Novice](../Skills/level-1.png) |
-| Infrastructure as Code development and maintenance | ![Novice](../Skills/level-1.png) |
-| Security Architecture | ![Novice](../Skills/level-1.png) |
+| Site Reliability Engineering | ![Advanced](../assets/level-3.png) |
+| Application Support | ![Advanced](../assets/level-3.png) |
+| Automation Using Scripting and Programming Languages | ![Advanced](../assets/level-3.png) |
+| Monitoring Implementation and Maintenance | ![Advanced](../assets/level-3.png) |
+| Operating with Service Frameworks | ![Advanced](../assets/level-3.png) |
+| OS Administration | ![Advanced](../assets/level-3.png) |
+| Log Management and Analysis | ![Intermediate](../assets/level-2.png) |
+| Observability and troubleshooting in distributed systems | ![Intermediate](../assets/level-2.png) |
+| Troubleshooting and tracing in distributed systems | ![Intermediate](../assets/level-2.png) |
+| Postmortem and drill procedures | ![Intermediate](../assets/level-2.png) |
+| Service Level Indicators and Objectives (SLI/SLO) | ![Intermediate](../assets/level-2.png) |
+| IT Service Management (ITSM) | ![Intermediate](../assets/level-2.png) |
+| Cloud Operations | ![Intermediate](../assets/level-2.png) |
+| Containerization | ![Intermediate](../assets/level-2.png) |
+| Database Configuration and Maintenance | ![Intermediate](../assets/level-2.png) |
+| Google Technical Support | ![Intermediate](../assets/level-2.png) |
+| Network Administration | ![Intermediate](../assets/level-2.png) |
+| Operating with SDLC Management Frameworks | ![Intermediate](../assets/level-2.png) |
+| Source Code Management | ![Intermediate](../assets/level-2.png) |
+| SQL Scripting | ![Intermediate](../assets/level-2.png) |
+| Web and Application Servers Configuration and Maintenance | ![Intermediate](../assets/level-2.png) |
+| CDN and WAF Configuration and Maintenance | ![Intermediate](../assets/level-2.png) |
+| Cloud Fundamentals | ![Intermediate](../assets/level-2.png) |
+| Cloud Computing basics | ![Novice](../assets/level-1.png) |
+| Cloud Computing Best Practices | ![Novice](../assets/level-1.png) |
+| Configuration Management Implementation | ![Novice](../assets/level-1.png) |
+| Container Orchestration management | ![Novice](../assets/level-1.png) |
+| DevOps | ![Novice](../assets/level-1.png) |
+| GenAI for Systems Engineering Productivity | ![Novice](../assets/level-1.png) |
+| Infrastructure as Code development and maintenance | ![Novice](../assets/level-1.png) |
+| Security Architecture | ![Novice](../assets/level-1.png) |
 
 ### Engineering Practices — other
 
 | Skill | Level |
 |---|---|
-| Advanced Systems Engineering | ![Advanced](../Skills/level-3.png) |
-| ETL/ELT Solutions | ![Advanced](../Skills/level-3.png) |
-| Troubleshooting | ![Intermediate](../Skills/level-2.png) |
-| Software Engineering Practices | ![Intermediate](../Skills/level-2.png) |
-| Other Tech | ![Intermediate](../Skills/level-2.png) |
-| .NET Web Development | ![Intermediate](../Skills/level-2.png) |
-| Ruby Web Development | ![Intermediate](../Skills/level-2.png) |
-| Gen AI Assisted Development | ![Intermediate](../Skills/level-2.png) |
-| Data Integration | ![Intermediate](../Skills/level-2.png) |
-| Data Administration | ![Intermediate](../Skills/level-2.png) |
-| Support.Users | ![Intermediate](../Skills/level-2.png) |
-| Knowledge Base Management | ![Intermediate](../Skills/level-2.png) |
-| Identity and Access Management Operations | ![Intermediate](../Skills/level-2.png) |
-| AI/Generative AI | ![Novice](../Skills/level-1.png) |
-| CI/CD | ![Novice](../Skills/level-1.png) |
-| Engineering Excellence | ![Novice](../Skills/level-1.png) |
-| Gen AI Application Development | ![Novice](../Skills/level-1.png) |
-| Generative AI Fundamentals | ![Novice](../Skills/level-1.png) |
-| Prompt Engineering | ![Novice](../Skills/level-1.png) |
+| Advanced Systems Engineering | ![Advanced](../assets/level-3.png) |
+| ETL/ELT Solutions | ![Advanced](../assets/level-3.png) |
+| Troubleshooting | ![Intermediate](../assets/level-2.png) |
+| Software Engineering Practices | ![Intermediate](../assets/level-2.png) |
+| Other Tech | ![Intermediate](../assets/level-2.png) |
+| .NET Web Development | ![Intermediate](../assets/level-2.png) |
+| Ruby Web Development | ![Intermediate](../assets/level-2.png) |
+| Gen AI Assisted Development | ![Intermediate](../assets/level-2.png) |
+| Data Integration | ![Intermediate](../assets/level-2.png) |
+| Data Administration | ![Intermediate](../assets/level-2.png) |
+| Support.Users | ![Intermediate](../assets/level-2.png) |
+| Knowledge Base Management | ![Intermediate](../assets/level-2.png) |
+| Identity and Access Management Operations | ![Intermediate](../assets/level-2.png) |
+| AI/Generative AI | ![Novice](../assets/level-1.png) |
+| CI/CD | ![Novice](../assets/level-1.png) |
+| Engineering Excellence | ![Novice](../assets/level-1.png) |
+| Gen AI Application Development | ![Novice](../assets/level-1.png) |
+| Generative AI Fundamentals | ![Novice](../assets/level-1.png) |
+| Prompt Engineering | ![Novice](../assets/level-1.png) |
 
 ### Technologies — Computer Languages
 
 | Skill | Level |
 |---|---|
-| Visual Basic for Applications | ![Expert](../Skills/level-4.png) |
-| Python | ![Advanced](../Skills/level-3.png) |
-| Pascal | ![Advanced](../Skills/level-3.png) |
-| Bash | ![Intermediate](../Skills/level-2.png) |
-| C# | ![Intermediate](../Skills/level-2.png) |
-| Dart | ![Intermediate](../Skills/level-2.png) |
-| Go Language | ![Novice](../Skills/level-1.png) |
-| HTML | ![Novice](../Skills/level-1.png) |
-| JavaScript | ![Novice](../Skills/level-1.png) |
-| Lua | ![Novice](../Skills/level-1.png) |
-| PowerShell | ![Novice](../Skills/level-1.png) |
-| Rust | ![Novice](../Skills/level-1.png) |
-| TypeScript | ![Novice](../Skills/level-1.png) |
-| Clojure | ![Novice](../Skills/level-1.png) |
+| Visual Basic for Applications | ![Expert](../assets/level-4.png) |
+| Python | ![Advanced](../assets/level-3.png) |
+| Pascal | ![Advanced](../assets/level-3.png) |
+| Bash | ![Intermediate](../assets/level-2.png) |
+| C# | ![Intermediate](../assets/level-2.png) |
+| Dart | ![Intermediate](../assets/level-2.png) |
+| Go Language | ![Novice](../assets/level-1.png) |
+| HTML | ![Novice](../assets/level-1.png) |
+| JavaScript | ![Novice](../assets/level-1.png) |
+| Lua | ![Novice](../assets/level-1.png) |
+| PowerShell | ![Novice](../assets/level-1.png) |
+| Rust | ![Novice](../assets/level-1.png) |
+| TypeScript | ![Novice](../assets/level-1.png) |
+| Clojure | ![Novice](../assets/level-1.png) |
 
 ### Technologies — Data
 
 | Skill | Level |
 |---|---|
-| SQL | ![Advanced](../Skills/level-3.png) |
-| SQL Databases | ![Advanced](../Skills/level-3.png) |
-| Microsoft Excel | ![Advanced](../Skills/level-3.png) |
-| Grafana | ![Intermediate](../Skills/level-2.png) |
-| DuckDB | ![Intermediate](../Skills/level-2.png) |
-| SQLite | ![Intermediate](../Skills/level-2.png) |
-| RDBMS Tools | ![Intermediate](../Skills/level-2.png) |
-| Firebird | ![Novice](../Skills/level-1.png) |
-| InfluxDB | ![Novice](../Skills/level-1.png) |
-| Kibana | ![Novice](../Skills/level-1.png) |
-| Microsoft SQL Server | ![Novice](../Skills/level-1.png) |
-| MongoDB | ![Novice](../Skills/level-1.png) |
-| MySQL | ![Novice](../Skills/level-1.png) |
-| NoSQL Databases | ![Novice](../Skills/level-1.png) |
-| Oracle Database Platform | ![Novice](../Skills/level-1.png) |
-| Oracle RDBMS | ![Novice](../Skills/level-1.png) |
-| PostgreSQL | ![Novice](../Skills/level-1.png) |
-| R Data Science Ecosystem | ![Novice](../Skills/level-1.png) |
-| RabbitMQ | ![Novice](../Skills/level-1.png) |
-| Redis | ![Novice](../Skills/level-1.png) |
+| SQL | ![Advanced](../assets/level-3.png) |
+| SQL Databases | ![Advanced](../assets/level-3.png) |
+| Microsoft Excel | ![Advanced](../assets/level-3.png) |
+| Grafana | ![Intermediate](../assets/level-2.png) |
+| DuckDB | ![Intermediate](../assets/level-2.png) |
+| SQLite | ![Intermediate](../assets/level-2.png) |
+| RDBMS Tools | ![Intermediate](../assets/level-2.png) |
+| Firebird | ![Novice](../assets/level-1.png) |
+| InfluxDB | ![Novice](../assets/level-1.png) |
+| Kibana | ![Novice](../assets/level-1.png) |
+| Microsoft SQL Server | ![Novice](../assets/level-1.png) |
+| MongoDB | ![Novice](../assets/level-1.png) |
+| MySQL | ![Novice](../assets/level-1.png) |
+| NoSQL Databases | ![Novice](../assets/level-1.png) |
+| Oracle Database Platform | ![Novice](../assets/level-1.png) |
+| Oracle RDBMS | ![Novice](../assets/level-1.png) |
+| PostgreSQL | ![Novice](../assets/level-1.png) |
+| R Data Science Ecosystem | ![Novice](../assets/level-1.png) |
+| RabbitMQ | ![Novice](../assets/level-1.png) |
+| Redis | ![Novice](../assets/level-1.png) |
 
 ### Technologies — Platforms
 
 | Skill | Level |
 |---|---|
-| Docker | ![Intermediate](../Skills/level-2.png) |
-| Google Cloud Platform | ![Intermediate](../Skills/level-2.png) |
-| Enterprise Resource Planning Systems (ERPs) | ![Intermediate](../Skills/level-2.png) |
-| Amazon Web Services | ![Novice](../Skills/level-1.png) |
-| Dynatrace | ![Novice](../Skills/level-1.png) |
-| Kubernetes | ![Novice](../Skills/level-1.png) |
-| Microsoft Azure | ![Novice](../Skills/level-1.png) |
-| Microsoft SharePoint Server | ![Novice](../Skills/level-1.png) |
-| Red Hat OpenShift | ![Novice](../Skills/level-1.png) |
-| Salesforce | ![Novice](../Skills/level-1.png) |
+| Docker | ![Intermediate](../assets/level-2.png) |
+| Google Cloud Platform | ![Intermediate](../assets/level-2.png) |
+| Enterprise Resource Planning Systems (ERPs) | ![Intermediate](../assets/level-2.png) |
+| Amazon Web Services | ![Novice](../assets/level-1.png) |
+| Dynatrace | ![Novice](../assets/level-1.png) |
+| Kubernetes | ![Novice](../assets/level-1.png) |
+| Microsoft Azure | ![Novice](../assets/level-1.png) |
+| Microsoft SharePoint Server | ![Novice](../assets/level-1.png) |
+| Red Hat OpenShift | ![Novice](../assets/level-1.png) |
+| Salesforce | ![Novice](../assets/level-1.png) |
 
 ### Technologies — Solutions
 
 | Skill | Level |
 |---|---|
-| Microsoft Office | ![Advanced](../Skills/level-3.png) |
-| OpsGenie | ![Advanced](../Skills/level-3.png) |
-| Teamwork.com | ![Advanced](../Skills/level-3.png) |
-| Atlassian Jira | ![Intermediate](../Skills/level-2.png) |
-| BitBucket | ![Intermediate](../Skills/level-2.png) |
-| Control-M | ![Intermediate](../Skills/level-2.png) |
-| Git | ![Intermediate](../Skills/level-2.png) |
-| Linux Containers | ![Intermediate](../Skills/level-2.png) |
-| Splunk AppDynamics | ![Intermediate](../Skills/level-2.png) |
-| Anthropic Claude (API/Code/Cowork) | ![Novice](../Skills/level-1.png) |
-| Microsoft Copilot | ![Novice](../Skills/level-1.png) |
-| Azure DevOps Server | ![Novice](../Skills/level-1.png) |
-| GitLab | ![Novice](../Skills/level-1.png) |
-| JetBrains TeamCity | ![Novice](../Skills/level-1.png) |
-| Microsoft Access | ![Novice](../Skills/level-1.png) |
-| Octopus Deploy | ![Novice](../Skills/level-1.png) |
-| Postman | ![Novice](../Skills/level-1.png) |
-| Rancher | ![Novice](../Skills/level-1.png) |
-| NodeJS | ![Novice](../Skills/level-1.png) |
+| Microsoft Office | ![Advanced](../assets/level-3.png) |
+| OpsGenie | ![Advanced](../assets/level-3.png) |
+| Teamwork.com | ![Advanced](../assets/level-3.png) |
+| Atlassian Jira | ![Intermediate](../assets/level-2.png) |
+| BitBucket | ![Intermediate](../assets/level-2.png) |
+| Control-M | ![Intermediate](../assets/level-2.png) |
+| Git | ![Intermediate](../assets/level-2.png) |
+| Linux Containers | ![Intermediate](../assets/level-2.png) |
+| Splunk AppDynamics | ![Intermediate](../assets/level-2.png) |
+| Anthropic Claude (API/Code/Cowork) | ![Novice](../assets/level-1.png) |
+| Microsoft Copilot | ![Novice](../assets/level-1.png) |
+| Azure DevOps Server | ![Novice](../assets/level-1.png) |
+| GitLab | ![Novice](../assets/level-1.png) |
+| JetBrains TeamCity | ![Novice](../assets/level-1.png) |
+| Microsoft Access | ![Novice](../assets/level-1.png) |
+| Octopus Deploy | ![Novice](../assets/level-1.png) |
+| Postman | ![Novice](../assets/level-1.png) |
+| Rancher | ![Novice](../assets/level-1.png) |
+| NodeJS | ![Novice](../assets/level-1.png) |
 
 ### Technologies — IDEs / Infrastructure / OS / Standards / Security
 
 | Skill | Level |
 |---|---|
-| Microsoft Windows | ![Advanced](../Skills/level-3.png) |
-| Programming Technologies | ![Advanced](../Skills/level-3.png) |
-| Cursor | ![Intermediate](../Skills/level-2.png) |
-| Application Support Tools | ![Intermediate](../Skills/level-2.png) |
-| Linux | ![Intermediate](../Skills/level-2.png) |
-| Linux Security | ![Intermediate](../Skills/level-2.png) |
-| JSON | ![Intermediate](../Skills/level-2.png) |
-| Data Privacy | ![Intermediate](../Skills/level-2.png) |
-| GitHub Copilot | ![Novice](../Skills/level-1.png) |
-| Monitoring tools | ![Novice](../Skills/level-1.png) |
-| Red Hat Enterprise Linux | ![Novice](../Skills/level-1.png) |
-| REST API | ![Novice](../Skills/level-1.png) |
-| Social Engineering Protection | ![Novice](../Skills/level-1.png) |
-| Veeam Backup & Recovery | ![Novice](../Skills/level-1.png) |
-| Vulnerability Management | ![Novice](../Skills/level-1.png) |
+| Microsoft Windows | ![Advanced](../assets/level-3.png) |
+| Programming Technologies | ![Advanced](../assets/level-3.png) |
+| Cursor | ![Intermediate](../assets/level-2.png) |
+| Application Support Tools | ![Intermediate](../assets/level-2.png) |
+| Linux | ![Intermediate](../assets/level-2.png) |
+| Linux Security | ![Intermediate](../assets/level-2.png) |
+| JSON | ![Intermediate](../assets/level-2.png) |
+| Data Privacy | ![Intermediate](../assets/level-2.png) |
+| GitHub Copilot | ![Novice](../assets/level-1.png) |
+| Monitoring tools | ![Novice](../assets/level-1.png) |
+| Red Hat Enterprise Linux | ![Novice](../assets/level-1.png) |
+| REST API | ![Novice](../assets/level-1.png) |
+| Social Engineering Protection | ![Novice](../assets/level-1.png) |
+| Veeam Backup & Recovery | ![Novice](../assets/level-1.png) |
+| Vulnerability Management | ![Novice](../assets/level-1.png) |
 
 ### Frameworks
 
 | Skill | Level |
 |---|---|
-| FastAPI | ![Novice](../Skills/level-1.png) |
-| Flutter | ![Novice](../Skills/level-1.png) |
-| Tailwind CSS | ![Novice](../Skills/level-1.png) |
-| Cloud Well-Architected Frameworks | ![Novice](../Skills/level-1.png) |
+| FastAPI | ![Novice](../assets/level-1.png) |
+| Flutter | ![Novice](../assets/level-1.png) |
+| Tailwind CSS | ![Novice](../assets/level-1.png) |
+| Cloud Well-Architected Frameworks | ![Novice](../assets/level-1.png) |
 
 ### Academic Disciplines — Applied Sciences
 
 | Skill | Level |
 |---|---|
-| Hands-on Development | ![Advanced](../Skills/level-3.png) |
-| Software Development | ![Advanced](../Skills/level-3.png) |
-| Object-oriented Programming | ![Intermediate](../Skills/level-2.png) |
-| REST | ![Intermediate](../Skills/level-2.png) |
-| AI Ethics | ![Novice](../Skills/level-1.png) |
-| Common security knowledge | ![Novice](../Skills/level-1.png) |
-| Full-Stack Development | ![Novice](../Skills/level-1.png) |
+| Hands-on Development | ![Advanced](../assets/level-3.png) |
+| Software Development | ![Advanced](../assets/level-3.png) |
+| Object-oriented Programming | ![Intermediate](../assets/level-2.png) |
+| REST | ![Intermediate](../assets/level-2.png) |
+| AI Ethics | ![Novice](../assets/level-1.png) |
+| Common security knowledge | ![Novice](../assets/level-1.png) |
+| Full-Stack Development | ![Novice](../assets/level-1.png) |
 
 ### AI
 
 | Skill | Level |
 |---|---|
-| AI Security | ![Novice](../Skills/level-1.png) |
-| Responsible AI | ![Novice](../Skills/level-1.png) |
+| AI Security | ![Novice](../assets/level-1.png) |
+| Responsible AI | ![Novice](../assets/level-1.png) |
 
 ### Leadership & Soft Skills
 
 | Skill | Level |
 |---|---|
-| Developing Others | ![Advanced](../Skills/level-3.png) |
-| Being a Team Player | ![Advanced](../Skills/level-3.png) |
-| Managing Teamwork | ![Advanced](../Skills/level-3.png) |
-| Ownership | ![Advanced](../Skills/level-3.png) |
-| Training Delivery | ![Advanced](../Skills/level-3.png) |
-| Leadership | ![Intermediate](../Skills/level-2.png) |
-| Organizational culture ambassador | ![Intermediate](../Skills/level-2.png) |
-| Organizational Savviness | ![Intermediate](../Skills/level-2.png) |
-| Communication | ![Intermediate](../Skills/level-2.png) |
-| Building dialogue | ![Intermediate](../Skills/level-2.png) |
-| Client Relationship Management | ![Intermediate](../Skills/level-2.png) |
-| Consultancy | ![Intermediate](../Skills/level-2.png) |
-| Delivery Excellence | ![Intermediate](../Skills/level-2.png) |
-| Diversity, Equity, and Inclusion | ![Intermediate](../Skills/level-2.png) |
-| Financial Awareness | ![Intermediate](../Skills/level-2.png) |
-| Business Acumen | ![Intermediate](../Skills/level-2.png) |
-| Market orientation | ![Intermediate](../Skills/level-2.png) |
-| Continuous learning | ![Intermediate](../Skills/level-2.png) |
-| Data Analysis | ![Intermediate](../Skills/level-2.png) |
-| Adaptability | ![Intermediate](../Skills/level-2.png) |
-| Problem-solving | ![Intermediate](../Skills/level-2.png) |
-| Self-Management | ![Intermediate](../Skills/level-2.png) |
-| Meeting Facilitation | ![Novice](../Skills/level-1.png) |
-| Driving Change and Innovation | ![Novice](../Skills/level-1.png) |
-| Mentoring | ![Novice](../Skills/level-1.png) |
+| Developing Others | ![Advanced](../assets/level-3.png) |
+| Being a Team Player | ![Advanced](../assets/level-3.png) |
+| Managing Teamwork | ![Advanced](../assets/level-3.png) |
+| Ownership | ![Advanced](../assets/level-3.png) |
+| Training Delivery | ![Advanced](../assets/level-3.png) |
+| Leadership | ![Intermediate](../assets/level-2.png) |
+| Organizational culture ambassador | ![Intermediate](../assets/level-2.png) |
+| Organizational Savviness | ![Intermediate](../assets/level-2.png) |
+| Communication | ![Intermediate](../assets/level-2.png) |
+| Building dialogue | ![Intermediate](../assets/level-2.png) |
+| Client Relationship Management | ![Intermediate](../assets/level-2.png) |
+| Consultancy | ![Intermediate](../assets/level-2.png) |
+| Delivery Excellence | ![Intermediate](../assets/level-2.png) |
+| Diversity, Equity, and Inclusion | ![Intermediate](../assets/level-2.png) |
+| Financial Awareness | ![Intermediate](../assets/level-2.png) |
+| Business Acumen | ![Intermediate](../assets/level-2.png) |
+| Market orientation | ![Intermediate](../assets/level-2.png) |
+| Continuous learning | ![Intermediate](../assets/level-2.png) |
+| Data Analysis | ![Intermediate](../assets/level-2.png) |
+| Adaptability | ![Intermediate](../assets/level-2.png) |
+| Problem-solving | ![Intermediate](../assets/level-2.png) |
+| Self-Management | ![Intermediate](../assets/level-2.png) |
+| Meeting Facilitation | ![Novice](../assets/level-1.png) |
+| Driving Change and Innovation | ![Novice](../assets/level-1.png) |
+| Mentoring | ![Novice](../assets/level-1.png) |
 
 ### Managerial
 
 | Skill | Level |
 |---|---|
-| Agile | ![Intermediate](../Skills/level-2.png) |
-| Change management | ![Intermediate](../Skills/level-2.png) |
-| Kanban | ![Intermediate](../Skills/level-2.png) |
-| Root Cause Analysis | ![Intermediate](../Skills/level-2.png) |
-| Project Management | ![Intermediate](../Skills/level-2.png) |
-| Onboarding and Adaptation | ![Intermediate](../Skills/level-2.png) |
-| Information Technology Infrastructure Library | ![Intermediate](../Skills/level-2.png) |
-| Service Management | ![Intermediate](../Skills/level-2.png) |
-| Quality Management | ![Novice](../Skills/level-1.png) |
-| People Management | ![Novice](../Skills/level-1.png) |
-| Product Management | ![Novice](../Skills/level-1.png) |
-| ITIL Intermediate Service Design | ![Novice](../Skills/level-1.png) |
-| ITIL Intermediate Service Strategy | ![Novice](../Skills/level-1.png) |
-| Engineering Management | ![Novice](../Skills/level-1.png) |
-| Management | ![Novice](../Skills/level-1.png) |
+| Agile | ![Intermediate](../assets/level-2.png) |
+| Change management | ![Intermediate](../assets/level-2.png) |
+| Kanban | ![Intermediate](../assets/level-2.png) |
+| Root Cause Analysis | ![Intermediate](../assets/level-2.png) |
+| Project Management | ![Intermediate](../assets/level-2.png) |
+| Onboarding and Adaptation | ![Intermediate](../assets/level-2.png) |
+| Information Technology Infrastructure Library | ![Intermediate](../assets/level-2.png) |
+| Service Management | ![Intermediate](../assets/level-2.png) |
+| Quality Management | ![Novice](../assets/level-1.png) |
+| People Management | ![Novice](../assets/level-1.png) |
+| Product Management | ![Novice](../assets/level-1.png) |
+| ITIL Intermediate Service Design | ![Novice](../assets/level-1.png) |
+| ITIL Intermediate Service Strategy | ![Novice](../assets/level-1.png) |
+| Engineering Management | ![Novice](../assets/level-1.png) |
+| Management | ![Novice](../assets/level-1.png) |
 
 ### Business Functions / Consulting / Engagement
 
 | Skill | Level |
 |---|---|
-| Human Resource | ![Intermediate](../Skills/level-2.png) |
-| Training and Development | ![Intermediate](../Skills/level-2.png) |
-| Customer Service [Supply Chain] | ![Intermediate](../Skills/level-2.png) |
-| Customer Service & Support | ![Intermediate](../Skills/level-2.png) |
-| Customer Service & Support Strategy | ![Intermediate](../Skills/level-2.png) |
-| Custom Software & Application Development | ![Intermediate](../Skills/level-2.png) |
-| Support & Maintenance Program | ![Intermediate](../Skills/level-2.png) |
-| Business or Operating Model Transformation | ![Intermediate](../Skills/level-2.png) |
-| Digital Transformation Program | ![Intermediate](../Skills/level-2.png) |
-| Digital Marketing | ![Novice](../Skills/level-1.png) |
-| Security & Risk Management | ![Novice](../Skills/level-1.png) |
+| Human Resource | ![Intermediate](../assets/level-2.png) |
+| Training and Development | ![Intermediate](../assets/level-2.png) |
+| Customer Service [Supply Chain] | ![Intermediate](../assets/level-2.png) |
+| Customer Service & Support | ![Intermediate](../assets/level-2.png) |
+| Customer Service & Support Strategy | ![Intermediate](../assets/level-2.png) |
+| Custom Software & Application Development | ![Intermediate](../assets/level-2.png) |
+| Support & Maintenance Program | ![Intermediate](../assets/level-2.png) |
+| Business or Operating Model Transformation | ![Intermediate](../assets/level-2.png) |
+| Digital Transformation Program | ![Intermediate](../assets/level-2.png) |
+| Digital Marketing | ![Novice](../assets/level-1.png) |
+| Security & Risk Management | ![Novice](../assets/level-1.png) |
 
 ### Industries
 
 | Skill | Level |
 |---|---|
-| Software & Hi-Tech | ![Intermediate](../Skills/level-2.png) |
-| Education | ![Intermediate](../Skills/level-2.png) |
-| Non-profit | ![Intermediate](../Skills/level-2.png) |
-| Digital Banking | ![Intermediate](../Skills/level-2.png) |
-| Financial Services | ![Intermediate](../Skills/level-2.png) |
-| FinTech | ![Intermediate](../Skills/level-2.png) |
-| Investment Banking | ![Intermediate](../Skills/level-2.png) |
-| Agriculture | ![Intermediate](../Skills/level-2.png) |
-| Asset Management | ![Novice](../Skills/level-1.png) |
+| Software & Hi-Tech | ![Intermediate](../assets/level-2.png) |
+| Education | ![Intermediate](../assets/level-2.png) |
+| Non-profit | ![Intermediate](../assets/level-2.png) |
+| Digital Banking | ![Intermediate](../assets/level-2.png) |
+| Financial Services | ![Intermediate](../assets/level-2.png) |
+| FinTech | ![Intermediate](../assets/level-2.png) |
+| Investment Banking | ![Intermediate](../assets/level-2.png) |
+| Agriculture | ![Intermediate](../assets/level-2.png) |
+| Asset Management | ![Novice](../assets/level-1.png) |

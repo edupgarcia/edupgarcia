@@ -24,17 +24,17 @@ representados por retângulos verdes, no estilo do perfil EPAM onehub:
 
 | Nível | Indicador |
 |---|---|
-| 1 — Iniciante | ![Iniciante](Skills/level-1.png) |
-| 2 — Intermediário | ![Intermediário](Skills/level-2.png) |
-| 3 — Avançado | ![Avançado](Skills/level-3.png) |
-| 4 — Especialista | ![Especialista](Skills/level-4.png) |
+| 1 — Iniciante | ![Iniciante](assets/level-1.png) |
+| 2 — Intermediário | ![Intermediário](assets/level-2.png) |
+| 3 — Avançado | ![Avançado](assets/level-3.png) |
+| 4 — Especialista | ![Especialista](assets/level-4.png) |
 
 ## 📁 Estrutura do repositório
 
 ```
 ├── web/          # 🌐 Currículos otimizados para navegação (Codeberg/GitHub)
 ├── cv/           # 🖨️ Currículos otimizados para impressão/PDF (fonte dos PDFs)
-├── Skills/       # Indicadores de nível (level-1..4.png), estilo onehub
+├── assets/       # Indicadores de nível (level-1..4.png), estilo onehub
 ├── sre-ai-skills.md  # 🧭 Guia de skills SRE + AI
 ├── LICENSE       # AGPL-3.0
 └── README.md
@@ -55,7 +55,7 @@ do VS Code:
 
 > Os arquivos em `cv/` usam `<div class="page-break"></div>` para quebras de página
 > (após as competências e antes do apêndice). As imagens de nível são resolvidas
-> automaticamente a partir de `Skills/`.
+> automaticamente a partir de `assets/`.
 
 ## 🧭 Guia de skills SRE + AI
 
