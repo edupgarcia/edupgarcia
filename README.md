@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardopereiragarcia-0A66C2?logo=linkedin&logoColor=white)](https://lnkedin.com/in/eduardopereiragarcia)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-blue)](LICENSE)
 
-📧 edupgarcia@proton.me · 📞 +34 602 00 86 15 · 📍 Calle Pilar Lorengar, 16, 5C, Málaga
+📧 edupgarcia@proton.me · 📱 +34 602 00 86 15 · 📍 Calle Pilar Lorengar, 16, 5C, Málaga
 
 ---
 

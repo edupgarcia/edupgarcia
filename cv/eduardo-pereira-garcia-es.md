@@ -2,11 +2,11 @@
 
 ## Site Reliability Engineer (SRE)
 
-<edupgarcia@proton.me> · +34 602 00 86 15
+📧 <edupgarcia@proton.me> · 📱 +34 602 00 86 15
 
-Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
+📍 Calle Pilar Lorengar, 16, 5C, Málaga, Andalucía, España
 
-[LinkedIn](https://lnkedin.com/in/eduardopereiragarcia) · [GitHub](https://github.com/edupgarcia) · [Codeberg](https://codeberg.org/edupgarcia)
+🔗 [LinkedIn](https://lnkedin.com/in/eduardopereiragarcia) · 🐙 [GitHub](https://github.com/edupgarcia) · ⛰️ [Codeberg.org](https://codeberg.org/edupgarcia)
 
 ## Objetivo Profesional
 
