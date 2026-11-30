@@ -12,13 +12,13 @@ SRE é a disciplina de engenharia que trata a **operação como um problema de s
 A IA chegou para potencializar cada etapa do ciclo: detecção, diagnóstico, remediação e prevenção.
 Quem combina **fundamentos SRE sólidos** com **uso maduro de IA** multiplica sua eficácia operacional.
 
-```
-        ┌─────────────────────────────────────────┐
+```plaintext
+        ┌──────────────────────────────────────────┐
         │  Monitor → Detect → Diagnose → Remediate │
-        │      ▲          ▲          ▲       ▲    │
-        │      └──────────── IA ────────────┘    │
-        │  Postmortem → Prevent → Automate →...   │
-        └─────────────────────────────────────────┘
+        │      ▲          ▲          ▲       ▲     │
+        │      └───────────── IA ────────────┘     │
+        │  Postmortem → Prevent → Automate →...    │
+        └──────────────────────────────────────────┘
 ```
 
 ---
@@ -27,12 +27,12 @@ Quem combina **fundamentos SRE sólidos** com **uso maduro de IA** multiplica su
 
 ### 2.1 SLI, SLO e Error Budgets
 
-| Conceito | Definição | Fonte |
-|---|---|---|
-| **SLI** (Service Level Indicator) | Medida de confiabilidade (latência p99, taxa de erro, disponibilidade) | [SRE Book cap. 4](https://sre.google/sre-book/service-level-objectives/) |
-| **SLO** (Service Level Objective) | Meta para o SLI (ex.: 99,9% de sucesso em 28 dias) | idem |
-| **SLA** (Service Level Agreement) | Contrato com penalidades — o SLO interno deve ser mais rígido | idem |
-| **Error Budget** | 100% − SLO; o "orçamento" de indisponibilidade que guia release vs. estabilidade | idem |
+| Conceito                          | Definição                                                                        | Fonte                                                                    |
+| --------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| **SLI** (Service Level Indicator) | Medida de confiabilidade (latência p99, taxa de erro, disponibilidade)           | [SRE Book cap. 4](https://sre.google/sre-book/service-level-objectives/) |
+| **SLO** (Service Level Objective) | Meta para o SLI (ex.: 99,9% de sucesso em 28 dias)                               | idem                                                                     |
+| **SLA** (Service Level Agreement) | Contrato com penalidades — o SLO interno deve ser mais rígido                    | idem                                                                     |
+| **Error Budget**                  | 100% − SLO; o "orçamento" de indisponibilidade que guia release vs. estabilidade | idem                                                                     |
 
 **Prática recomendada:** medir o que o usuário sente (disponibilidade, latência, corretude),
 não o que o servidor faz. Error budget esgotado ⇒ congele features e invista em confiabilidade.
@@ -90,13 +90,13 @@ Os **three pillars** — com foco em *o que importa para o usuário*:
 
 ### 3.1 GenAI no fluxo operacional
 
-| Uso | Como aplicar | Ferramentas |
-|---|---|---|
-| **Runbooks assistidos** | Gerar/atualizar runbooks a partir de postmortems e logs | LLMs + RAG |
-| **Diagnóstico guiado** | Alimentar logs/métricas e pedir hipóteses de causa-raiz | Claude, Copilot, OpenCode |
-| **Scripting acelerado** | Gerar automações Python/Bash/PowerShell para toil | Copilot, Cursor, OpenCode |
-| **Documentação** | Postmortems, changelogs, documentação de serviços | LLMs |
-| **Revisão de código** | Detectar riscos de confiabilidade em PRs (N+1, retry storms) | Code review assistido |
+| Uso                     | Como aplicar                                                 | Ferramentas               |
+| ----------------------- | ------------------------------------------------------------ | ------------------------- |
+| **Runbooks assistidos** | Gerar/atualizar runbooks a partir de postmortems e logs      | LLMs + RAG                |
+| **Diagnóstico guiado**  | Alimentar logs/métricas e pedir hipóteses de causa-raiz      | Claude, Copilot, OpenCode |
+| **Scripting acelerado** | Gerar automações Python/Bash/PowerShell para toil            | Copilot, Cursor, OpenCode |
+| **Documentação**        | Postmortems, changelogs, documentação de serviços            | LLMs                      |
+| **Revisão de código**   | Detectar riscos de confiabilidade em PRs (N+1, retry storms) | Code review assistido     |
 
 ### 3.2 AIOps — quando a IA opera
 
@@ -154,28 +154,28 @@ Níveis da matriz de skills: ✅⬜⬜⬜ Iniciante · ✅✅⬜⬜ Intermediár
 
 ### Já conquistados (sustentam o roadmap)
 
-| Certificado | Base SRE | Fonte |
-|---|---|---|
-| Developing a Google SRE Culture | ★★★★★ | Certificado |
-| Reliable Google Cloud Infrastructure: Design and Process | ★★★★★ | Material |
-| GCP: Cloud Engineering, Kubernetes (GKE ×2), Networking, Security, Baseline | ★★★★ | Pasta GCP |
-| ITIL Foundation V3 | ★★★★ (ITSM) | Certificado |
-| Docker Foundations Professional | ★★★★ | Certificado |
-| Veeam Backup & Recovery | ★★★ (resilience) | Certificado |
-| Elasticsearch Essential Training | ★★★ (logs/observability) | Certificado |
-| Salesforce Certified AI Associate | ★★★ (IA) | Certificado |
-| ITSM Problem Management (LinkedIn) | ★★★ | Certificado |
+| Certificado                                                                 | Base SRE                 | Fonte       |
+| --------------------------------------------------------------------------- | ------------------------ | ----------- |
+| Developing a Google SRE Culture                                             | ★★★★★                    | Certificado |
+| Reliable Google Cloud Infrastructure: Design and Process                    | ★★★★★                    | Material    |
+| GCP: Cloud Engineering, Kubernetes (GKE ×2), Networking, Security, Baseline | ★★★★                     | Pasta GCP   |
+| ITIL Foundation V3                                                          | ★★★★ (ITSM)              | Certificado |
+| Docker Foundations Professional                                             | ★★★★                     | Certificado |
+| Veeam Backup & Recovery                                                     | ★★★ (resilience)         | Certificado |
+| Elasticsearch Essential Training                                            | ★★★ (logs/observability) | Certificado |
+| Salesforce Certified AI Associate                                           | ★★★ (IA)                 | Certificado |
+| ITSM Problem Management (LinkedIn)                                          | ★★★                      | Certificado |
 
 ### Gaps identificados (o que falta para SRE pleno)
 
-| Área | Hoje | Meta |
-|---|---|---|
-| Kubernetes (CKA) | ✅⬜⬜⬜ | ✅✅✅⬜ |
-| Terraform / IaC | ✅⬜⬜⬜ | ✅✅✅⬜ |
-| Prometheus / OpenTelemetry | — | ✅✅⬜⬜ |
-| AWS (SAA/DevOps Pro) | ✅⬜⬜⬜ | ✅✅⬜⬜ |
-| Chaos Engineering | — | ✅✅⬜⬜ |
-| AIOps / LLM ops pipelines | ✅⬜⬜⬜ | ✅✅✅⬜ |
+| Área                       | Hoje | Meta |
+| -------------------------- | ---- | ---- |
+| Kubernetes (CKA)           | ✅⬜⬜⬜ | ✅✅✅⬜ |
+| Terraform / IaC            | ✅⬜⬜⬜ | ✅✅✅⬜ |
+| Prometheus / OpenTelemetry | —    | ✅✅⬜⬜ |
+| AWS (SAA/DevOps Pro)       | ✅⬜⬜⬜ | ✅✅⬜⬜ |
+| Chaos Engineering          | —    | ✅✅⬜⬜ |
+| AIOps / LLM ops pipelines  | ✅⬜⬜⬜ | ✅✅✅⬜ |
 
 ---
 

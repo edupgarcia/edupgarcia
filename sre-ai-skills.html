@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>sre-ai-skills.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> or <div class="page"></div> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="-guia-de-skills-sre--ai">🧭 Guia de Skills SRE + AI</h1>
+<blockquote>
+<p>Framework de competências para <strong>Site Reliability Engineering</strong> com apoio de <strong>Inteligência Artificial</strong>,
+baseado no material de referência do Google (<a href="https://sre.google/">sre.google</a>) e mapeado ao meu
+perfil atual (matriz de skills EPAM onehub).</p>
+</blockquote>
+<hr>
+<h2 id="1-por-que-sre--ai">1. Por que SRE + AI?</h2>
+<p>SRE é a disciplina de engenharia que trata a <strong>operação como um problema de software</strong>.
+A IA chegou para potencializar cada etapa do ciclo: detecção, diagnóstico, remediação e prevenção.
+Quem combina <strong>fundamentos SRE sólidos</strong> com <strong>uso maduro de IA</strong> multiplica sua eficácia operacional.</p>
+<pre class="hljs"><code><div>        ┌─────────────────────────────────────────┐
+        │  Monitor → Detect → Diagnose → Remediate │
+        │      ▲          ▲          ▲       ▲    │
+        │      └──────────── IA ────────────┘    │
+        │  Postmortem → Prevent → Automate →...   │
+        └─────────────────────────────────────────┘
+</div></code></pre>
+<hr>
+<h2 id="2-fundamentos-sre-sregoogle">2. Fundamentos SRE (sre.google)</h2>
+<h3 id="21-sli-slo-e-error-budgets">2.1 SLI, SLO e Error Budgets</h3>
+<table>
+<thead>
+<tr>
+<th>Conceito</th>
+<th>Definição</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SLI</strong> (Service Level Indicator)</td>
+<td>Medida de confiabilidade (latência p99, taxa de erro, disponibilidade)</td>
+<td><a href="https://sre.google/sre-book/service-level-objectives/">SRE Book cap. 4</a></td>
+</tr>
+<tr>
+<td><strong>SLO</strong> (Service Level Objective)</td>
+<td>Meta para o SLI (ex.: 99,9% de sucesso em 28 dias)</td>
+<td>idem</td>
+</tr>
+<tr>
+<td><strong>SLA</strong> (Service Level Agreement)</td>
+<td>Contrato com penalidades — o SLO interno deve ser mais rígido</td>
+<td>idem</td>
+</tr>
+<tr>
+<td><strong>Error Budget</strong></td>
+<td>100% − SLO; o &quot;orçamento&quot; de indisponibilidade que guia release vs. estabilidade</td>
+<td>idem</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Prática recomendada:</strong> medir o que o usuário sente (disponibilidade, latência, corretude),
+não o que o servidor faz. Error budget esgotado ⇒ congele features e invista em confiabilidade.</p>
+<h3 id="22-os-quatro-golden-signals">2.2 Os Quatro Golden Signals</h3>
+<p>Do capítulo <em>Monitoring Distributed Systems</em> (<a href="https://sre.google/sre-book/monitoring-distributed-systems/">SRE Book cap. 6</a>):</p>
+<ol>
+<li><strong>Latency</strong> — tempo de resposta (separe sucesso de erro!)</li>
+<li><strong>Traffic</strong> — demanda sobre o serviço (req/s, sessões)</li>
+<li><strong>Errors</strong> — taxa de falhas (explícitas + implícitas + de política)</li>
+<li><strong>Saturation</strong> — quão &quot;cheio&quot; está o serviço (fila, CPU, memória, disco)</li>
+</ol>
+<h3 id="23-toil-e-automação">2.3 Toil e Automação</h3>
+<blockquote>
+<p><strong>Toil</strong> = trabalho operacional manual, repetitivo, automatizável, tático, sem valor duradouro e que escala com o serviço. (<a href="https://sre.google/sre-book/eliminating-toil/">SRE Book cap. 5</a>)</p>
+</blockquote>
+<p>Meta clássica: <strong>manter toil abaixo de 50% do tempo do SRE</strong>. Cada hora de toil é candidata a automação.
+hierarquia: <strong>eliminar &gt; reduzir &gt; automatizar</strong> o trabalho manual.</p>
+<h3 id="24-gestão-de-incidentes">2.4 Gestão de Incidentes</h3>
+<p>Protocolo do Google (<a href="https://sre.google/sre-book/managing-incidents/">SRE Book cap. 14</a>):</p>
+<ul>
+<li>Papéis claros: <strong>Incident Commander</strong>, Operations Lead, Communications Lead, Planning Lead</li>
+<li>Channels dedicados, status updates periódicos</li>
+<li>Prioridades: <strong>estabilizar primeiro, diagnóstico depois, prevenção por último</strong></li>
+<li>Documento vivo de incidente (timeline única)</li>
+</ul>
+<h3 id="25-postmortems-sem-culpa">2.5 Postmortems sem culpa</h3>
+<p>(<a href="https://sre.google/sre-book/postmortem-culture/">SRE Book cap. 15</a>)</p>
+<ul>
+<li>Todo incidente significativo gera postmortem <strong>blameless</strong></li>
+<li>Foco em <strong>causas sistêmicas</strong>, não em pessoas</li>
+<li>Itens de ação com <strong>donos e prazos</strong></li>
+<li>Métricas: MTTR (Mean Time To Repair) e MTBF (Mean Time Between Failures)</li>
+</ul>
+<h3 id="26-capacidade-e-release-engineering">2.6 Capacidade e Release Engineering</h3>
+<ul>
+<li><strong>Capacity planning</strong>: prever demanda e provisionar antes do pico (<a href="https://sre.google/sre-book/addressing-cascading-failures/">cap. 18</a>)</li>
+<li><strong>Release engineering</strong>: builds reprodutíveis, rollouts graduais (canário/blue-green), rollback rápido (<a href="https://sre.google/sre-book/release-engineering/">cap. 8</a>)</li>
+</ul>
+<h3 id="27-observabilidade">2.7 Observabilidade</h3>
+<p>Os <strong>three pillars</strong> — com foco em <em>o que importa para o usuário</em>:</p>
+<ul>
+<li><strong>Logs</strong> (eventos estruturados — JSON, centralizados: Kibana/Splunk)</li>
+<li><strong>Metrics</strong> (séries temporais: Prometheus/Grafana/InfluxDB)</li>
+<li><strong>Traces</strong> (caminho da requisição em sistemas distribuídos: OpenTelemetry)</li>
+</ul>
+<hr>
+<h2 id="3-ia-para-sre">3. IA para SRE</h2>
+<h3 id="31-genai-no-fluxo-operacional">3.1 GenAI no fluxo operacional</h3>
+<table>
+<thead>
+<tr>
+<th>Uso</th>
+<th>Como aplicar</th>
+<th>Ferramentas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Runbooks assistidos</strong></td>
+<td>Gerar/atualizar runbooks a partir de postmortems e logs</td>
+<td>LLMs + RAG</td>
+</tr>
+<tr>
+<td><strong>Diagnóstico guiado</strong></td>
+<td>Alimentar logs/métricas e pedir hipóteses de causa-raiz</td>
+<td>Claude, Copilot, OpenCode</td>
+</tr>
+<tr>
+<td><strong>Scripting acelerado</strong></td>
+<td>Gerar automações Python/Bash/PowerShell para toil</td>
+<td>Copilot, Cursor, OpenCode</td>
+</tr>
+<tr>
+<td><strong>Documentação</strong></td>
+<td>Postmortems, changelogs, documentação de serviços</td>
+<td>LLMs</td>
+</tr>
+<tr>
+<td><strong>Revisão de código</strong></td>
+<td>Detectar riscos de confiabilidade em PRs (N+1, retry storms)</td>
+<td>Code review assistido</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-aiops--quando-a-ia-opera">3.2 AIOps — quando a IA opera</h3>
+<ul>
+<li><strong>Detecção de anomalias</strong> sobre métricas (vs. thresholds estáticos)</li>
+<li><strong>Correlação de alertas</strong> para reduzir alert fatigue</li>
+<li><strong>Auto-remediação</strong> de incidentes conhecidos (playbooks executáveis)</li>
+<li><strong>Forecasting</strong> de capacidade com ML</li>
+</ul>
+<h3 id="33-higiene-de-ia-para-sres">3.3 Higiene de IA (para SREs)</h3>
+<ul>
+<li><strong>AI Ethics / Responsible AI</strong>: validar saídas, evitar vieses em automação</li>
+<li><strong>Prompt engineering</strong> como skill operacional: contexto mínimo viável, iterar, verificar</li>
+<li><strong>Segurança</strong>: nunca vazar segredos/PII em prompts; tratar saída de LLM como input não-confiável</li>
+<li><strong>Custo</strong>: medir tokens/latência de ferramentas IA no pipeline</li>
+</ul>
+<hr>
+<h2 id="4-roadmap-de-estudo-do-meu-perfil-atual">4. Roadmap de estudo (do meu perfil atual)</h2>
+<p>Níveis da matriz de skills: ✅⬜⬜⬜ Iniciante · ✅✅⬜⬜ Intermediário · ✅✅✅⬜ Avançado · ✅✅✅✅ Especialista</p>
+<h3 id="onde-estou-hoje-destaques">Onde estou hoje (destaques)</h3>
+<ul>
+<li>Site Reliability Engineering ✅✅✅⬜ · Application Support ✅✅✅⬜</li>
+<li>Python ✅✅✅⬜ · SQL ✅✅✅⬜ · Monitoring Implementation ✅✅✅⬜</li>
+<li>GCP ✅✅⬜⬜ · Docker ✅✅⬜⬜ · Git ✅✅⬜⬜</li>
+<li>Kubernetes ✅⬜⬜⬜ · IaC ✅⬜⬜⬜ · CI/CD ✅⬜⬜⬜ · DevOps ✅⬜⬜⬜</li>
+</ul>
+<h3 id="fase-1--consolidar-fundamentos-0-3-meses">Fase 1 — Consolidar fundamentos (0-3 meses)</h3>
+<ul>
+<li><input type="checkbox" id="checkbox0"><label for="checkbox0"><strong>SLI/SLO na prática</strong>: definir 1 SLI + SLO + error budget para um serviço real (<a href="https://sre.google/workbook/implementing-slos/">Workbook cap. 3</a>)</label></li>
+<li><input type="checkbox" id="checkbox1"><label for="checkbox1"><strong>Toil audit</strong>: medir meu toil semanal e automatizar o top 3 (Python/Bash)</label></li>
+<li><input type="checkbox" id="checkbox2"><label for="checkbox2"><strong>Observability</strong>: instrumentar um serviço com os 4 golden signs (Grafana + InfluxDB/Prometheus)</label></li>
+<li><input type="checkbox" id="checkbox3"><label for="checkbox3">Certificação-alvo: <strong>Google Cloud Professional Cloud Operations Engineer</strong> (natural next do meu GCP 2025)</label></li>
+</ul>
+<h3 id="fase-2--profundidade-de-plataforma-3-9-meses">Fase 2 — Profundidade de plataforma (3-9 meses)</h3>
+<ul>
+<li><input type="checkbox" id="checkbox4"><label for="checkbox4"><strong>Kubernetes</strong>: subir ✅✅⬜⬜ — <strong>CKA</strong> (Certified Kubernetes Administrator)</label></li>
+<li><input type="checkbox" id="checkbox5"><label for="checkbox5"><strong>IaC</strong>: Terraform na GCP (pipelines reprodutíveis) ✅✅⬜⬜</label></li>
+<li><input type="checkbox" id="checkbox6"><label for="checkbox6"><strong>CI/CD</strong>: GitLab CI completo com canário e rollback ✅✅⬜⬜</label></li>
+<li><input type="checkbox" id="checkbox7"><label for="checkbox7"><strong>Postmortems</strong>: conduzir 2 blameless com itens de ação rastreáveis</label></li>
+<li><input type="checkbox" id="checkbox8"><label for="checkbox8"><strong>Tracing</strong>: OpenTelemetry num serviço distribuído</label></li>
+</ul>
+<h3 id="fase-3--ia-aplicada-a-sre-9-18-meses">Fase 3 — IA aplicada a SRE (9-18 meses)</h3>
+<ul>
+<li><input type="checkbox" id="checkbox9"><label for="checkbox9"><strong>LLM-assisted ops</strong>: runbook generator com RAG sobre postmortems próprios</label></li>
+<li><input type="checkbox" id="checkbox10"><label for="checkbox10"><strong>Anomaly detection</strong>: modelo simples de detecção de anomalia em métricas (Kibana ML ou Python)</label></li>
+<li><input type="checkbox" id="checkbox11"><label for="checkbox11"><strong>Agente de diagnóstico</strong>: bot OpsGenie → LLM → hipóteses de causa-raiz com contexto de logs</label></li>
+<li><input type="checkbox" id="checkbox12"><label for="checkbox12">Certificação-alvo: <strong>Salesforce AI Specialist</strong> ou <strong>Google Cloud Gen AI</strong> para consolidar o lado IA</label></li>
+<li><input type="checkbox" id="checkbox13"><label for="checkbox13"><strong>SRE + AI como diferencial</strong>: apresentar talk interna/workshop (heritage de ensino!)</label></li>
+</ul>
+<hr>
+<h2 id="5-mapeamento-dos-meus-certificados">5. Mapeamento dos meus certificados</h2>
+<h3 id="já-conquistados-sustentam-o-roadmap">Já conquistados (sustentam o roadmap)</h3>
+<table>
+<thead>
+<tr>
+<th>Certificado</th>
+<th>Base SRE</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Developing a Google SRE Culture</td>
+<td>★★★★★</td>
+<td>Certificado</td>
+</tr>
+<tr>
+<td>Reliable Google Cloud Infrastructure: Design and Process</td>
+<td>★★★★★</td>
+<td>Material</td>
+</tr>
+<tr>
+<td>GCP: Cloud Engineering, Kubernetes (GKE ×2), Networking, Security, Baseline</td>
+<td>★★★★</td>
+<td>Pasta GCP</td>
+</tr>
+<tr>
+<td>ITIL Foundation V3</td>
+<td>★★★★ (ITSM)</td>
+<td>Certificado</td>
+</tr>
+<tr>
+<td>Docker Foundations Professional</td>
+<td>★★★★</td>
+<td>Certificado</td>
+</tr>
+<tr>
+<td>Veeam Backup &amp; Recovery</td>
+<td>★★★ (resilience)</td>
+<td>Certificado</td>
+</tr>
+<tr>
+<td>Elasticsearch Essential Training</td>
+<td>★★★ (logs/observability)</td>
+<td>Certificado</td>
+</tr>
+<tr>
+<td>Salesforce Certified AI Associate</td>
+<td>★★★ (IA)</td>
+<td>Certificado</td>
+</tr>
+<tr>
+<td>ITSM Problem Management (LinkedIn)</td>
+<td>★★★</td>
+<td>Certificado</td>
+</tr>
+</tbody>
+</table>
+<h3 id="gaps-identificados-o-que-falta-para-sre-pleno">Gaps identificados (o que falta para SRE pleno)</h3>
+<table>
+<thead>
+<tr>
+<th>Área</th>
+<th>Hoje</th>
+<th>Meta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kubernetes (CKA)</td>
+<td>✅⬜⬜⬜</td>
+<td>✅✅✅⬜</td>
+</tr>
+<tr>
+<td>Terraform / IaC</td>
+<td>✅⬜⬜⬜</td>
+<td>✅✅✅⬜</td>
+</tr>
+<tr>
+<td>Prometheus / OpenTelemetry</td>
+<td>—</td>
+<td>✅✅⬜⬜</td>
+</tr>
+<tr>
+<td>AWS (SAA/DevOps Pro)</td>
+<td>✅⬜⬜⬜</td>
+<td>✅✅⬜⬜</td>
+</tr>
+<tr>
+<td>Chaos Engineering</td>
+<td>—</td>
+<td>✅✅⬜⬜</td>
+</tr>
+<tr>
+<td>AIOps / LLM ops pipelines</td>
+<td>✅⬜⬜⬜</td>
+<td>✅✅✅⬜</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="6-referências">6. Referências</h2>
+<ul>
+<li>📕 <strong>SRE Book</strong> (Google, grátis online): <a href="https://sre.google/books/">https://sre.google/books/</a></li>
+<li>📗 <strong>SRE Workbook</strong> (Google, grátis online): <a href="https://sre.google/workbook/">https://sre.google/workbook/</a> — cap. <a href="https://sre.google/workbook/implementing-slos/">Implementing SLOs</a></li>
+<li>🎓 <strong>Google Cloud Skills Boost</strong> — trilha SRE: <a href="https://www.cloudskillsboost.google">https://www.cloudskillsboost.google</a></li>
+<li>🛠️ <strong>OpenTelemetry</strong>: <a href="https://opentelemetry.io">https://opentelemetry.io</a></li>
+<li>🛠️ <strong>Prometheus</strong>: <a href="https://prometheus.io/docs">https://prometheus.io/docs</a></li>
+<li>📄 <strong>Blameless Postmortems</strong>: <a href="https://sre.google/sre-book/postmortem-culture/">https://sre.google/sre-book/postmortem-culture/</a></li>
+<li>🤖 <strong>GenAI for Ops</strong> — AWS/Google/Azure AI operations docs</li>
+</ul>
+<blockquote>
+<p><em>“Hope is not a strategy.”</em> — SRE Book, cap. 3</p>
+</blockquote>
+
+</body>
+</html>

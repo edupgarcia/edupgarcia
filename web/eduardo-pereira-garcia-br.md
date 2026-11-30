@@ -4,7 +4,7 @@
 
 **🇧🇷 Português (Brasil)** · [🇺🇸 English (US)](eduardo-pereira-garcia-en.md) · [🇪🇸 Español (España)](eduardo-pereira-garcia-es.md)
 
-[⬇️ Baixar PDF](../eduardo-pereira-garcia-br.pdf) · [🧭 Guia SRE + AI](../sre-ai-skills.md)
+[⬇️ Baixar PDF](../eduardo-pereira-garcia-br-web.pdf) · [🧭 Guia SRE + AI](../sre-ai-skills.md)
 
 </div>
 
