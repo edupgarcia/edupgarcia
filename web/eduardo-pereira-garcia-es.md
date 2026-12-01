@@ -40,7 +40,7 @@
 ## Acerca de Mí
 
 - Más de **20 años de experiencia en TI** como Software Engineer, Data Analyst, **Site Reliability Engineer** y Application Support en diferentes empresas e industrias
-- Apasionado por asegurar que las aplicaciones funcionen sin problemas y rindan de manera óptima, mediante **mantenimiento proactivo y monitoreo**
+- Aseguro la **disponibilidad y el rendimiento de aplicaciones en producción** mediante mantenimiento proactivo y monitoreo continuo
 - Práctica SRE diaria: **observabilidad, respuesta a incidentes, postmortems, automatización para reducir toil y SLI/SLO**
 - Actualmente SRE/Application Support en **EPAM Systems** (Málaga, España)
 - Experiencia docente: ~4 años como educador
